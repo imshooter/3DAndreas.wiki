@@ -1,0 +1,72 @@
+Find everything a model would overlap at a position, such as before placing an object.
+
+The model counts as the convex hull it moves with, which covers the gaps of a hollow model.
+
+```pawn
+native A3D_OverlapModel(
+    modelid,
+    Float:x,
+    Float:y,
+    Float:z,
+    Float:rx,
+    Float:ry,
+    Float:rz,
+    A3D_HIT:types[],
+    hitids[],
+    size = sizeof (hitids),
+    worldid = -1,
+    A3D_COLLIDE:flags = A3D_COLLIDE_ALL
+);
+```
+
+## Parameters
+
+| Parameter | Description | Default |
+| --- | --- | --- |
+| `modelid` | Model to place. |  |
+| `Float:x` | Position on the X axis. |  |
+| `Float:y` | Position on the Y axis. |  |
+| `Float:z` | Position on the Z axis. |  |
+| `Float:rx` | Rotation on the X axis. |  |
+| `Float:ry` | Rotation on the Y axis. |  |
+| `Float:rz` | Rotation on the Z axis. |  |
+| `A3D_HIT:types[]` | What each thing found is. |  |
+| `hitids[]` | What each thing found is, as the `hitid` of `A3D_RayCast`. |  |
+| `size` | Room in each array. | `sizeof (hitids)` |
+| `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
+| `A3D_COLLIDE:flags` | What may be found. | `A3D_COLLIDE_ALL` |
+
+## Returns
+
+- The number of things written.
+- `0` when the model has no collision.
+
+## Remarks
+
+The model counts as the convex hull it moves with, which fills its hollows. A chair counts as the block around its legs, seat and back. The answer is exact for solid models and generous for hollow ones.
+
+## Example
+
+Lists what a piece of furniture would touch.
+
+```pawn
+stock ListObstacles(playerid, modelid, Float:x, Float:y, Float:z, Float:angle) {
+    new
+        A3D_HIT:types[8],
+        hitids[8],
+        message[64],
+        count = A3D_OverlapModel(modelid, x, y, z, 0.0, 0.0, angle, types, hitids, .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_MAP)
+    ;
+
+    for (new i; i != count; ++i) {
+        format(message, sizeof (message), "In the way: type %i, id %i.", _:types[i], hitids[i]);
+        SendClientMessage(playerid, -1, message);
+    }
+}
+```
+
+## Related
+
+- [A3D_IsModelColliding](A3D_IsModelColliding): Whether a model would touch anything at a position.
+- [A3D_OverlapBox](A3D_OverlapBox): Find everything a box overlaps, such as the room a vehicle or an object needs.
+- [A3D_CreateStaticObject](A3D_CreateStaticObject): Create a physics object that never moves, shaped like the collision of a model.

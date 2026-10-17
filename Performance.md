@@ -1,0 +1,55 @@
+Every number on this page was measured on one computer with 3DAndreas 0.5.1, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent simulating and working out updates.
+
+## Against ColAndreas
+
+The same queries on ColAndreas 1.5 and on 3DAndreas, over the whole map, measured with `tests/colandreas.pwn`:
+
+| | ColAndreas 1.5 | 3DAndreas |
+| --- | --- | --- |
+| Server ready after launch | 2.8 s | 0.47 s |
+| Private memory of the server | 557 MB | 178 MB |
+| 10,000 rays of 100 metres | 70 ms | 16 ms |
+| 10,000 lines of sight | 70 ms | 14 ms |
+| 10,000 ground heights | 73 ms | 18 ms |
+| 1,000 rays that return every hit | 19 ms | 9 ms |
+| 1,000 contact tests | 7 ms | 2 ms |
+
+A bare server, with neither of them, is ready in 0.25 s and uses 51 MB.
+
+## Queries
+
+| Query | Time per call |
+| --- | --- |
+| [A3D_RayCast](A3D_RayCast), 100 metres | 1.6 µs |
+| [A3D_IsLineOfSight](A3D_IsLineOfSight), 100 metres | 1.4 µs |
+| [A3D_FindGround](A3D_FindGround) | 1.8 µs |
+| [A3D_RayCastAll](A3D_RayCastAll) | 9 µs |
+| [A3D_IsModelColliding](A3D_IsModelColliding) | 2 µs |
+| [A3D_OverlapSphere](A3D_OverlapSphere), 5 metres | 3 µs |
+| [A3D_GetPlayersInCone](A3D_GetPlayersInCone) with sight | 2.4 µs |
+| [A3D_GetWaterLevel](A3D_GetWaterLevel) | 0.2 µs |
+| [A3D_IsPointInWater](A3D_IsPointInWater) | 0.6 µs |
+| [A3D_PredictTrajectory](A3D_PredictTrajectory), landing 60 metres away | 60 µs |
+| [A3D_RemoveBuilding](A3D_RemoveBuilding) | 0.2 ms |
+
+## Physics
+
+`tests/stress.pwn` runs four scenarios for a minute each:
+
+| Scenario | Component time | Updates sent |
+| --- | --- | --- |
+| A pool table, a shot every six seconds | 5.6 ms a second | 38 a second |
+| Eight pool tables, a shot on each every six seconds | 12.2 ms a second | 263 a second |
+| Waves of 100 objects thrown every ten seconds, 50 bots connected | 6.9 ms a second | 362 a second |
+| 500 boxes in an arena, 50 kicked every two seconds, 50 bots connected | 21.7 ms a second | 981 a second |
+| The same 500 boxes at rest | 0.45 ms a second | none |
+
+Objects at rest cost almost nothing, so the cost follows the objects in motion, not the objects created.
+
+## Vehicles
+
+A thousand parked vehicles cost 4.3 ms a second, the check of their positions on every step. With `3dandreas.vehicles` set to `false`, the same server costs 0.43 ms a second. See [Configuration](Configuration).
+
+## Measuring a server
+
+[A3D_GetStats](A3D_GetStats) gives the time of the component and the updates it sent since the start. Read it twice and divide the difference by the seconds between the reads. The time of the callbacks the component calls belongs to the scripts and shows in a Pawn profiler.
