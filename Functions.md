@@ -4,7 +4,7 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 
 | Function | Description |
 | --- | --- |
-| [A3D_CreateObject](A3D_CreateObject) | Create a moving physics object shaped like the collision of a model. |
+| [A3D_CreateObject](A3D_CreateObject) | Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model. |
 | [A3D_CreateSphere](A3D_CreateSphere) | Create a moving physics object shaped like a sphere. |
 | [A3D_CreateBox](A3D_CreateBox) | Create a moving physics object shaped like a box. |
 | [A3D_CreateStaticObject](A3D_CreateStaticObject) | Create a physics object that never moves, shaped like the collision of a model. |

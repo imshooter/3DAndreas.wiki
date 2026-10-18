@@ -3,6 +3,7 @@ The settings live in `config.json` under `3dandreas`. Every one is optional, and
 ```json
 "3dandreas": {
     "database": "scriptfiles/3dandreas/world.db",
+    "models": "scriptfiles/3dandreas/models.json",
     "threads": 2,
     "rate": 60.0,
     "sync_error": 0.1,
@@ -11,6 +12,7 @@ The settings live in `config.json` under `3dandreas`. Every one is optional, and
     "bounce_speed": 0.1,
     "contact_distance": 0.02,
     "draw_distance": 0.0,
+    "max_updates": 1000,
     "floor": -100.0,
     "vehicles": true
 }
@@ -21,6 +23,10 @@ The settings live in `config.json` under `3dandreas`. Every one is optional, and
 ### `database`
 
 The [map database](Map-Database), relative to the folder of the server. When it is the default and the file is missing, the component reads `scriptfiles/colandreas/ColAndreas.cadb` instead, without surfaces, water and model data.
+
+### `models`
+
+The [model settings](Model-Settings), relative to the folder of the server: the shape and the values [A3D_CreateObject](A3D_CreateObject) gives each model it lists. A missing file leaves every model with the collision of the game.
 
 ### `vehicles`
 
@@ -56,11 +62,15 @@ How close in metres two bodies come before a contact between them is kept, ahead
 
 ### `sync_error`
 
-How far in metres the object players see may stray from its body before a new move is sent. [A3D_SetSyncError](A3D_SetSyncError) changes it for one object. A smaller value looks more exact and sends more updates. See [Physics objects](Physics-Objects).
+How far in metres the object players see may stray from its body before a new move is sent. It also bounds the rotation: the object may turn away by the angle that moves its far end by that distance. [A3D_SetSyncError](A3D_SetSyncError) changes it for one object. A smaller value looks more exact and sends more updates. See [Physics objects](Physics-Objects).
 
 ### `sync_horizon`
 
-How many seconds ahead each move sent to players aims, at least `0.05`. A longer horizon sends fewer updates while an object flies straight and needs more corrections when its path bends.
+How many seconds ahead each move sent to players aims, at least `0.05`. A move that would meet something before then ends where the object touches it. A longer horizon sends fewer updates while an object flies straight and needs more corrections when its path bends.
+
+### `max_updates`
+
+The most updates of the objects players see that go out in a second, at least `10`. Each one is a message every player who sees the object acknowledges, and past `network.acks_limit`, 3000 a second by default, open.mp warns and the game of that player falls behind and may crash. When more objects stray at once, the ones furthest off go first and the rest wait. Raise it only with a higher `acks_limit`.
 
 ### `draw_distance`
 

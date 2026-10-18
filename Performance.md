@@ -1,4 +1,4 @@
-Every number on this page was measured on one computer with 3DAndreas 0.5.1, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent simulating and working out updates.
+Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the queries with 3DAndreas 0.5.1 and the physics with 0.6.3. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
 
 ## Against ColAndreas
 
@@ -34,15 +34,17 @@ A bare server, with neither of them, is ready in 0.25 s and uses 51 MB.
 
 ## Physics
 
-`tests/stress.pwn` runs four scenarios for a minute each:
+`tests/stress.pwn` runs four scenarios for a minute each. The time of the component is shown as a share of one core, 10 milliseconds a second being 1%, next to the CPU the whole server used on all its threads, bots and network included:
 
-| Scenario | Component time | Updates sent |
-| --- | --- | --- |
-| A pool table, a shot every six seconds | 5.6 ms a second | 38 a second |
-| Eight pool tables, a shot on each every six seconds | 12.2 ms a second | 263 a second |
-| Waves of 100 objects thrown every ten seconds, 50 bots connected | 6.9 ms a second | 362 a second |
-| 500 boxes in an arena, 50 kicked every two seconds, 50 bots connected | 21.7 ms a second | 981 a second |
-| The same 500 boxes at rest | 0.45 ms a second | none |
+| Scenario | Component, share of one core | Whole server, share of one core | Updates sent |
+| --- | --- | --- | --- |
+| A pool table, a shot every six seconds | 0.5% | 1.5% | 31 a second |
+| Eight pool tables, a shot on each every six seconds | 1.6% | 4.3% | 428 a second |
+| Waves of 100 objects thrown every ten seconds, 50 bots connected | 0.8% | 3.0% | 168 a second |
+| 500 boxes in an arena, 50 kicked every two seconds, 50 bots connected | 2.4% | 7.0% | 790 a second |
+| The 500 boxes at rest | 0.05% | 0.7% | none |
+
+However many objects move at once, no more than `3dandreas.max_updates` updates go out a second, so no client falls behind. See [Configuration](Configuration).
 
 Objects at rest cost almost nothing, so the cost follows the objects in motion, not the objects created.
 

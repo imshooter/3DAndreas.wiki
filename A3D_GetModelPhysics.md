@@ -69,7 +69,7 @@ stock Physic:CreateGameObject(modelid, Float:x, Float:y, Float:z) {
 
 ## Related
 
-- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model.
+- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 - [A3D_SetBounce](A3D_SetBounce): Set how much a physics object bounces.
 - [A3D_SetBuoyancy](A3D_SetBuoyancy): Make a moving physics object float in the water of the map.
 - [A3D_SetDamping](A3D_SetDamping): Set how fast a moving physics object loses speed and spin on its own.

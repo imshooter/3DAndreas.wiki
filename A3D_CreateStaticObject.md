@@ -56,7 +56,7 @@ public OnGameModeInit() {
 
 ## Related
 
-- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model.
+- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 - [A3D_CreateStaticBox](A3D_CreateStaticBox): Create an invisible box that never moves, such as a wall or a floor.
 - [A3D_RemoveBuilding](A3D_RemoveBuilding): Remove the map objects of a model around a point, as `RemoveBuildingForPlayer` does for what players see.
 - [A3D_DestroyObject](A3D_DestroyObject): Destroy a physics object, a static object or a zone, and the global object that shows it.

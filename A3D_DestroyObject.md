@@ -38,5 +38,5 @@ public A3D_OnStopped(Physic:physicid, Float:x, Float:y, Float:z) {
 ## Related
 
 - [A3D_IsValidObject](A3D_IsValidObject): Whether a physics object, a static object or a zone exists.
-- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model.
+- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 - [A3D_OnStopped](A3D_OnStopped): A moving physics object came to rest, or fell below `3dandreas.floor` and was stopped there.

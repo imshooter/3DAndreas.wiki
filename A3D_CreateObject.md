@@ -1,4 +1,6 @@
-Create a moving physics object shaped like the collision of a model.
+Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
+
+A model in `models.json` takes the shape, friction, bounce, damping, rolling friction, buoyancy and sync error the file gives it, and its mass when `mass` is `0.0`. What the file leaves out comes from the model: the mass from the volume of its shape and the density of what most of its collision is made of, the friction and bounce from that material.
 
 ```pawn
 native Physic:A3D_CreateObject(
@@ -9,7 +11,7 @@ native Physic:A3D_CreateObject(
     Float:rx = 0.0,
     Float:ry = 0.0,
     Float:rz = 0.0,
-    Float:mass = 1.0,
+    Float:mass = 0.0,
     worldid = -1
 );
 ```
@@ -25,23 +27,27 @@ native Physic:A3D_CreateObject(
 | `Float:rx` | Rotation on the X axis. | `0.0` |
 | `Float:ry` | Rotation on the Y axis. | `0.0` |
 | `Float:rz` | Rotation on the Z axis. | `0.0` |
-| `Float:mass` | Mass in kilograms. | `1.0` |
+| `Float:mass` | Mass in kilograms, or `0.0` for the mass in `models.json`, or else the one the model gives from its volume. | `0.0` |
 | `worldid` | Virtual world it collides in, or `-1` for every world. | `-1` |
 
 ## Returns
 
 - The physics object.
-- `INVALID_PHYSIC_ID` when the model has no collision, or the world is full.
+- `INVALID_PHYSIC_ID` when the model has no collision and no shape in `models.json`, or the world is full.
 
 ## Remarks
 
-The body moves with the convex hull of the collision of the model, or with its only sphere or box when the collision holds just one. A hollow model, such as a bin or a crate with an open top, moves as a solid block. Something that never moves keeps its exact collision with [A3D_CreateStaticObject](A3D_CreateStaticObject).
+A model listed in [models.json](Model-Settings) moves with the sphere, box, cylinder or collision the file gives it, and starts with its friction, bounce, damping, rolling friction, buoyancy and sync error. Its mass is the one of the file when `mass` is `0.0`, the default, and a mass passed by the script wins.
 
-The model must be in the [map database](Map-Database). It holds every model of the game and the models SA-MP adds, but not the models a server adds with `AddSimpleModel`, which give `INVALID_PHYSIC_ID`.
+A model the file leaves out, and each mass, friction and bounce an entry leaves out, is [estimated](Model-Settings) from the model: the mass from the volume of its shape and the density of what its collision is made of, the friction and bounce from that material. A crate weighs some kilograms and a dumpster some hundreds without a line in the file.
+
+A model the file gives no shape moves with the convex hull of its collision, or with its only sphere or box when the collision holds just one. A hollow model, such as a bin or a crate with an open top, moves as a solid block. Something that never moves keeps its exact collision with [A3D_CreateStaticObject](A3D_CreateStaticObject).
+
+The model must then have collision in the [map database](Map-Database). It holds every model of the game and the models SA-MP adds, but some models have no collision, such as balls and weapons, and the models a server adds with `AddSimpleModel` are not in it. Those give `INVALID_PHYSIC_ID` unless [models.json](Model-Settings) gives them a shape.
 
 The component creates a global object of the same model and moves it with the body. A global object shows in every virtual world. To show the object in one world only, create the body with `-1` as the model and hand a streamer object to [A3D_AttachDynamicObject](A3D_AttachDynamicObject).
 
-A new object is awake and falls at once. It starts with a friction of `0.5`, a bounce of `0.3`, a damping of `0.1` and `0.3` and the standard gravity. A mass of `0.0` or less counts as one kilogram. Fast objects are swept along their path on every step, so they do not pass through thin walls.
+A new object is awake and falls at once. Unless [models.json](Model-Settings) or the material of the model says otherwise, it starts with a friction of `0.5`, a bounce of `0.3`, a damping of `0.1` and `0.3` and the standard gravity. Fast objects are swept along their path on every step, so they do not pass through thin walls.
 
 The object belongs to the script that created it. [A3D_OnCollided](A3D_OnCollided) and [A3D_OnStopped](A3D_OnStopped) are called in that script, and the object is destroyed when that script unloads.
 

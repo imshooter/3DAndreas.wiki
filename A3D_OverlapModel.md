@@ -1,6 +1,6 @@
 Find everything a model would overlap at a position, such as before placing an object.
 
-The model counts as the convex hull it moves with, which covers the gaps of a hollow model.
+The model counts as the shape it moves with: the shape `models.json` gives it, or the convex hull of its collision, which covers the gaps of a hollow model.
 
 ```pawn
 native A3D_OverlapModel(
@@ -39,7 +39,7 @@ native A3D_OverlapModel(
 ## Returns
 
 - The number of things written.
-- `0` when the model has no collision.
+- `0` when the model has no collision and no shape in `models.json`.
 
 ## Remarks
 

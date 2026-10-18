@@ -1,6 +1,6 @@
 Whether a model would touch anything at a position.
 
-Stops at the first thing found, so it is cheaper than `A3D_OverlapModel`. The model counts as the convex hull it moves with.
+Stops at the first thing found, so it is cheaper than `A3D_OverlapModel`. The model counts as the shape it moves with, like in `A3D_OverlapModel`.
 
 ```pawn
 native bool:A3D_IsModelColliding(
@@ -33,7 +33,7 @@ native bool:A3D_IsModelColliding(
 ## Returns
 
 - `true` when it would touch something.
-- `false` when the place is free, or the model has no collision.
+- `false` when the place is free, or the model has no collision and no shape in `models.json`.
 
 ## Remarks
 

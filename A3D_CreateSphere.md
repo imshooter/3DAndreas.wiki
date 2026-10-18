@@ -70,7 +70,7 @@ stock Physic:ThrowBeachBall(playerid) {
 
 ## Related
 
-- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model.
+- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 - [A3D_CreateBox](A3D_CreateBox): Create a moving physics object shaped like a box.
 - [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere): Find the sphere that holds a model, around its position.
 - [A3D_SetVelocity](A3D_SetVelocity): Set the velocity of a moving physics object and wake it up.

@@ -70,7 +70,7 @@ stock Physic:CreateModelBox(modelid, Float:x, Float:y, Float:z, Float:angle, Flo
 
 ## Related
 
-- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model.
+- [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 - [A3D_CreateSphere](A3D_CreateSphere): Create a moving physics object shaped like a sphere.
 - [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox): Find the box that holds a model, around its position.
 - [A3D_CreateStaticBox](A3D_CreateStaticBox): Create an invisible box that never moves, such as a wall or a floor.

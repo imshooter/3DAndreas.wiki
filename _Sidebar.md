@@ -5,6 +5,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Physics objects](Physics-Objects)
+- [Model settings](Model-Settings)
 - [World queries](World-Queries)
 - [The screen](Screen)
 - [Map database](Map-Database)

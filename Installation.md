@@ -12,6 +12,7 @@ Download the latest release from [Releases](https://github.com/imshooter/3DAndre
 | `components/3DAndreas.dll` | The component. open.mp loads every component of the folder. |
 | `qawno/include/3DAndreas.inc` | The include for scripts. |
 | `scriptfiles/3dandreas/world.db` | The [map database](Map-Database). |
+| `scriptfiles/3dandreas/models.json` | The [model settings](Model-Settings): shapes and values of 203 models. |
 | `LICENSE.txt`, `LICENSE-Jolt.txt` | The licenses of 3DAndreas and of Jolt Physics. |
 
 ## The include
@@ -26,10 +27,11 @@ Download the latest release from [Releases](https://github.com/imshooter/3DAndre
 
 ## The first start
 
-The component reads the database and builds the map when the server starts, and writes one line:
+The component reads the database and builds the map when the server starts, then reads the model settings, and writes two lines:
 
 ```
-3DAndreas 0.5.1: 38995 map objects from 11339 models, 307 water polygons and 179 surfaces of scriptfiles/3dandreas/world.db, read in 119 ms and built in 123 ms, 2 threads
+3DAndreas 0.6.3: 38995 map objects from 11339 models, 307 water polygons and 179 surfaces of scriptfiles/3dandreas/world.db, read in 121 ms and built in 137 ms, 2 threads
+3DAndreas 0.6.3: 203 models described by scriptfiles/3dandreas/models.json, read in 1.2 ms
 ```
 
 Two warnings may come instead:
