@@ -3,6 +3,12 @@
 
 3DAndreas is an open.mp component that simulates physics on the map of San Andreas with [Jolt Physics](https://github.com/jrouwe/JoltPhysics) and answers questions about that map. Physics objects fall, roll, bounce and float, and players see them move. Scripts ask what a ray hits, where the ground is, what a shape overlaps, where the water lies and what a player has on screen.
 
+## Demo
+
+[![Physics demo of 3DAndreas on open.mp](https://img.youtube.com/vi/Szcq4VUscAc/maxresdefault.jpg)](https://youtu.be/Szcq4VUscAc)
+
+Physics objects moved by 3DAndreas, recorded in the game on an open.mp server. The picture opens the video on YouTube.
+
 This wiki describes version 0.6.3.
 
 ## Guides
