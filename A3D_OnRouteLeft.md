@@ -1,4 +1,6 @@
-A player strayed more than 30 metres from the route shown to them. It is not called again until they come back within 15 metres.
+A player strayed from the route shown to them.
+
+A player strays when they are 30 metres farther from the route than the nearest they have been to it, so a route shown to a player who is away from it, as in a car park beside the road, waits until they move off. It is not called again until they come back within 15 metres of that distance.
 
 ```pawn
 public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance)
@@ -14,7 +16,7 @@ public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance)
 
 ## Remarks
 
-The component checks five times a second. The callback comes once when the player is more than 30 metres from the route, and not again until they come back within 15 metres. A new route from where the player is, as a GPS finds, brings them back. It is called in the script that found the route.
+The component checks five times a second. The callback comes once when the player is 30 metres farther from the route than the nearest they have been to it, and not again until they come back within 15 metres of that distance. So a route shown to a player who is away from it, as in a car park beside the road, waits until they move off instead of calling it at once. A new route from where the player is, as a GPS finds, brings them back. It is called in the script that found the route.
 
 ## Example
 
@@ -38,8 +40,8 @@ public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance) {
         return 1;
     }
 
-    A3D_DestroyRoute(routeid);
     A3D_ShowRouteForPlayer(playerid, found);
+    A3D_DestroyRoute(routeid);
 
     return 1;
 }

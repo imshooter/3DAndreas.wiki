@@ -44,7 +44,7 @@ With the [navigation mesh](Navigation-Mesh), a walk shorter than 500 metres goes
 
 ## Showing a route
 
-[A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer) draws a route on the radar and the map of a player, and moves the line on as they go, five times a second. The line is made of gang zones sent straight to the client of the player, so it takes no gang zone of the server and no memory there. [A3D_OnRouteArrived](A3D_OnRouteArrived) and [A3D_OnRouteLeft](A3D_OnRouteLeft) tell the script when the player arrives or strays.
+[A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer) draws a route on the radar and the map of a player, and moves the line on as they go, five times a second. The line is made of gang zones sent straight to the client of the player, so it takes no gang zone of the server and no memory there. [A3D_OnRouteArrived](A3D_OnRouteArrived) and [A3D_OnRouteLeft](A3D_OnRouteLeft) tell the script when the player arrives or strays, and [A3D_OnRouteAdvanced](A3D_OnRouteAdvanced) when the next turn or the distance to it changes.
 
 ## A GPS
 

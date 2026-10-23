@@ -207,4 +207,5 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_OnEntered](A3D_OnEntered) | A moving physics object entered a zone. |
 | [A3D_OnLeft](A3D_OnLeft) | A moving physics object left a zone. |
 | [A3D_OnRouteArrived](A3D_OnRouteArrived) | A player reached the end of the route shown to them. The route stays on the map until it is hidden or destroyed. |
-| [A3D_OnRouteLeft](A3D_OnRouteLeft) | A player strayed more than 30 metres from the route shown to them. It is not called again until they come back within 15 metres. |
+| [A3D_OnRouteLeft](A3D_OnRouteLeft) | A player strayed from the route shown to them. |
+| [A3D_OnRouteAdvanced](A3D_OnRouteAdvanced) | A player moved along the route shown to them: the next turn or the distance to it changed. |

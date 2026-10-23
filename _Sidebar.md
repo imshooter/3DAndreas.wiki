@@ -251,5 +251,6 @@
 - [A3D_OnLeft](A3D_OnLeft)
 - [A3D_OnRouteArrived](A3D_OnRouteArrived)
 - [A3D_OnRouteLeft](A3D_OnRouteLeft)
+- [A3D_OnRouteAdvanced](A3D_OnRouteAdvanced)
 
 </details>

@@ -59,7 +59,8 @@ stock bool:LeadPlayer(playerid, Float:x, Float:y, Float:z) {
         Float:fromZ,
         Float:heading = -1.0,
         vehicleid = GetPlayerVehicleID(playerid),
-        Route:routeid
+        Route:routeid,
+        Route:shown = A3D_GetPlayerRoute(playerid)
     ;
 
     GetPlayerPos(playerid, fromX, fromY, fromZ);
@@ -74,9 +75,10 @@ stock bool:LeadPlayer(playerid, Float:x, Float:y, Float:z) {
         return false;
     }
 
-    A3D_DestroyRoute(A3D_GetPlayerRoute(playerid));
+    A3D_ShowRouteForPlayer(playerid, routeid);
+    A3D_DestroyRoute(shown);
 
-    return A3D_ShowRouteForPlayer(playerid, routeid);
+    return true;
 }
 ```
 

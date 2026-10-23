@@ -31,9 +31,9 @@ Download the latest release from [Releases](https://github.com/imshooter/3DAndre
 The component reads the database and builds the map when the server starts, then reads the model settings, and writes two lines. The routes and the navigation mesh are made ready on threads of their own, and a third line tells when they are, about a second later:
 
 ```
-3DAndreas 0.7.0: 38995 map objects from 11339 models, 307 water polygons and 179 surfaces of scriptfiles/3dandreas/world.db, read in 129 ms and built in 144 ms, 2 threads
-3DAndreas 0.7.0: 203 models described by scriptfiles/3dandreas/models.json, read in 1.2 ms
-3DAndreas 0.7.0: routes on 2304 road and 10913 path junctions, and 20695 tiles of navigation mesh in 56.9 MB, ready in 0.7 s
+3DAndreas 0.7.1: 38995 map objects from 11339 models, 307 water polygons and 179 surfaces of scriptfiles/3dandreas/world.db, read in 129 ms and built in 144 ms, 2 threads
+3DAndreas 0.7.1: 203 models described by scriptfiles/3dandreas/models.json, read in 1.2 ms
+3DAndreas 0.7.1: routes on 2304 road and 10913 path junctions, and 20695 tiles of navigation mesh in 56.9 MB, ready in 0.7 s
 ```
 
 Without `navmesh.db`, the third line ends with `without scriptfiles/3dandreas/navmesh.db` instead. A database built before 0.7.0 holds no paths, so it gives no routes.

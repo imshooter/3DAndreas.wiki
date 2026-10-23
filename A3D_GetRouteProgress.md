@@ -76,5 +76,5 @@ stock UpdateDirections(playerid, Route:routeid, PlayerText:text) {
 
 - [A3D_GetRouteTurn](A3D_GetRouteTurn): Read a turn of a route, at a junction where more than two ways meet.
 - [A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer): Show a route on the radar and the map of a player as a line, which moves on as they go.
-- [A3D_OnRouteLeft](A3D_OnRouteLeft): A player strayed more than 30 metres from the route shown to them. It is not called again until they come back within 15 metres.
+- [A3D_OnRouteLeft](A3D_OnRouteLeft): A player strayed from the route shown to them.
 - [A3D_OnRouteArrived](A3D_OnRouteArrived): A player reached the end of the route shown to them. The route stays on the map until it is hidden or destroyed.

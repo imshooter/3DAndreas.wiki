@@ -29,5 +29,5 @@ public A3D_OnRouteArrived(playerid, Route:routeid) {
 ## Related
 
 - [A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer): Show a route on the radar and the map of a player as a line, which moves on as they go.
-- [A3D_OnRouteLeft](A3D_OnRouteLeft): A player strayed more than 30 metres from the route shown to them. It is not called again until they come back within 15 metres.
+- [A3D_OnRouteLeft](A3D_OnRouteLeft): A player strayed from the route shown to them.
 - [A3D_GetRouteProgress](A3D_GetRouteProgress): Find where a point is along a route: the distance left, the distance from the route and the next turn.
