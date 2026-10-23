@@ -162,6 +162,42 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset) | Find where a point of the world lies relative to a vehicle, such as whether a player stands behind it. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition) | Find where a part of a vehicle lies in the world, such as the boot for a player to open it or the petrol cap to refuel. |
 
+## Routes
+
+| Function | Description |
+| --- | --- |
+| [A3D_FindRoute](A3D_FindRoute) | Find the best route between two points along the paths of the game. |
+| [A3D_DestroyRoute](A3D_DestroyRoute) | Destroy a route, and hide it from the players it is shown to. |
+| [A3D_IsValidRoute](A3D_IsValidRoute) | Whether a route exists. |
+| [A3D_GetRouteLength](A3D_GetRouteLength) | Length of a route, in metres. |
+| [A3D_GetRouteTime](A3D_GetRouteTime) | Time a route takes, in seconds. |
+| [A3D_GetRoutePointCount](A3D_GetRoutePointCount) | Number of points of a route, from its start to its end. |
+| [A3D_GetRoutePoint](A3D_GetRoutePoint) | Read a point of a route. |
+| [A3D_GetRoutePoints](A3D_GetRoutePoints) | Copy points of a route into three arrays. |
+| [A3D_GetRouteTurnCount](A3D_GetRouteTurnCount) | Number of turns of a route. |
+| [A3D_GetRouteTurn](A3D_GetRouteTurn) | Read a turn of a route, at a junction where more than two ways meet. |
+| [A3D_GetRouteProgress](A3D_GetRouteProgress) | Find where a point is along a route: the distance left, the distance from the route and the next turn. |
+| [A3D_MeasureRoute](A3D_MeasureRoute) | Measure the best route between two points without keeping it, which is faster than finding it. |
+| [A3D_FindNearestByRoute](A3D_FindNearestByRoute) | Find which of several points the best route from a point reaches first, such as the nearest hospital by road rather than in a straight line. |
+| [A3D_GetNearestPathPoint](A3D_GetNearestPathPoint) | Find the nearest point of a path a route can use, and the direction of the path there. |
+
+## Route display
+
+| Function | Description |
+| --- | --- |
+| [A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer) | Show a route on the radar and the map of a player as a line, which moves on as they go. |
+| [A3D_HideRouteForPlayer](A3D_HideRouteForPlayer) | Hide the route shown to a player. |
+| [A3D_GetPlayerRoute](A3D_GetPlayerRoute) | The route shown to a player. |
+
+## Walking
+
+| Function | Description |
+| --- | --- |
+| [A3D_IsWalkMeshLoaded](A3D_IsWalkMeshLoaded) | Whether the navigation mesh was read. A call made while the server starts waits for it. |
+| [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint) | Find the nearest point of the navigation mesh, where a pedestrian can stand. |
+| [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint) | Find a random point of the navigation mesh within a radius, which can be walked to from the centre, such as where an actor wanders next. |
+| [A3D_WalkRayCast](A3D_WalkRayCast) | Find where a straight walk between two points is stopped by a wall, a building, a ledge or the water. |
+
 ## Callbacks
 
 | Function | Description |
@@ -170,3 +206,5 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_OnStopped](A3D_OnStopped) | A moving physics object came to rest, or fell below `3dandreas.floor` and was stopped there. |
 | [A3D_OnEntered](A3D_OnEntered) | A moving physics object entered a zone. |
 | [A3D_OnLeft](A3D_OnLeft) | A moving physics object left a zone. |
+| [A3D_OnRouteArrived](A3D_OnRouteArrived) | A player reached the end of the route shown to them. The route stays on the map until it is hidden or destroyed. |
+| [A3D_OnRouteLeft](A3D_OnRouteLeft) | A player strayed more than 30 metres from the route shown to them. It is not called again until they come back within 15 metres. |

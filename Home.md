@@ -1,7 +1,7 @@
 > [!NOTE]
 > 3DAndreas is experimental and already runs in production. Its natives may still change from one version to the next. It was made with Claude Opus 5.5, a model by [Anthropic](https://www.anthropic.com).
 
-3DAndreas is an open.mp component that simulates physics on the map of San Andreas with [Jolt Physics](https://github.com/jrouwe/JoltPhysics) and answers questions about that map. Physics objects fall, roll, bounce and float, and players see them move. Scripts ask what a ray hits, where the ground is, what a shape overlaps, where the water lies and what a player has on screen.
+3DAndreas is an open.mp component that simulates physics on the map of San Andreas with [Jolt Physics](https://github.com/jrouwe/JoltPhysics), answers questions about that map and finds routes across it. Physics objects fall, roll, bounce and float, and players see them move. Scripts ask what a ray hits, where the ground is, what a shape overlaps, where the water lies, what a player has on screen, and the way to anywhere by road or on foot.
 
 ## Demo
 
@@ -9,7 +9,7 @@
 
 Physics objects moved by 3DAndreas, recorded in the game on an open.mp server. The picture opens the video on YouTube.
 
-This wiki describes version 0.6.3.
+This wiki describes version 0.7.0.
 
 ## Guides
 
@@ -19,6 +19,8 @@ This wiki describes version 0.6.3.
 - [Model settings](Model-Settings): `models.json`, the shape and the values each model starts with.
 - [World queries](World-Queries): what rays, sweeps and overlaps see and what they answer.
 - [The screen](Screen): how the camera of a player becomes a screen in text draw units.
+- [Routes](Routes): the roads and paths of the game, how routes are found and shown to players.
+- [Navigation mesh](Navigation-Mesh): where a pedestrian can walk, how to build it and what it costs.
 - [Map database](Map-Database): what `world.db` holds, how to build it and its format.
 - [Coming from ColAndreas](Coming-from-ColAndreas): the differences and the native that replaces each function.
 - [Performance](Performance): what each query and each kind of load costs.
@@ -26,7 +28,7 @@ This wiki describes version 0.6.3.
 ## Reference
 
 - [Functions](Functions): every native, the stock and the callbacks, by subject.
-- [Collision flags](Collision-Flags), [Hit types](Hit-Types), [Surfaces](Surfaces) and [Vehicle parts](Vehicle-Parts): the constants of the include.
+- [Collision flags](Collision-Flags), [Hit types](Hit-Types), [Surfaces](Surfaces), [Vehicle parts](Vehicle-Parts), [Route types](Route-Types) and [Turns](Turns): the constants of the include.
 
 ## A first script
 
@@ -64,4 +66,4 @@ public A3D_OnStopped(Physic:physicid, Float:x, Float:y, Float:z) {
 }
 ```
 
-[`examples/playground.pwn`](https://github.com/imshooter/3DAndreas/blob/main/examples/playground.pwn) in the repository is a filterscript with a command for each kind of feature.
+[`examples/playground.pwn`](https://github.com/imshooter/3DAndreas/blob/main/examples/playground.pwn) in the repository is a filterscript with a command for each kind of feature, and [`examples/gps.pwn`](https://github.com/imshooter/3DAndreas/blob/main/examples/gps.pwn) a GPS that leads a player to the place they mark on the map.

@@ -8,6 +8,8 @@
 - [Model settings](Model-Settings)
 - [World queries](World-Queries)
 - [The screen](Screen)
+- [Routes](Routes)
+- [Navigation mesh](Navigation-Mesh)
 - [Map database](Map-Database)
 - [Coming from ColAndreas](Coming-from-ColAndreas)
 - [Performance](Performance)
@@ -19,6 +21,8 @@
 - [Hit types](Hit-Types)
 - [Surfaces](Surfaces)
 - [Vehicle parts](Vehicle-Parts)
+- [Route types](Route-Types)
+- [Turns](Turns)
 
 **Functions**
 
@@ -200,11 +204,52 @@
 </details>
 
 <details>
+<summary>Routes</summary>
+
+- [A3D_FindRoute](A3D_FindRoute)
+- [A3D_DestroyRoute](A3D_DestroyRoute)
+- [A3D_IsValidRoute](A3D_IsValidRoute)
+- [A3D_GetRouteLength](A3D_GetRouteLength)
+- [A3D_GetRouteTime](A3D_GetRouteTime)
+- [A3D_GetRoutePointCount](A3D_GetRoutePointCount)
+- [A3D_GetRoutePoint](A3D_GetRoutePoint)
+- [A3D_GetRoutePoints](A3D_GetRoutePoints)
+- [A3D_GetRouteTurnCount](A3D_GetRouteTurnCount)
+- [A3D_GetRouteTurn](A3D_GetRouteTurn)
+- [A3D_GetRouteProgress](A3D_GetRouteProgress)
+- [A3D_MeasureRoute](A3D_MeasureRoute)
+- [A3D_FindNearestByRoute](A3D_FindNearestByRoute)
+- [A3D_GetNearestPathPoint](A3D_GetNearestPathPoint)
+
+</details>
+
+<details>
+<summary>Route display</summary>
+
+- [A3D_ShowRouteForPlayer](A3D_ShowRouteForPlayer)
+- [A3D_HideRouteForPlayer](A3D_HideRouteForPlayer)
+- [A3D_GetPlayerRoute](A3D_GetPlayerRoute)
+
+</details>
+
+<details>
+<summary>Walking</summary>
+
+- [A3D_IsWalkMeshLoaded](A3D_IsWalkMeshLoaded)
+- [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint)
+- [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint)
+- [A3D_WalkRayCast](A3D_WalkRayCast)
+
+</details>
+
+<details>
 <summary>Callbacks</summary>
 
 - [A3D_OnCollided](A3D_OnCollided)
 - [A3D_OnStopped](A3D_OnStopped)
 - [A3D_OnEntered](A3D_OnEntered)
 - [A3D_OnLeft](A3D_OnLeft)
+- [A3D_OnRouteArrived](A3D_OnRouteArrived)
+- [A3D_OnRouteLeft](A3D_OnRouteLeft)
 
 </details>

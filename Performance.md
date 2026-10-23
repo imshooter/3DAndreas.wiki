@@ -1,4 +1,4 @@
-Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the queries with 3DAndreas 0.5.1 and the physics with 0.6.3. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
+Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the queries with 3DAndreas 0.5.1, the physics with 0.6.3 and the routes with 0.7.0. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
 
 ## Against ColAndreas
 
@@ -33,6 +33,37 @@ A bare server, with neither of them, is ready in 0.25 s and uses 51 MB.
 | [A3D_IsPointInWater](A3D_IsPointInWater) | 0.6 µs |
 | [A3D_PredictTrajectory](A3D_PredictTrajectory), landing 60 metres away | 60 µs |
 | [A3D_RemoveBuilding](A3D_RemoveBuilding) | 0.2 ms |
+
+## Routes
+
+| Question | Time per call |
+| --- | --- |
+| [A3D_FindRoute](A3D_FindRoute) across the map, with its points | 30 to 50 µs |
+| [A3D_MeasureRoute](A3D_MeasureRoute) across the map | 10 to 20 µs |
+| [A3D_FindNearestByRoute](A3D_FindNearestByRoute) of 50 places | 0.3 ms |
+| [A3D_GetNearestPathPoint](A3D_GetNearestPathPoint) | 1 to 2 µs |
+| [A3D_GetRouteProgress](A3D_GetRouteProgress) on a route of 400 points | 1 to 5 µs |
+| [A3D_FindRoute](A3D_FindRoute) on foot, 100 metres on the navigation mesh | 10 µs |
+| [A3D_FindRoute](A3D_FindRoute) on foot across a city, on the paths and the mesh | 50 µs |
+| [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint) | 1 µs |
+| [A3D_WalkRayCast](A3D_WalkRayCast), 80 metres | 2 µs |
+| [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint), 60 metres | 30 µs |
+
+The contraction hierarchies take about a second to build when the server starts, on threads of their own. The routes take about 30 MB of memory, two thirds of it for walks, and the navigation mesh about 65 MB. See [Routes](Routes).
+
+### Against a GPS plugin
+
+[samp-gps-plugin](https://github.com/AmyrAhmady/samp-gps-plugin) 1.4.1 finds paths with A* over the nodes of a file of its own, and gives the node nearest to a point. The same five routes on the same server, `tests/compare.pwn`:
+
+| Route | Plugin, length | Plugin, path | Plugin, nearest node | 3DAndreas, length | 3DAndreas, route with its points |
+| --- | --- | --- | --- | --- | --- |
+| Grove Street to the Doherty garage | 6,586 m | 4.0 ms | 6.4 ms | 6,923 m | 48 µs |
+| The Doherty garage to Four Dragons | 5,699 m | 2.4 ms | 6.2 ms | 5,697 m | 30 µs |
+| Four Dragons to Angel Pine | 7,382 m | 4.6 ms | 6.2 ms | 7,387 m | 50 µs |
+| Angel Pine to the Market | 4,571 m | 0.8 ms | 6.2 ms | 4,571 m | 30 µs |
+| The Market to Grove Street | 1,644 m | 0.4 ms | 6.2 ms | 1,525 m | 29 µs |
+
+A route with the plugin also needs the nodes nearest to both ends, so it costs between 13 and 17 ms against tens of microseconds. The lengths are those of `A3D_ROUTE_SHORTEST`, which weighs distance as the plugin does. The file of the plugin marks 961 of its links one way, where the game marks 11,524, so the shorter route it finds from Grove Street goes against the traffic. The route from the Market is shorter with 3DAndreas because it starts on the road beside the point rather than at the nearest node.
 
 ## Physics
 

@@ -4,6 +4,7 @@ The settings live in `config.json` under `3dandreas`. Every one is optional, and
 "3dandreas": {
     "database": "scriptfiles/3dandreas/world.db",
     "models": "scriptfiles/3dandreas/models.json",
+    "navmesh": "scriptfiles/3dandreas/navmesh.db",
     "threads": 2,
     "rate": 60.0,
     "sync_error": 0.1,
@@ -27,6 +28,10 @@ The [map database](Map-Database), relative to the folder of the server. When it 
 ### `models`
 
 The [model settings](Model-Settings), relative to the folder of the server: the shape and the values [A3D_CreateObject](A3D_CreateObject) gives each model it lists. A missing file leaves every model with the collision of the game.
+
+### `navmesh`
+
+The [navigation mesh](Navigation-Mesh), relative to the folder of the server. A missing file leaves walks on the paths of the game, and the natives that ask where a pedestrian can walk fail. Leaving it out saves about 65 MB of memory.
 
 ### `vehicles`
 
