@@ -12,6 +12,7 @@ The settings live in `config.json` under `3dandreas`. Every one is optional, and
     "collision_speed": 1.0,
     "bounce_speed": 0.1,
     "contact_distance": 0.02,
+    "contact_cache": false,
     "draw_distance": 0.0,
     "max_updates": 1000,
     "floor": -100.0,
@@ -62,6 +63,10 @@ The slowest impact, in metres per second, that bounces. Slower contacts stop dea
 ### `contact_distance`
 
 How close in metres two bodies come before a contact between them is kept, ahead of the touch. The default suits nearly every use.
+
+### `contact_cache`
+
+Whether two bodies that barely moved since the last step keep the contacts of that step instead of finding them again. It saves time on piles of resting bodies. A body that rolls slower than about 1 mm a step then rolls on a stale contact, which keeps it rolling and sinks it into what it rolls on, so balls on a table never come to rest. Leave it off unless many resting bodies cost too much.
 
 ## What players see
 

@@ -1,1 +1,1 @@
-3DAndreas 0.7.1 · [Repository](https://github.com/imshooter/3DAndreas) · [Releases](https://github.com/imshooter/3DAndreas/releases) · [MIT License](https://github.com/imshooter/3DAndreas/blob/main/LICENSE)
+3DAndreas 0.7.2 · [Repository](https://github.com/imshooter/3DAndreas) · [Releases](https://github.com/imshooter/3DAndreas/releases) · [MIT License](https://github.com/imshooter/3DAndreas/blob/main/LICENSE)

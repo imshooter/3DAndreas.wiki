@@ -11,6 +11,7 @@
 - [Routes](Routes)
 - [Navigation mesh](Navigation-Mesh)
 - [Map database](Map-Database)
+- [Other components](Other-Components)
 - [Coming from ColAndreas](Coming-from-ColAndreas)
 - [Performance](Performance)
 
