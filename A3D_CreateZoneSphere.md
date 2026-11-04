@@ -1,7 +1,14 @@
 Create a sphere shaped zone that reports moving physics objects entering and leaving it.
 
 ```pawn
-native Physic:A3D_CreateZoneSphere(Float:radius, Float:x, Float:y, Float:z, worldid = -1);
+native Physic:A3D_CreateZoneSphere(
+    Float:radius,
+    Float:x,
+    Float:y,
+    Float:z,
+    worldid = -1,
+    interiorid = -1
+);
 ```
 
 ## Parameters
@@ -13,6 +20,7 @@ native Physic:A3D_CreateZoneSphere(Float:radius, Float:x, Float:y, Float:z, worl
 | `Float:y` | Position on the Y axis. |  |
 | `Float:z` | Position on the Z axis. |  |
 | `worldid` | Virtual world it watches, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

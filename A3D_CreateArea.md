@@ -10,7 +10,8 @@ stock bool:A3D_CreateArea(
     Float:maxZ,
     Physic:walls[4],
     worldid = -1,
-    Float:width = 0.2
+    Float:width = 0.2,
+    interiorid = -1
 )
 ```
 
@@ -27,6 +28,7 @@ stock bool:A3D_CreateArea(
 | `Physic:walls[4]` | The four walls created, south, north, west and east. |  |
 | `worldid` | Virtual world they collide in, or `-1` for every world. | `-1` |
 | `Float:width` | Thickness of each wall, outside the rectangle. | `0.2` |
+| `interiorid` | Interior they collide in, or `-1` for every interior. | `-1` |
 
 ## Returns
 

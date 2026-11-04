@@ -1,9 +1,9 @@
 Whether a point lies in the water of the map.
 
-The point must be under the surface with nothing of the map between them, so the pool of an interior placed above the city does not flood the streets below it.
+The point must be under the surface with nothing of the map between them, so the pool of an interior placed above the city does not flood the streets below it. Water has no interior metadata, so this occlusion includes the map geometry of every interior.
 
 ```pawn
-native bool:A3D_IsPointInWater(Float:x, Float:y, Float:z, &Float:depth = 0.0);
+native bool:A3D_IsPointInWater(Float:x, Float:y, Float:z, &Float:depth = 0.0, worldid = -1);
 ```
 
 ## Parameters
@@ -14,6 +14,7 @@ native bool:A3D_IsPointInWater(Float:x, Float:y, Float:z, &Float:depth = 0.0);
 | `Float:y` | Point on the Y axis. |  |
 | `Float:z` | Point on the Z axis. |  |
 | `&Float:depth` | How far under the surface the point lies. | `0.0` |
+| `worldid` | World of the map geometry above the point, or `-1` for every world. | `-1` |
 
 ## Returns
 

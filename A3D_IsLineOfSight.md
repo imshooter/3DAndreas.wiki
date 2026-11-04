@@ -11,7 +11,8 @@ native bool:A3D_IsLineOfSight(
     Float:y2,
     Float:z2,
     worldid = -1,
-    A3D_COLLIDE:flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+    A3D_COLLIDE:flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC,
+    interiorid = -1
 );
 ```
 
@@ -27,6 +28,7 @@ native bool:A3D_IsLineOfSight(
 | `Float:z2` | Second point on the Z axis. |  |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What blocks the sight, the map and static objects by default. | `A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

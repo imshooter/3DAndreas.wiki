@@ -41,6 +41,8 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetRotation](A3D_GetRotation) | The rotation of a physics object, as an object rotation. |
 | [A3D_SetWorld](A3D_SetWorld) | Move a physics object, a static object or a zone to another virtual world. |
 | [A3D_GetWorld](A3D_GetWorld) | The virtual world of a physics object. |
+| [A3D_SetInterior](A3D_SetInterior) | Move a physics object, a static object or a zone to another interior. A streamer object shown with it keeps its own interior. |
+| [A3D_GetInterior](A3D_GetInterior) | The interior of a physics object. |
 
 ## Behaviour
 

@@ -15,7 +15,8 @@ native A3D_OverlapModel(
     hitids[],
     size = sizeof (hitids),
     worldid = -1,
-    A3D_COLLIDE:flags = A3D_COLLIDE_ALL
+    A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
+    interiorid = -1
 );
 ```
 
@@ -35,6 +36,7 @@ native A3D_OverlapModel(
 | `size` | Room in each array. | `sizeof (hitids)` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What may be found. | `A3D_COLLIDE_ALL` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

@@ -21,7 +21,8 @@ native bool:A3D_PredictTrajectory(
     Float:gravity = 9.81,
     Float:duration = 10.0,
     worldid = -1,
-    A3D_COLLIDE:flags = A3D_COLLIDE_ALL
+    A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
+    interiorid = -1
 );
 ```
 
@@ -47,6 +48,7 @@ native bool:A3D_PredictTrajectory(
 | `Float:duration` | Longest flight followed, in seconds. | `10.0` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What it may land on. | `A3D_COLLIDE_ALL` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

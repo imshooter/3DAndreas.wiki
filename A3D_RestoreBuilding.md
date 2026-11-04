@@ -3,7 +3,15 @@ Bring back map objects removed by `A3D_RemoveBuilding`.
 Restoring for every world undoes every removal of a map object. A map object removed for every world comes back only when it is restored for every world.
 
 ```pawn
-native A3D_RestoreBuilding(modelid, Float:x, Float:y, Float:z, Float:radius, worldid = -1);
+native A3D_RestoreBuilding(
+    modelid,
+    Float:x,
+    Float:y,
+    Float:z,
+    Float:radius,
+    worldid = -1,
+    interiorid = -1
+);
 ```
 
 ## Parameters
@@ -16,6 +24,7 @@ native A3D_RestoreBuilding(modelid, Float:x, Float:y, Float:z, Float:radius, wor
 | `Float:z` | Centre on the Z axis. |  |
 | `Float:radius` | Distance from the centre to the position of the map objects. |  |
 | `worldid` | Virtual world they come back in, or `-1` for every world. | `-1` |
+| `interiorid` | IPL interior of the placements, or `-1` for every interior. | `-1` |
 
 ## Returns
 

@@ -12,7 +12,8 @@ native bool:A3D_IsModelColliding(
     Float:ry = 0.0,
     Float:rz = 0.0,
     worldid = -1,
-    A3D_COLLIDE:flags = A3D_COLLIDE_ALL
+    A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
+    interiorid = -1
 );
 ```
 
@@ -29,6 +30,7 @@ native bool:A3D_IsModelColliding(
 | `Float:rz` | Rotation on the Z axis. | `0.0` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What may be touched. | `A3D_COLLIDE_ALL` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

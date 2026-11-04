@@ -12,7 +12,8 @@ native Physic:A3D_CreateObject(
     Float:ry = 0.0,
     Float:rz = 0.0,
     Float:mass = 0.0,
-    worldid = -1
+    worldid = -1,
+    interiorid = -1
 );
 ```
 
@@ -29,6 +30,7 @@ native Physic:A3D_CreateObject(
 | `Float:rz` | Rotation on the Z axis. | `0.0` |
 | `Float:mass` | Mass in kilograms, or `0.0` for the mass in `models.json`, or else the one the model gives from its volume. | `0.0` |
 | `worldid` | Virtual world it collides in, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

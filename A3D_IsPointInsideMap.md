@@ -3,7 +3,14 @@ Whether a point lies inside the collision of the map, such as a player who fell 
 The surface above the point must be seen from behind and no floor below it seen from above. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
 
 ```pawn
-native bool:A3D_IsPointInsideMap(Float:x, Float:y, Float:z, &Float:depth = 0.0, worldid = -1);
+native bool:A3D_IsPointInsideMap(
+    Float:x,
+    Float:y,
+    Float:z,
+    &Float:depth = 0.0,
+    worldid = -1,
+    interiorid = -1
+);
 ```
 
 ## Parameters
@@ -15,6 +22,7 @@ native bool:A3D_IsPointInsideMap(Float:x, Float:y, Float:z, &Float:depth = 0.0, 
 | `Float:z` | Point on the Z axis. |  |
 | `&Float:depth` | How far under the surface above it the point lies, `0.0` in a box or a sphere. | `0.0` |
 | `worldid` | Virtual world, for the map objects removed in it, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

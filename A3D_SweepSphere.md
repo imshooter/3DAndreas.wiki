@@ -18,7 +18,8 @@ native bool:A3D_SweepSphere(
     &hitid = 0,
     &material = 0,
     worldid = -1,
-    A3D_COLLIDE:flags = A3D_COLLIDE_ALL
+    A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
+    interiorid = -1
 );
 ```
 
@@ -41,6 +42,7 @@ native bool:A3D_SweepSphere(
 | `&material` | Surface of the game touched, see `A3D_GetMaterialName`. | `0` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What the sphere may touch. | `A3D_COLLIDE_ALL` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

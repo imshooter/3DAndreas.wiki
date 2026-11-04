@@ -11,7 +11,8 @@ native Physic:A3D_CreateStaticBox(
     Float:rx = 0.0,
     Float:ry = 0.0,
     Float:rz = 0.0,
-    worldid = -1
+    worldid = -1,
+    interiorid = -1
 );
 ```
 
@@ -29,6 +30,7 @@ native Physic:A3D_CreateStaticBox(
 | `Float:ry` | Rotation on the Y axis. | `0.0` |
 | `Float:rz` | Rotation on the Z axis. | `0.0` |
 | `worldid` | Virtual world it collides in, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

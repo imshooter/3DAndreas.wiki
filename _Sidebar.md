@@ -69,6 +69,8 @@
 - [A3D_GetRotation](A3D_GetRotation)
 - [A3D_SetWorld](A3D_SetWorld)
 - [A3D_GetWorld](A3D_GetWorld)
+- [A3D_SetInterior](A3D_SetInterior)
+- [A3D_GetInterior](A3D_GetInterior)
 
 </details>
 

@@ -3,7 +3,15 @@ Remove the map objects of a model around a point, as `RemoveBuildingForPlayer` d
 A removal may hold for one virtual world only. Physics objects resting on a removed map object wake up and fall.
 
 ```pawn
-native A3D_RemoveBuilding(modelid, Float:x, Float:y, Float:z, Float:radius, worldid = -1);
+native A3D_RemoveBuilding(
+    modelid,
+    Float:x,
+    Float:y,
+    Float:z,
+    Float:radius,
+    worldid = -1,
+    interiorid = -1
+);
 ```
 
 ## Parameters
@@ -16,6 +24,7 @@ native A3D_RemoveBuilding(modelid, Float:x, Float:y, Float:z, Float:radius, worl
 | `Float:z` | Centre on the Z axis. |  |
 | `Float:radius` | Distance from the centre to the position of the map objects. |  |
 | `worldid` | Virtual world they are removed in, or `-1` for every world. | `-1` |
+| `interiorid` | IPL interior of the placements, or `-1` for every interior. | `-1` |
 
 ## Returns
 

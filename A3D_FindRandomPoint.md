@@ -13,7 +13,8 @@ native bool:A3D_FindRandomPoint(
     &Float:spotZ,
     Float:height = 5.0,
     Float:clearance = 0.5,
-    worldid = -1
+    worldid = -1,
+    interiorid = -1
 );
 ```
 
@@ -31,6 +32,7 @@ native bool:A3D_FindRandomPoint(
 | `Float:height` | How far above and below `z` the ground is looked for. Inside a building it must stay under the ceiling. | `5.0` |
 | `Float:clearance` | Radius of the room needed. | `0.5` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

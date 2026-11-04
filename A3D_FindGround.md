@@ -10,7 +10,8 @@ native bool:A3D_FindGround(
     &Float:groundZ,
     worldid = -1,
     A3D_COLLIDE:flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC,
-    Float:depth = 1000.0
+    Float:depth = 1000.0,
+    interiorid = -1
 );
 ```
 
@@ -25,6 +26,7 @@ native bool:A3D_FindGround(
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What counts as ground, the map and static objects by default. | `A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC` |
 | `Float:depth` | How far down to look. | `1000.0` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 

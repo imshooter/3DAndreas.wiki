@@ -35,5 +35,6 @@ stock MoveBallToPlayerWorld(Physic:ball, playerid) {
 ## Related
 
 - [A3D_GetWorld](A3D_GetWorld): The virtual world of a physics object.
+- [A3D_SetInterior](A3D_SetInterior): Move a physics object, a static object or a zone to another interior. A streamer object shown with it keeps its own interior.
 - [A3D_AttachDynamicObject](A3D_AttachDynamicObject): Show a moving physics object with a streamer object instead of a global object.
 - [A3D_CreateObject](A3D_CreateObject): Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.

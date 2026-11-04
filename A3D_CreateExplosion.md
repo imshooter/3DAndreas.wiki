@@ -3,7 +3,15 @@ Push the moving physics objects around a point away from it.
 The push is `force` at the centre and fades to nothing at `radius`. Objects behind a wall are pushed too.
 
 ```pawn
-native A3D_CreateExplosion(Float:x, Float:y, Float:z, Float:radius, Float:force, worldid = -1);
+native A3D_CreateExplosion(
+    Float:x,
+    Float:y,
+    Float:z,
+    Float:radius,
+    Float:force,
+    worldid = -1,
+    interiorid = -1
+);
 ```
 
 ## Parameters
@@ -16,6 +24,7 @@ native A3D_CreateExplosion(Float:x, Float:y, Float:z, Float:radius, Float:force,
 | `Float:radius` | Distance the explosion reaches. |  |
 | `Float:force` | Impulse at the centre, in kilograms times metres per second. |  |
 | `worldid` | Virtual world of the explosion, or `-1` for every world. | `-1` |
+| `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
 
 ## Returns
 
