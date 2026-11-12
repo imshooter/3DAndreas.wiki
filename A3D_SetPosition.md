@@ -1,5 +1,7 @@
 Move a physics object to a new place at once.
 
+Physics objects resting on it wake up and fall.
+
 ```pawn
 native bool:A3D_SetPosition(Physic:physicid, Float:x, Float:y, Float:z);
 ```

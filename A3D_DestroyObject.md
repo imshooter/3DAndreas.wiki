@@ -1,5 +1,7 @@
 Destroy a physics object, a static object or a zone, and the global object that shows it.
 
+Physics objects resting on it wake up and fall.
+
 ```pawn
 native bool:A3D_DestroyObject(Physic:physicid);
 ```

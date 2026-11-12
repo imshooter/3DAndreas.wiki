@@ -1,5 +1,7 @@
 Turn a physics object to a new rotation at once.
 
+Physics objects resting on it wake up and fall.
+
 ```pawn
 native bool:A3D_SetRotation(Physic:physicid, Float:rx, Float:ry, Float:rz);
 ```

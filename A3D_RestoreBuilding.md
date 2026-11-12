@@ -1,6 +1,6 @@
 Bring back map objects removed by `A3D_RemoveBuilding`.
 
-Restoring for every world undoes every removal of a map object. A map object removed for every world comes back only when it is restored for every world.
+Restoring undoes the removals of every script. Restoring for every world undoes every removal of a map object. A map object removed for every world comes back only when it is restored for every world.
 
 ```pawn
 native A3D_RestoreBuilding(
