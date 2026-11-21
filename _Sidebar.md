@@ -57,6 +57,8 @@
 - [A3D_SetRollingFriction](A3D_SetRollingFriction)
 - [A3D_SetPlanar](A3D_SetPlanar)
 - [A3D_IsMoving](A3D_IsMoving)
+- [A3D_MoveObject](A3D_MoveObject)
+- [A3D_StopObject](A3D_StopObject)
 
 </details>
 
@@ -95,6 +97,8 @@
 - [A3D_AttachDynamicObject](A3D_AttachDynamicObject)
 - [A3D_SetExtra](A3D_SetExtra)
 - [A3D_GetExtra](A3D_GetExtra)
+- [A3D_HasExtra](A3D_HasExtra)
+- [A3D_RemoveExtra](A3D_RemoveExtra)
 - [A3D_GetStats](A3D_GetStats)
 
 </details>
@@ -250,6 +254,7 @@
 
 - [A3D_OnCollided](A3D_OnCollided)
 - [A3D_OnStopped](A3D_OnStopped)
+- [A3D_OnMoved](A3D_OnMoved)
 - [A3D_OnEntered](A3D_OnEntered)
 - [A3D_OnLeft](A3D_OnLeft)
 - [A3D_OnRouteArrived](A3D_OnRouteArrived)

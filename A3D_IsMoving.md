@@ -1,4 +1,4 @@
-Whether a moving physics object is awake.
+Whether a moving physics object is awake, or a static object or zone is on the way of `A3D_MoveObject`.
 
 ```pawn
 native bool:A3D_IsMoving(Physic:physicid);

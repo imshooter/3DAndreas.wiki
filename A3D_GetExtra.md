@@ -9,7 +9,7 @@ native A3D_GetExtra(Physic:physicid, slot);
 | Parameter | Description |
 | --- | --- |
 | `Physic:physicid` | Physics object to read. |
-| `slot` | Slot of the number, from `0` to `7`. |
+| `slot` | Slot of the number, from `0` to `7`, or an `A3D_EXTRA_KEY`. |
 
 ## Returns
 

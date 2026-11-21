@@ -10,7 +10,10 @@ native bool:A3D_GetModelBoundingBox(
     &Float:minZ,
     &Float:maxX,
     &Float:maxY,
-    &Float:maxZ
+    &Float:maxZ,
+    Float:rx = 0.0,
+    Float:ry = 0.0,
+    Float:rz = 0.0
 );
 ```
 
@@ -25,15 +28,18 @@ native bool:A3D_GetModelBoundingBox(
 | `&Float:maxX` | Highest corner on the X axis. |
 | `&Float:maxY` | Highest corner on the Y axis. |
 | `&Float:maxZ` | Highest corner on the Z axis. |
+| `Float:rx` | Rotation of the model on the X axis. Defaults to `0.0`. |
+| `Float:ry` | Rotation of the model on the Y axis. Defaults to `0.0`. |
+| `Float:rz` | Rotation of the model on the Z axis. Defaults to `0.0`. |
 
 ## Returns
 
 - `true` when the box was written.
-- `false` when the database does not know the model.
+- `false` when the database does not know the model, or the rotation is not finite.
 
 ## Remarks
 
-The corners are offsets from the origin of the model, as if it stood at `0.0`, `0.0`, `0.0` without rotation. `minZ` is how far the model reaches under its origin, which is what a script needs to rest it on the ground.
+The corners are offsets from the origin of the model, as if it stood at `0.0`, `0.0`, `0.0`. With a rotation, it is the box that holds that box turned, the space the model takes as an object placed with that rotation. `minZ` is how far the model reaches under its origin, which is what a script needs to rest it on the ground.
 
 The database knows every model of the game and the models SA-MP adds. Models with no collision, such as most plants, still have the box the game gives them.
 
