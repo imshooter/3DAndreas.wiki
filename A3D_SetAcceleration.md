@@ -30,7 +30,9 @@ Blows a balloon away to the east.
 
 ```pawn
 stock Physic:LaunchBalloon(Float:x, Float:y, Float:z) {
-    new Physic:balloon = A3D_CreateSphere(-1, 0.4, x, y, z, 0.1);
+    new const
+        Physic:balloon = A3D_CreateSphere(-1, 0.4, x, y, z, 0.1)
+    ;
 
     A3D_SetGravity(balloon, -0.5);
     A3D_SetAcceleration(balloon, 1.5, 0.0, 0.0);

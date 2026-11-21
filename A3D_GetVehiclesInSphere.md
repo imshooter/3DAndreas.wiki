@@ -51,7 +51,16 @@ stock RepairAround(playerid) {
     ;
 
     GetPlayerPos(playerid, x, y, z);
-    count = A3D_GetVehiclesInSphere(x, y, z, 10.0, vehicles, .worldid = GetPlayerVirtualWorld(playerid));
+    count = A3D_GetVehiclesInSphere(
+        x,
+        y,
+        z,
+
+        10.0,
+        vehicles,
+
+        .worldid = GetPlayerVirtualWorld(playerid)
+    );
 
     for (new i; i != count; ++i) {
         RepairVehicle(vehicles[i]);

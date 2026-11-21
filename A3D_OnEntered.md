@@ -18,7 +18,9 @@ Only moving physics objects enter zones, in the virtual world of the zone. The c
 ## Example
 
 ```pawn
-static Physic:gBasket;
+static
+    Physic:gBasket
+;
 
 public OnGameModeInit() {
     gBasket = A3D_CreateZoneSphere(0.2, 1700.0, -2500.0, 15.6);

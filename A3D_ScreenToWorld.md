@@ -54,7 +54,17 @@ stock ThrowTowards(playerid, Float:screenX, Float:screenY) {
     }
 
     GetPlayerPos(playerid, x, y, z);
-    ball = A3D_CreateSphere(1598, 0.3, x + directionX, y + directionY, z + 0.6, 0.5, GetPlayerVirtualWorld(playerid));
+    ball = A3D_CreateSphere(
+        1598,
+        0.3,
+
+        x + directionX,
+        y + directionY,
+        z + 0.6,
+
+        0.5,
+        GetPlayerVirtualWorld(playerid)
+    );
     A3D_SetVelocity(ball, directionX * 15.0, directionY * 15.0, directionZ * 15.0);
 }
 ```

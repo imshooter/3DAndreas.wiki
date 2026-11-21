@@ -20,7 +20,9 @@ The callback comes when an object that was inside a zone no longer overlaps it, 
 Ends a round when the ball leaves the pitch.
 
 ```pawn
-static Physic:gPitch;
+static
+    Physic:gPitch
+;
 
 public OnGameModeInit() {
     gPitch = A3D_CreateZone(40.0, 25.0, 6.0, 1700.0, -2500.0, 15.5);

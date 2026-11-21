@@ -68,7 +68,24 @@ stock GetShotgunTargets(playerid, targets[], size = sizeof (targets)) {
     GetPlayerCameraPos(playerid, x, y, z);
     GetPlayerCameraFrontVector(playerid, frontX, frontY, frontZ);
 
-    return A3D_GetPlayersInCone(x, y, z, frontX, frontY, frontZ, 8.0, 20.0, targets, size, GetPlayerVirtualWorld(playerid), GetPlayerInterior(playerid), true, playerid);
+    return A3D_GetPlayersInCone(
+        x,
+        y,
+        z,
+
+        frontX,
+        frontY,
+        frontZ,
+
+        8.0,
+        20.0,
+        targets,
+        size,
+        GetPlayerVirtualWorld(playerid),
+        GetPlayerInterior(playerid),
+        true,
+        playerid
+    );
 }
 ```
 

@@ -33,7 +33,9 @@ A point beside or above the screen gets coordinates beyond it, which lets an arr
 Keeps a mark over a vehicle on the screen of a player.
 
 ```pawn
-static PlayerText:gMark[MAX_PLAYERS] = { INVALID_PLAYER_TEXT_DRAW, ... };
+static
+    PlayerText:gMark[MAX_PLAYERS] = { INVALID_PLAYER_TEXT_DRAW, ... }
+;
 
 forward @Mark_Update(playerid, vehicleid);
 public @Mark_Update(playerid, vehicleid) {

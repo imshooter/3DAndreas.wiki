@@ -23,7 +23,9 @@ The component checks five times a second. The callback comes once when the playe
 Finds the way again from where the player strayed.
 
 ```pawn
-static Float:gDestination[MAX_PLAYERS][3];
+static
+    Float:gDestination[MAX_PLAYERS][3]
+;
 
 public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance) {
     new
@@ -34,7 +36,15 @@ public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance) {
     ;
 
     GetPlayerPos(playerid, x, y, z);
-    found = A3D_FindRoute(x, y, z, gDestination[playerid][0], gDestination[playerid][1], gDestination[playerid][2]);
+    found = A3D_FindRoute(
+        x,
+        y,
+        z,
+
+        gDestination[playerid][0],
+        gDestination[playerid][1],
+        gDestination[playerid][2]
+    );
 
     if (found == INVALID_ROUTE_ID) {
         return 1;

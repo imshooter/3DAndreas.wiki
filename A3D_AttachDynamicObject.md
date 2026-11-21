@@ -35,7 +35,7 @@ A ball that only the players of one virtual world see.
 #include <streamer>
 #include <3DAndreas>
 
-#define BALL_STREAMER_OBJECT 0
+#define BALL_STREAMER_OBJECT (0)
 
 stock Physic:CreateWorldBall(Float:x, Float:y, Float:z, worldid) {
     new

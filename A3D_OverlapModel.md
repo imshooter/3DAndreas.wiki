@@ -55,14 +55,30 @@ Lists what a piece of furniture would touch.
 stock ListObstacles(playerid, modelid, Float:x, Float:y, Float:z, Float:angle) {
     new
         A3D_HIT:types[8],
-        hitids[8],
-        message[64],
-        count = A3D_OverlapModel(modelid, x, y, z, 0.0, 0.0, angle, types, hitids, .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_MAP)
+        hitids[8]
+    ;
+
+    new const
+        count = A3D_OverlapModel(
+            modelid,
+
+            x,
+            y,
+            z,
+
+            0.0,
+            0.0,
+            angle,
+
+            types,
+            hitids,
+
+            .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_MAP
+        )
     ;
 
     for (new i; i != count; ++i) {
-        format(message, sizeof (message), "In the way: type %i, id %i.", _:types[i], hitids[i]);
-        SendClientMessage(playerid, -1, message);
+        SendClientMessage(playerid, -1, "In the way: type %i, id %i.", _:types[i], hitids[i]);
     }
 }
 ```

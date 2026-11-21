@@ -76,21 +76,43 @@ public OnPlayerCommandText(playerid, cmdtext[]) {
             Float:hitZ,
             A3D_HIT:type,
             hitid,
-            material,
-            message[128]
+            material
         ;
 
         GetPlayerPos(playerid, x, y, z);
         GetPlayerFacingAngle(playerid, angle);
 
-        if (!A3D_RayCast(x, y, z + 0.5, x - 50.0 * floatsin(angle, degrees), y + 50.0 * floatcos(angle, degrees), z + 0.5, hitX, hitY, hitZ, type, hitid, material, GetPlayerVirtualWorld(playerid))) {
+        if (!A3D_RayCast(
+            x,
+            y,
+            z + 0.5,
+
+            x - 50.0 * floatsin(angle, degrees),
+            y + 50.0 * floatcos(angle, degrees),
+            z + 0.5,
+
+            hitX,
+            hitY,
+            hitZ,
+
+            type,
+            hitid,
+            material,
+            GetPlayerVirtualWorld(playerid)
+        )) {
             SendClientMessage(playerid, -1, "Nothing within 50 metres ahead.");
 
             return 1;
         }
 
-        format(message, sizeof (message), "Something of type %i with id %i stands %.1f metres ahead.", _:type, hitid, GetPlayerDistanceFromPoint(playerid, hitX, hitY, hitZ));
-        SendClientMessage(playerid, -1, message);
+        SendClientMessage(
+            playerid,
+            -1,
+            "Something of type %i with id %i stands %.1f metres ahead.",
+            _:type,
+            hitid,
+            GetPlayerDistanceFromPoint(playerid, hitX, hitY, hitZ)
+        );
 
         return 1;
     }

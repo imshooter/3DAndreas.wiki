@@ -39,13 +39,30 @@ stock TellGround(playerid) {
         A3D_HIT:type,
         hitid,
         material,
-        name[32],
-        message[64]
+        name[32]
     ;
 
     GetPlayerPos(playerid, x, y, z);
 
-    if (!A3D_RayCast(x, y, z, x, y, z - 3.0, hitX, hitY, hitZ, type, hitid, material, .flags = A3D_COLLIDE_MAP)) {
+    if (!A3D_RayCast(
+        x,
+        y,
+        z,
+
+        x,
+        y,
+        z - 3.0,
+
+        hitX,
+        hitY,
+        hitZ,
+
+        type,
+        hitid,
+        material,
+
+        .flags = A3D_COLLIDE_MAP
+    )) {
         return;
     }
 
@@ -53,8 +70,7 @@ stock TellGround(playerid) {
         return;
     }
 
-    format(message, sizeof (message), "You stand on %s.", name);
-    SendClientMessage(playerid, -1, message);
+    SendClientMessage(playerid, -1, "You stand on %s.", name);
 }
 ```
 

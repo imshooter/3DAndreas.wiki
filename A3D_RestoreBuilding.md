@@ -44,7 +44,7 @@ The game has no way to bring a building back for a player, who sees it removed u
 Opens a wall of a world for an event and closes it when the event ends.
 
 ```pawn
-#define EVENT_WORLD 7
+#define EVENT_WORLD (7)
 
 stock StartEvent() {
     A3D_RemoveBuilding(-1, 1700.0, -2500.0, 13.0, 5.0, EVENT_WORLD);

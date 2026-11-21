@@ -32,7 +32,9 @@ A vehicle shows when its centre lies on the screen, within `range` of the camera
 
 ```pawn
 stock CountVehiclesInView(playerid) {
-    new vehicles[64];
+    new
+        vehicles[64]
+    ;
 
     return A3D_GetVehiclesOnScreen(playerid, vehicles, .sight = true, .range = 100.0);
 }

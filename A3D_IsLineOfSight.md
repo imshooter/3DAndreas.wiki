@@ -59,7 +59,17 @@ stock bool:DoesGuardSee(actorid, playerid) {
     GetActorPos(actorid, guardX, guardY, guardZ);
     GetPlayerPos(playerid, x, y, z);
 
-    return A3D_IsLineOfSight(guardX, guardY, guardZ + 0.7, x, y, z + 0.7, GetPlayerVirtualWorld(playerid));
+    return A3D_IsLineOfSight(
+        guardX,
+        guardY,
+        guardZ + 0.7,
+
+        x,
+        y,
+        z + 0.7,
+
+        GetPlayerVirtualWorld(playerid)
+    );
 }
 ```
 

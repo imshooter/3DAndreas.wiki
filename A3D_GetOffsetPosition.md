@@ -64,7 +64,22 @@ stock SeatChairs(Float:x, Float:y, Float:z, Float:angle) {
     ;
 
     for (new i; i != sizeof (gSeats); ++i) {
-        A3D_GetOffsetPosition(x, y, z, 0.0, 0.0, angle, gSeats[i][0], gSeats[i][1], 0.0, seatX, seatY, seatZ);
+        A3D_GetOffsetPosition(
+            x,
+            y,
+            z,
+
+            0.0,
+            0.0,
+            angle,
+            gSeats[i][0],
+            gSeats[i][1],
+            0.0,
+
+            seatX,
+            seatY,
+            seatZ
+        );
         CreateObject(1720, seatX, seatY, seatZ, 0.0, 0.0, angle);
     }
 }

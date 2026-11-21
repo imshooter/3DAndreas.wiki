@@ -49,7 +49,16 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
     ;
 
     GetPlayerPos(playerid, x, y, z);
-    count = A3D_GetActorsInSphere(x, y, z, 15.0, actors, .worldid = GetPlayerVirtualWorld(playerid));
+    count = A3D_GetActorsInSphere(
+        x,
+        y,
+        z,
+
+        15.0,
+        actors,
+
+        .worldid = GetPlayerVirtualWorld(playerid)
+    );
 
     for (new i; i != count; ++i) {
         ApplyActorAnimation(actors[i], "SHOP", "SHP_Rob_HandsUp", 4.1, false, true, true, true, 0);

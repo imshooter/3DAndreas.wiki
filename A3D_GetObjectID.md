@@ -27,7 +27,9 @@ Keeps the camera from bumping into balls.
 
 ```pawn
 stock Physic:CreateBall(Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5);
+    new const
+        Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5)
+    ;
 
     SetObjectNoCameraCol(A3D_GetObjectID(ball));
 

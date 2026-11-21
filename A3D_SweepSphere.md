@@ -73,7 +73,24 @@ stock SetCameraBehind(playerid, Float:distance) {
 
     GetPlayerPos(playerid, x, y, z);
     GetPlayerFacingAngle(playerid, angle);
-    A3D_SweepSphere(0.3, x, y, z + 0.8, x + distance * floatsin(angle, degrees), y - distance * floatcos(angle, degrees), z + 1.5, cameraX, cameraY, cameraZ, .worldid = GetPlayerVirtualWorld(playerid), .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC);
+    A3D_SweepSphere(
+        0.3,
+
+        x,
+        y,
+        z + 0.8,
+
+        x + distance * floatsin(angle, degrees),
+        y - distance * floatcos(angle, degrees),
+        z + 1.5,
+
+        cameraX,
+        cameraY,
+        cameraZ,
+
+        .worldid = GetPlayerVirtualWorld(playerid),
+        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+    );
     SetPlayerCameraPos(playerid, cameraX, cameraY, cameraZ);
     SetPlayerCameraLookAt(playerid, x, y, z + 0.8);
 }

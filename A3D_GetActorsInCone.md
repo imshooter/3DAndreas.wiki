@@ -61,7 +61,21 @@ stock bool:IsFacingShopkeeper(playerid, actorid) {
 
     GetPlayerPos(playerid, x, y, z);
     GetPlayerFacingAngle(playerid, angle);
-    count = A3D_GetActorsInCone(x, y, z + 0.5, -floatsin(angle, degrees), floatcos(angle, degrees), 0.0, 30.0, 4.0, actors, .worldid = GetPlayerVirtualWorld(playerid), .sight = true);
+    count = A3D_GetActorsInCone(
+        x,
+        y,
+        z + 0.5,
+
+        -floatsin(angle, degrees),
+        floatcos(angle, degrees),
+        0.0,
+        30.0,
+        4.0,
+        actors,
+
+        .worldid = GetPlayerVirtualWorld(playerid),
+        .sight = true
+    );
 
     for (new i; i != count; ++i) {
         if (actors[i] == actorid) {

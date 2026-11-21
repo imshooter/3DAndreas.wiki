@@ -55,20 +55,25 @@ stock UpdateDirections(playerid, Route:routeid, PlayerText:text) {
         Float:away,
         next,
         A3D_TURN:turn,
-        Float:turnDistance,
-        string[64]
+        Float:turnDistance
     ;
 
     GetPlayerPos(playerid, x, y, z);
     A3D_GetRouteProgress(routeid, x, y, z, remaining, away, next, turn, turnDistance);
 
     if (turn == A3D_TURN_NONE) {
-        format(string, sizeof (string), "Arrive in %i m", floatround(remaining));
-    } else {
-        format(string, sizeof (string), "Turn in %i m, %.1f km to go", floatround(turnDistance), remaining / 1000.0);
+        PlayerTextDrawSetString(playerid, text, "Arrive in %i m", floatround(remaining));
+
+        return;
     }
 
-    PlayerTextDrawSetString(playerid, text, string);
+    PlayerTextDrawSetString(
+        playerid,
+        text,
+        "Turn in %i m, %.1f km to go",
+        floatround(turnDistance),
+        remaining / 1000.0
+    );
 }
 ```
 

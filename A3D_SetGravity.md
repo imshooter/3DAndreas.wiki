@@ -24,7 +24,9 @@ Every moving object starts at the gravity of the game, `9.81`. A gravity of `0.0
 
 ```pawn
 stock Physic:CreateFloatingBall(Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5);
+    new const
+        Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5)
+    ;
 
     A3D_SetGravity(ball, 0.0);
 

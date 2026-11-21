@@ -58,7 +58,23 @@ stock bool:IsAtCashMachine(playerid, Float:x, Float:y, Float:z, Float:angle) {
     ;
 
     GetPlayerPos(playerid, playerX, playerY, playerZ);
-    A3D_GetPositionOffset(x, y, z, 0.0, 0.0, angle, playerX, playerY, playerZ, offsetX, offsetY, offsetZ);
+    A3D_GetPositionOffset(
+        x,
+        y,
+        z,
+
+        0.0,
+        0.0,
+        angle,
+
+        playerX,
+        playerY,
+        playerZ,
+
+        offsetX,
+        offsetY,
+        offsetZ
+    );
 
     return offsetY > 0.3 && offsetY < 1.5 && floatabs(offsetX) < 0.5;
 }

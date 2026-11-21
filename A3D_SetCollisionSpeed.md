@@ -26,7 +26,9 @@ Reports only the hard hits of a wrecking ball.
 
 ```pawn
 stock Physic:CreateWreckingBall(Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(-1, 1.0, x, y, z, 500.0);
+    new const
+        Physic:ball = A3D_CreateSphere(-1, 1.0, x, y, z, 500.0)
+    ;
 
     A3D_SetCollisionSpeed(ball, 4.0);
 

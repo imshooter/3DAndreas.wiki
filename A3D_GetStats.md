@@ -41,7 +41,12 @@ public @Stats_Print() {
     ;
 
     A3D_GetStats(active, updates, milliseconds);
-    printf("3DAndreas: %i bodies awake, %i updates and %.1f ms in the last minute", active, updates - gLastUpdates, milliseconds - gLastMilliseconds);
+    printf(
+        "3DAndreas: %i bodies awake, %i updates and %.1f ms in the last minute",
+        active,
+        updates - gLastUpdates,
+        milliseconds - gLastMilliseconds
+    );
     gLastUpdates = updates;
     gLastMilliseconds = milliseconds;
 

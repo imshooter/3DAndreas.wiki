@@ -59,7 +59,9 @@ stock bool:IsBehindVehicle(playerid, vehicleid) {
 
     GetVehicleModelInfo(GetVehicleModel(vehicleid), VEHICLE_MODEL_INFO_SIZE, sizeX, sizeY, sizeZ);
 
-    return offsetY < -sizeY / 2.0 && offsetY > -sizeY / 2.0 - 1.5 && floatabs(offsetX) < sizeX / 2.0;
+    return offsetY < -sizeY / 2.0
+        && offsetY > -sizeY / 2.0 - 1.5
+        && floatabs(offsetX) < sizeX / 2.0;
 }
 ```
 

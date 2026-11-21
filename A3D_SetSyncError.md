@@ -28,7 +28,9 @@ Each update reaches every player who sees the object, and a small error sends up
 
 ```pawn
 stock Physic:CreateCueBall(Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(3003, 0.04, x, y, z, 0.17);
+    new const
+        Physic:ball = A3D_CreateSphere(3003, 0.04, x, y, z, 0.17)
+    ;
 
     A3D_SetSyncError(ball, 0.02);
 

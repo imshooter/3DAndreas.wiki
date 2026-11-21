@@ -79,7 +79,25 @@ stock bool:IsOnSteepGround(playerid) {
 
     GetPlayerPos(playerid, x, y, z);
 
-    if (!A3D_RayCastNormal(x, y, z, x, y, z - 3.0, hitX, hitY, hitZ, normalX, normalY, normalZ, .flags = A3D_COLLIDE_MAP)) {
+    if (!A3D_RayCastNormal(
+        x,
+        y,
+        z,
+
+        x,
+        y,
+        z - 3.0,
+
+        hitX,
+        hitY,
+        hitZ,
+
+        normalX,
+        normalY,
+        normalZ,
+
+        .flags = A3D_COLLIDE_MAP
+    )) {
         return false;
     }
 

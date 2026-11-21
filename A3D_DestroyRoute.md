@@ -24,7 +24,9 @@ The players the route is shown to stop seeing it, and its id may go to the next 
 Forgets the route of a player who leaves.
 
 ```pawn
-static Route:gDelivery[MAX_PLAYERS] = { INVALID_ROUTE_ID, ... };
+static
+    Route:gDelivery[MAX_PLAYERS] = { INVALID_ROUTE_ID, ... }
+;
 
 public OnPlayerDisconnect(playerid, reason) {
     A3D_DestroyRoute(gDelivery[playerid]);

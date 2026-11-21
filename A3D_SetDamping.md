@@ -29,7 +29,9 @@ A feather that drifts down slowly.
 
 ```pawn
 stock Physic:DropFeather(Float:x, Float:y, Float:z) {
-    new Physic:feather = A3D_CreateSphere(-1, 0.05, x, y, z, 0.01);
+    new const
+        Physic:feather = A3D_CreateSphere(-1, 0.05, x, y, z, 0.01)
+    ;
 
     A3D_SetDamping(feather, 3.0, 3.0);
 

@@ -50,11 +50,18 @@ A text draw that a player clicks gives no position, only which text draw it was.
 An air strike on the place a player clicks, on a grid of six cells.
 
 ```pawn
-static PlayerText:gCells[MAX_PLAYERS][6];
+static
+    PlayerText:gCells[MAX_PLAYERS][6]
+;
 
 stock ShowStrikeGrid(playerid) {
     for (new i; i != 6; ++i) {
-        gCells[playerid][i] = CreatePlayerTextDraw(playerid, 106.7 + float(i % 3) * 213.3, 112.0 + float(i / 3) * 224.0, "+");
+        gCells[playerid][i] = CreatePlayerTextDraw(
+            playerid,
+            106.7 + float(i % 3) * 213.3,
+            112.0 + float(i / 3) * 224.0,
+            "+"
+        );
         PlayerTextDrawTextSize(playerid, gCells[playerid][i], 40.0, 40.0);
         PlayerTextDrawSetSelectable(playerid, gCells[playerid][i], true);
         PlayerTextDrawShow(playerid, gCells[playerid][i]);
@@ -78,7 +85,20 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid) {
             continue;
         }
 
-        if (A3D_GetScreenTarget(playerid, 106.7 + float(i % 3) * 213.3, 112.0 + float(i / 3) * 224.0, x, y, z, type, hitid, material, 300.0)) {
+        if (A3D_GetScreenTarget(
+            playerid,
+            106.7 + float(i % 3) * 213.3,
+            112.0 + float(i / 3) * 224.0,
+
+            x,
+            y,
+            z,
+
+            type,
+            hitid,
+            material,
+            300.0
+        )) {
             CreateExplosion(x, y, z, 7, 10.0);
         }
 

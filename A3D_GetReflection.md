@@ -42,7 +42,17 @@ The direction mirrors on the surface: the part along the normal turns back and t
 Follows a bullet that ricochets once off the map.
 
 ```pawn
-stock bool:GetRicochetEnd(Float:x, Float:y, Float:z, Float:directionX, Float:directionY, Float:directionZ, &Float:endX, &Float:endY, &Float:endZ) {
+stock bool:GetRicochetEnd(
+    Float:x,
+    Float:y,
+    Float:z,
+    Float:directionX,
+    Float:directionY,
+    Float:directionZ,
+    &Float:endX,
+    &Float:endY,
+    &Float:endZ
+) {
     new
         Float:hitX,
         Float:hitY,
@@ -55,13 +65,55 @@ stock bool:GetRicochetEnd(Float:x, Float:y, Float:z, Float:directionX, Float:dir
         Float:bounceZ
     ;
 
-    if (!A3D_RayCastNormal(x, y, z, x + directionX * 100.0, y + directionY * 100.0, z + directionZ * 100.0, hitX, hitY, hitZ, normalX, normalY, normalZ, .flags = A3D_COLLIDE_MAP)) {
+    if (!A3D_RayCastNormal(
+        x,
+        y,
+        z,
+
+        x + directionX * 100.0,
+        y + directionY * 100.0,
+        z + directionZ * 100.0,
+
+        hitX,
+        hitY,
+        hitZ,
+
+        normalX,
+        normalY,
+        normalZ,
+
+        .flags = A3D_COLLIDE_MAP
+    )) {
         return false;
     }
 
-    A3D_GetReflection(directionX, directionY, directionZ, normalX, normalY, normalZ, bounceX, bounceY, bounceZ);
+    A3D_GetReflection(
+        directionX,
+        directionY,
+        directionZ,
 
-    return A3D_RayCast(hitX, hitY, hitZ, hitX + bounceX * 50.0, hitY + bounceY * 50.0, hitZ + bounceZ * 50.0, endX, endY, endZ);
+        normalX,
+        normalY,
+        normalZ,
+
+        bounceX,
+        bounceY,
+        bounceZ
+    );
+
+    return A3D_RayCast(
+        hitX,
+        hitY,
+        hitZ,
+
+        hitX + bounceX * 50.0,
+        hitY + bounceY * 50.0,
+        hitZ + bounceZ * 50.0,
+
+        endX,
+        endY,
+        endZ
+    );
 }
 ```
 

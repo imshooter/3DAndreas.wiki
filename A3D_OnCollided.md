@@ -37,7 +37,9 @@ public A3D_OnCollided(Physic:physicid, A3D_HIT:type, hitid, Float:x, Float:y, Fl
         return 1;
     }
 
-    new Float:health;
+    new
+        Float:health
+    ;
 
     GetPlayerHealth(hitid, health);
     SetPlayerHealth(hitid, health - speed * 2.0);

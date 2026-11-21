@@ -53,13 +53,41 @@ stock PlaceCrate(Float:x, Float:y, Float:z, Float:heading) {
         Float:rz
     ;
 
-    if (!A3D_RayCastNormal(x, y, z, x, y, z - 50.0, hitX, hitY, hitZ, normalX, normalY, normalZ, .flags = A3D_COLLIDE_MAP)) {
+    if (!A3D_RayCastNormal(
+        x,
+        y,
+        z,
+
+        x,
+        y,
+        z - 50.0,
+
+        hitX,
+        hitY,
+        hitZ,
+
+        normalX,
+        normalY,
+        normalZ,
+
+        .flags = A3D_COLLIDE_MAP
+    )) {
         return INVALID_OBJECT_ID;
     }
 
     A3D_GetSurfaceRotation(normalX, normalY, normalZ, rx, ry, rz, heading);
 
-    return CreateObject(1271, hitX + normalX * 0.35, hitY + normalY * 0.35, hitZ + normalZ * 0.35, rx, ry, rz);
+    return CreateObject(
+        1271,
+
+        hitX + normalX * 0.35,
+        hitY + normalY * 0.35,
+        hitZ + normalZ * 0.35,
+
+        rx,
+        ry,
+        rz
+    );
 }
 ```
 

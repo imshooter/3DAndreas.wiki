@@ -30,7 +30,9 @@ A pool ball that stops after a few seconds of rolling.
 
 ```pawn
 stock Physic:CreatePoolBall(modelid, Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(modelid, 0.04, x, y, z, 0.17);
+    new const
+        Physic:ball = A3D_CreateSphere(modelid, 0.04, x, y, z, 0.17)
+    ;
 
     A3D_SetRollingFriction(ball, 0.3);
     A3D_SetPlanar(ball);

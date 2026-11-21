@@ -28,7 +28,9 @@ A block for a table game that slides on ice.
 
 ```pawn
 stock Physic:CreateSlidingBlock(modelid, Float:x, Float:y, Float:z) {
-    new Physic:block = A3D_CreateBox(modelid, 0.1, 0.1, 0.04, x, y, z, 0.0, 0.0, 0.0, 0.2);
+    new const
+        Physic:block = A3D_CreateBox(modelid, 0.1, 0.1, 0.04, x, y, z, 0.0, 0.0, 0.0, 0.2)
+    ;
 
     A3D_SetPlanar(block);
     A3D_SetFriction(block, 0.05);

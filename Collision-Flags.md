@@ -14,9 +14,15 @@ The flags of `A3D_COLLIDE` pick the kinds of body a query sees and a moving obje
 Combine flags with `|` and take one out of a set with `& ~`:
 
 ```pawn
-new A3D_COLLIDE:sight = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC | A3D_COLLIDE_VEHICLES;
-new A3D_COLLIDE:noPlayers = A3D_COLLIDE_ALL & ~A3D_COLLIDE_PLAYERS;
-new A3D_COLLIDE:wet = A3D_COLLIDE_ALL | A3D_COLLIDE_WATER;
+new const
+    A3D_COLLIDE:sight = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC | A3D_COLLIDE_VEHICLES
+;
+new const
+    A3D_COLLIDE:noPlayers = A3D_COLLIDE_ALL & ~A3D_COLLIDE_PLAYERS
+;
+new const
+    A3D_COLLIDE:wet = A3D_COLLIDE_ALL | A3D_COLLIDE_WATER
+;
 ```
 
 ## In queries

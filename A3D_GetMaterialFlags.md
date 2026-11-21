@@ -35,15 +35,44 @@ Each flag is a column of `surfinfo.dat` that is not zero for the surface. [Surfa
 A shot that goes through chain fences and stops at the first wall.
 
 ```pawn
-stock bool:GetShotEnd(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2, &Float:endX, &Float:endY, &Float:endZ) {
+stock bool:GetShotEnd(
+    Float:x1,
+    Float:y1,
+    Float:z1,
+    Float:x2,
+    Float:y2,
+    Float:z2,
+    &Float:endX,
+    &Float:endY,
+    &Float:endZ
+) {
     new
         Float:x[16],
         Float:y[16],
         Float:z[16],
         A3D_HIT:types[16],
         hitids[16],
-        materials[16],
-        count = A3D_RayCastAll(x1, y1, z1, x2, y2, z2, x, y, z, types, hitids, materials)
+        materials[16]
+    ;
+
+    new const
+        count = A3D_RayCastAll(
+            x1,
+            y1,
+            z1,
+
+            x2,
+            y2,
+            z2,
+
+            x,
+            y,
+            z,
+
+            types,
+            hitids,
+            materials
+        )
     ;
 
     for (new i; i != count; ++i) {

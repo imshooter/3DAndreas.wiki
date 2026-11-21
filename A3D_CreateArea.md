@@ -46,7 +46,9 @@ When a wall cannot be created, the walls already created are destroyed and the f
 Keeps the balls of a game inside a pitch.
 
 ```pawn
-static Physic:gPitch[4];
+static
+    Physic:gPitch[4]
+;
 
 public OnGameModeInit() {
     if (!A3D_CreateArea(1680.0, -2520.0, 1720.0, -2480.0, 12.5, 15.5, gPitch)) {

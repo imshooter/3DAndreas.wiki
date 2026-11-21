@@ -73,7 +73,19 @@ public OnPlayerCommandText(playerid, cmdtext[]) {
 
         GetPlayerPos(playerid, x, y, z);
         A3D_GetModelPhysics(1238, mass, bounce, buoyancy, damping);
-        cone = A3D_CreateObject(1238, x, y + 2.0, z + 1.0, 0.0, 0.0, 0.0, mass, GetPlayerVirtualWorld(playerid));
+        cone = A3D_CreateObject(
+            1238,
+
+            x,
+            y + 2.0,
+            z + 1.0,
+
+            0.0,
+            0.0,
+            0.0,
+            mass,
+            GetPlayerVirtualWorld(playerid)
+        );
 
         if (cone == INVALID_PHYSIC_ID) {
             return 1;

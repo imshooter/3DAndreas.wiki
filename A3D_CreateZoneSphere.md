@@ -36,7 +36,9 @@ The same as [A3D_CreateZone](A3D_CreateZone) with the shape of a sphere, which s
 Takes a ball off the table when it falls into a pocket.
 
 ```pawn
-static Physic:gPocket;
+static
+    Physic:gPocket
+;
 
 public OnGameModeInit() {
     gPocket = A3D_CreateZoneSphere(0.08, 1701.1, -2499.4, 13.4);

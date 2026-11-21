@@ -69,7 +69,18 @@ stock bool:LeadPlayer(playerid, Float:x, Float:y, Float:z) {
         GetVehicleZAngle(vehicleid, heading);
     }
 
-    routeid = A3D_FindRoute(fromX, fromY, fromZ, x, y, z, vehicleid != 0 ? A3D_ROUTE_FASTEST : A3D_ROUTE_WALK, heading);
+    routeid = A3D_FindRoute(
+        fromX,
+        fromY,
+        fromZ,
+
+        x,
+        y,
+        z,
+
+        vehicleid != 0 ? A3D_ROUTE_FASTEST : A3D_ROUTE_WALK,
+        heading
+    );
 
     if (routeid == INVALID_ROUTE_ID) {
         return false;

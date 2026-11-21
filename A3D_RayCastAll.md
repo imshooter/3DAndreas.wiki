@@ -66,8 +66,29 @@ stock CountWalls(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2) {
         Float:z[16],
         A3D_HIT:types[16],
         hitids[16],
-        materials[16],
-        count = A3D_RayCastAll(x1, y1, z1, x2, y2, z2, x, y, z, types, hitids, materials, .flags = A3D_COLLIDE_MAP)
+        materials[16]
+    ;
+
+    new const
+        count = A3D_RayCastAll(
+            x1,
+            y1,
+            z1,
+
+            x2,
+            y2,
+            z2,
+
+            x,
+            y,
+            z,
+
+            types,
+            hitids,
+            materials,
+
+            .flags = A3D_COLLIDE_MAP
+        )
     ;
 
     return (count + 1) / 2;

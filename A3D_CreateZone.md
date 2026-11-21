@@ -68,10 +68,7 @@ public A3D_OnEntered(Physic:zoneid, Physic:physicid) {
         return 1;
     }
 
-    new message[32];
-
-    format(message, sizeof (message), "Goal number %i!", ++gGoals);
-    SendClientMessageToAll(-1, message);
+    SendClientMessageToAll(-1, "Goal number %i!", ++gGoals);
 
     return 1;
 }

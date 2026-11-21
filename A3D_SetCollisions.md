@@ -30,7 +30,9 @@ A ball that passes through players and vehicles but bounces off the map and othe
 
 ```pawn
 stock Physic:CreateGhostBall(Float:x, Float:y, Float:z) {
-    new Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5);
+    new const
+        Physic:ball = A3D_CreateSphere(1598, 0.3, x, y, z, 0.5)
+    ;
 
     A3D_SetCollisions(ball, A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC | A3D_COLLIDE_OBJECTS);
 

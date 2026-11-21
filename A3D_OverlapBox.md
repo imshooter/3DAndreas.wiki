@@ -64,7 +64,24 @@ stock bool:IsSpaceFree(modelid, Float:x, Float:y, Float:z, Float:angle) {
 
     GetVehicleModelInfo(modelid, VEHICLE_MODEL_INFO_SIZE, sizeX, sizeY, sizeZ);
 
-    return A3D_OverlapBox(sizeX, sizeY, sizeZ, x, y, z + 0.1, 0.0, 0.0, angle, types, hitids, .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_MAP) == 0;
+    return A3D_OverlapBox(
+        sizeX,
+        sizeY,
+        sizeZ,
+
+        x,
+        y,
+        z + 0.1,
+
+        0.0,
+        0.0,
+        angle,
+
+        types,
+        hitids,
+
+        .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_MAP
+    ) == 0;
 }
 ```
 

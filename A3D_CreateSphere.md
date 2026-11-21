@@ -57,7 +57,17 @@ stock Physic:ThrowBeachBall(playerid) {
 
     GetPlayerPos(playerid, x, y, z);
     GetPlayerCameraFrontVector(playerid, frontX, frontY, frontZ);
-    ball = A3D_CreateSphere(1598, 0.3, x + frontX, y + frontY, z + 0.6, 0.5, GetPlayerVirtualWorld(playerid));
+    ball = A3D_CreateSphere(
+        1598,
+        0.3,
+
+        x + frontX,
+        y + frontY,
+        z + 0.6,
+
+        0.5,
+        GetPlayerVirtualWorld(playerid)
+    );
 
     if (ball == INVALID_PHYSIC_ID) {
         return INVALID_PHYSIC_ID;

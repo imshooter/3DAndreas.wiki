@@ -31,7 +31,9 @@ The component checks five times a second and calls it when the next turn changes
 Writes the next turn in a textdraw of the player.
 
 ```pawn
-static PlayerText:gTurnText[MAX_PLAYERS];
+static
+    PlayerText:gTurnText[MAX_PLAYERS]
+;
 
 static const gTurnName[A3D_TURN][] = {
     "Arrive",
@@ -45,12 +47,14 @@ static const gTurnName[A3D_TURN][] = {
 };
 
 public A3D_OnRouteAdvanced(playerid, Route:routeid, Float:remaining, A3D_TURN:turn, Float:turnDistance) {
-    new
-        text[64]
-    ;
-
-    format(text, sizeof (text), "%s in %i m~n~%.1f km to go", gTurnName[turn], floatround(turnDistance), remaining / 1000.0);
-    PlayerTextDrawSetString(playerid, gTurnText[playerid], text);
+    PlayerTextDrawSetString(
+        playerid,
+        gTurnText[playerid],
+        "%s in %i m~n~%.1f km to go",
+        gTurnName[turn],
+        floatround(turnDistance),
+        remaining / 1000.0
+    );
 
     return 1;
 }

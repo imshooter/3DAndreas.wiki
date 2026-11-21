@@ -52,8 +52,7 @@ stock QuoteFare(playerid, Float:x, Float:y, Float:z) {
         Float:fromY,
         Float:fromZ,
         Float:length,
-        Float:time,
-        message[80]
+        Float:time
     ;
 
     GetPlayerPos(playerid, fromX, fromY, fromZ);
@@ -64,8 +63,13 @@ stock QuoteFare(playerid, Float:x, Float:y, Float:z) {
         return;
     }
 
-    format(message, sizeof (message), "The ride costs $%i and takes about %i minutes.", 50 + floatround(length / 20.0), floatround(time / 60.0, floatround_ceil));
-    SendClientMessage(playerid, -1, message);
+    SendClientMessage(
+        playerid,
+        -1,
+        "The ride costs $%i and takes about %i minutes.",
+        50 + floatround(length / 20.0),
+        floatround(time / 60.0, floatround_ceil)
+    );
 }
 ```
 

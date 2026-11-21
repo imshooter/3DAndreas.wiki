@@ -48,7 +48,9 @@ Its bounce starts at `1.0`, so it leaves the bounce of what hits it unchanged. A
 Lays the cloth of a pool table that stops the balls from bouncing.
 
 ```pawn
-static Physic:gCloth;
+static
+    Physic:gCloth
+;
 
 public OnGameModeInit() {
     gCloth = A3D_CreateStaticBox(2.2, 1.2, 0.1, 1700.0, -2500.0, 13.4);

@@ -26,7 +26,9 @@ A push, a new velocity, a hit by something awake or the removal of what it rests
 Waits for every ball of a table to stop before the next shot.
 
 ```pawn
-static Physic:gBalls[16];
+static
+    Physic:gBalls[16]
+;
 
 stock bool:AreBallsResting() {
     for (new i; i != sizeof (gBalls); ++i) {

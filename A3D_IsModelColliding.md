@@ -49,7 +49,20 @@ Refuses to place furniture inside other furniture or a vehicle.
 
 ```pawn
 stock bool:CanPlaceFurniture(modelid, Float:x, Float:y, Float:z, Float:angle, worldid) {
-    return !A3D_IsModelColliding(modelid, x, y, z + 0.02, 0.0, 0.0, angle, worldid, A3D_COLLIDE_STATIC | A3D_COLLIDE_VEHICLES | A3D_COLLIDE_OBJECTS);
+    return !A3D_IsModelColliding(
+        modelid,
+
+        x,
+        y,
+        z + 0.02,
+
+        0.0,
+        0.0,
+        angle,
+
+        worldid,
+        A3D_COLLIDE_STATIC | A3D_COLLIDE_VEHICLES | A3D_COLLIDE_OBJECTS
+    );
 }
 ```
 

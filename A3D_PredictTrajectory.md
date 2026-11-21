@@ -94,7 +94,28 @@ stock MarkGrenade(playerid) {
     GetPlayerPos(playerid, x, y, z);
     GetPlayerCameraFrontVector(playerid, frontX, frontY, frontZ);
 
-    if (!A3D_PredictTrajectory(x, y, z + 0.7, frontX * 15.0, frontY * 15.0, frontZ * 15.0 + 4.0, hitX, hitY, hitZ, time, type, hitid, material, 0.1, .worldid = GetPlayerVirtualWorld(playerid), .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_PLAYERS)) {
+    if (!A3D_PredictTrajectory(
+        x,
+        y,
+        z + 0.7,
+
+        frontX * 15.0,
+        frontY * 15.0,
+        frontZ * 15.0 + 4.0,
+
+        hitX,
+        hitY,
+        hitZ,
+
+        time,
+        type,
+        hitid,
+        material,
+        0.1,
+
+        .worldid = GetPlayerVirtualWorld(playerid),
+        .flags = A3D_COLLIDE_ALL & ~A3D_COLLIDE_PLAYERS
+    )) {
         return;
     }
 

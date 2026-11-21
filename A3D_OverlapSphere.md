@@ -56,7 +56,18 @@ stock CountObjectsAround(playerid) {
 
     GetPlayerPos(playerid, x, y, z);
 
-    return A3D_OverlapSphere(x, y, z, 2.0, types, hitids, .worldid = GetPlayerVirtualWorld(playerid), .flags = A3D_COLLIDE_OBJECTS);
+    return A3D_OverlapSphere(
+        x,
+        y,
+        z,
+
+        2.0,
+        types,
+        hitids,
+
+        .worldid = GetPlayerVirtualWorld(playerid),
+        .flags = A3D_COLLIDE_OBJECTS
+    );
 }
 ```
 

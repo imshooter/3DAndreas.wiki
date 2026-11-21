@@ -28,7 +28,9 @@ An icy ramp that crates slide down.
 
 ```pawn
 public OnGameModeInit() {
-    new Physic:ramp = A3D_CreateStaticBox(4.0, 10.0, 0.3, 1700.0, -2470.0, 14.5, 20.0, 0.0, 0.0);
+    new const
+        Physic:ramp = A3D_CreateStaticBox(4.0, 10.0, 0.3, 1700.0, -2470.0, 14.5, 20.0, 0.0, 0.0)
+    ;
 
     A3D_SetFriction(ramp, 0.0);
 

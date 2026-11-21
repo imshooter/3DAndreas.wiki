@@ -66,7 +66,22 @@ stock Physic:CreateModelBox(modelid, Float:x, Float:y, Float:z, Float:angle, Flo
         return INVALID_PHYSIC_ID;
     }
 
-    return A3D_CreateBox(modelid, maxX - minX, maxY - minY, maxZ - minZ, x, y, z, 0.0, 0.0, angle, mass);
+    return A3D_CreateBox(
+        modelid,
+
+        maxX - minX,
+        maxY - minY,
+        maxZ - minZ,
+
+        x,
+        y,
+        z,
+
+        0.0,
+        0.0,
+        angle,
+        mass
+    );
 }
 ```
 

@@ -50,7 +50,12 @@ stock KickBall(playerid, Physic:ball, Float:speed) {
         return;
     }
 
-    A3D_SetVelocity(ball, (ballX - x) / distance * speed, (ballY - y) / distance * speed, speed * 0.3);
+    A3D_SetVelocity(
+        ball,
+        (ballX - x) / distance * speed,
+        (ballY - y) / distance * speed,
+        speed * 0.3
+    );
 }
 ```
 

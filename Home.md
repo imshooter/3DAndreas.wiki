@@ -50,7 +50,19 @@ public OnPlayerCommandText(playerid, cmdtext[]) {
 
         GetPlayerPos(playerid, x, y, z);
         GetPlayerFacingAngle(playerid, angle);
-        crate = A3D_CreateObject(1220, x - 2.0 * floatsin(angle, degrees), y + 2.0 * floatcos(angle, degrees), z + 2.0, 0.0, 0.0, angle, 20.0, GetPlayerVirtualWorld(playerid));
+        crate = A3D_CreateObject(
+            1220,
+
+            x - 2.0 * floatsin(angle, degrees),
+            y + 2.0 * floatcos(angle, degrees),
+            z + 2.0,
+
+            0.0,
+            0.0,
+            angle,
+            20.0,
+            GetPlayerVirtualWorld(playerid)
+        );
         A3D_SetExtra(crate, 0, playerid);
 
         return 1;

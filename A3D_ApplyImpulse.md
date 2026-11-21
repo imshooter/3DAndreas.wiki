@@ -35,7 +35,12 @@ stock Punch(playerid, Physic:physicid) {
     ;
 
     GetPlayerFacingAngle(playerid, angle);
-    A3D_ApplyImpulse(physicid, -floatsin(angle, degrees) * 40.0, floatcos(angle, degrees) * 40.0, 10.0);
+    A3D_ApplyImpulse(
+        physicid,
+        -floatsin(angle, degrees) * 40.0,
+        floatcos(angle, degrees) * 40.0,
+        10.0
+    );
 }
 ```
 
