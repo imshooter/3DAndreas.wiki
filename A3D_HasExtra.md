@@ -25,7 +25,7 @@ native bool:A3D_HasExtra(Physic:physicid, slot);
 Finds the crate a ray hit, if it hit one.
 
 ```pawn
-#define CRATE_KEY (A3D_EXTRA_KEY(0x637274))
+#define CRATE_KEY A3D_EXTRA_KEY(0x637274)
 
 stock GetPhysicCrate(Physic:physicid) {
     if (!A3D_HasExtra(physicid, CRATE_KEY)) {

@@ -30,11 +30,13 @@ Two scripts that use the same slot overwrite each other. A library keeps its num
 Gives a thrown item back to its owner when it stops.
 
 ```pawn
-#define THROWN_ITEM 0
-#define THROWN_BY 1
+#define THROWN_ITEM (0)
+#define THROWN_BY (1)
 
 stock Physic:ThrowItem(playerid, itemid, Float:x, Float:y, Float:z) {
-    new Physic:item = A3D_CreateBox(1271, 0.7, 0.8, 0.7, x, y, z, 0.0, 0.0, 0.0, 10.0);
+    new const
+        Physic:item = A3D_CreateBox(1271, 0.7, 0.8, 0.7, x, y, z, 0.0, 0.0, 0.0, 10.0)
+    ;
 
     A3D_SetExtra(item, THROWN_ITEM, itemid);
     A3D_SetExtra(item, THROWN_BY, playerid);
@@ -43,10 +45,11 @@ stock Physic:ThrowItem(playerid, itemid, Float:x, Float:y, Float:z) {
 }
 
 public A3D_OnStopped(Physic:physicid, Float:x, Float:y, Float:z) {
-    new message[64];
-
-    format(message, sizeof (message), "Your item %i landed.", A3D_GetExtra(physicid, THROWN_ITEM));
-    SendClientMessage(A3D_GetExtra(physicid, THROWN_BY), -1, message);
+    SendClientMessage(
+        A3D_GetExtra(physicid, THROWN_BY),
+        -1,
+        "Your item %i landed.", A3D_GetExtra(physicid, THROWN_ITEM)
+    );
 
     return 1;
 }

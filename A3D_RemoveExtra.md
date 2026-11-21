@@ -25,7 +25,7 @@ Destroying the object forgets every number it keeps, so a script removes a key o
 Frees a crate from a job without destroying it.
 
 ```pawn
-#define JOB_KEY (A3D_EXTRA_KEY(0x6A6F62))
+#define JOB_KEY A3D_EXTRA_KEY(0x6A6F62)
 
 stock ReleaseCrate(Physic:physicid) {
     A3D_RemoveExtra(physicid, JOB_KEY);
