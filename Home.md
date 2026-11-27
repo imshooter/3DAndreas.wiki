@@ -9,7 +9,7 @@
 
 Physics objects moved by 3DAndreas, recorded in the game on an open.mp server. The picture opens the video on YouTube.
 
-This wiki describes version 0.7.1.
+This wiki describes version 0.8.3.
 
 ## Guides
 
@@ -21,6 +21,7 @@ This wiki describes version 0.7.1.
 - [The screen](Screen): how the camera of a player becomes a screen in text draw units.
 - [Routes](Routes): the roads and paths of the game, how routes are found and shown to players.
 - [Navigation mesh](Navigation-Mesh): where a pedestrian can walk, how to build it and what it costs.
+- [Tables of discs](Disc-Tables): shots of pool, pucks and curling stones worked out at once and played back with moves of objects.
 - [Map database](Map-Database): what `world.db` holds, how to build it and its format.
 - [Coming from ColAndreas](Coming-from-ColAndreas): the differences and the native that replaces each function.
 - [Performance](Performance): what each query and each kind of load costs.

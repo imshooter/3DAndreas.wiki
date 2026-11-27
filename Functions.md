@@ -200,6 +200,24 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint) | Find a random point of the navigation mesh within a radius, which can be walked to from the centre, such as where an actor wanders next. |
 | [A3D_WalkRayCast](A3D_WalkRayCast) | Find where a straight walk between two points is stopped by a wall, a building, a ledge or the water. |
 
+## Tables of discs
+
+| Function | Description |
+| --- | --- |
+| [A3D_CreateDiscTable](A3D_CreateDiscTable) | Create a table of discs: circles that slide on a plane and knock each other, the walls and the pockets of the table, as pool balls seen from above, pucks or curling stones. |
+| [A3D_DestroyDiscTable](A3D_DestroyDiscTable) | Destroy a table of discs with its walls, pockets, discs and steps. |
+| [A3D_IsValidDiscTable](A3D_IsValidDiscTable) | Whether a table of discs exists. |
+| [A3D_AddDiscWall](A3D_AddDiscWall) | Add a wall from one point to another. Discs bounce off both of its sides and off its ends. |
+| [A3D_AddDiscPocket](A3D_AddDiscPocket) | Add a pocket. A disc whose edge comes within `radius` of its centre falls in and leaves the table. |
+| [A3D_AddDisc](A3D_AddDisc) | Add a disc on the table. |
+| [A3D_SetDiscPosition](A3D_SetDiscPosition) | Place a disc. A run leaves every disc where it stopped. |
+| [A3D_GetDiscPosition](A3D_GetDiscPosition) | Where a disc is, or where it fell in. |
+| [A3D_SetDiscOnTable](A3D_SetDiscOnTable) | Put a disc back on the table or take it off. A run takes off the discs that fall in a pocket. |
+| [A3D_IsDiscOnTable](A3D_IsDiscOnTable) | Whether a disc is on the table. |
+| [A3D_RunDiscTable](A3D_RunDiscTable) | Set a disc moving and work out every step until all discs stop, replacing the steps of the last run. |
+| [A3D_GetDiscStepCount](A3D_GetDiscStepCount) | The number of steps of the last run. |
+| [A3D_GetDiscStep](A3D_GetDiscStep) | A step of the last run. |
+
 ## Callbacks
 
 | Function | Description |

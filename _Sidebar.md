@@ -10,6 +10,7 @@
 - [The screen](Screen)
 - [Routes](Routes)
 - [Navigation mesh](Navigation-Mesh)
+- [Tables of discs](Disc-Tables)
 - [Map database](Map-Database)
 - [Other components](Other-Components)
 - [Coming from ColAndreas](Coming-from-ColAndreas)
@@ -246,6 +247,25 @@
 - [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint)
 - [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint)
 - [A3D_WalkRayCast](A3D_WalkRayCast)
+
+</details>
+
+<details>
+<summary>Tables of discs</summary>
+
+- [A3D_CreateDiscTable](A3D_CreateDiscTable)
+- [A3D_DestroyDiscTable](A3D_DestroyDiscTable)
+- [A3D_IsValidDiscTable](A3D_IsValidDiscTable)
+- [A3D_AddDiscWall](A3D_AddDiscWall)
+- [A3D_AddDiscPocket](A3D_AddDiscPocket)
+- [A3D_AddDisc](A3D_AddDisc)
+- [A3D_SetDiscPosition](A3D_SetDiscPosition)
+- [A3D_GetDiscPosition](A3D_GetDiscPosition)
+- [A3D_SetDiscOnTable](A3D_SetDiscOnTable)
+- [A3D_IsDiscOnTable](A3D_IsDiscOnTable)
+- [A3D_RunDiscTable](A3D_RunDiscTable)
+- [A3D_GetDiscStepCount](A3D_GetDiscStepCount)
+- [A3D_GetDiscStep](A3D_GetDiscStep)
 
 </details>
 
