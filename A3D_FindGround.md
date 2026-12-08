@@ -37,6 +37,8 @@ native bool:A3D_FindGround(
 
 The search goes straight down from the point, so start it a little above where the ground is expected, such as the position of a player. A search from high in the sky finds roofs, bridges and the interiors the game places in the sky before the ground.
 
+Since 0.8.6 the map is read from columns of it that a thread fills once the server runs, in about a microsecond and as exact as a ray. Static bodies and the other kinds in `flags` still come from the physics world, and until the columns are filled the search is a ray.
+
 `CA_FindZ_For2DCoord` of ColAndreas looks from a height of `700.0` down to `-1000.0`. The same search here is a point at `700.0` with a `depth` of `1700.0` and `A3D_COLLIDE_MAP` as the flags.
 
 ## Example

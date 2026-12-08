@@ -22,7 +22,7 @@ bool canSee(Vector3 from, Vector3 to) {
 | --- | --- |
 | `isLineOfSight(from, to, world, flags)` | Whether nothing of the kinds in `flags` lies between two points. |
 | `castRay(from, to, world, flags, hit)` | The first thing a segment touches: its point, the side of the surface facing the ray, what it is, its id in Pawn and its surface. |
-| `findGround(point, depth, world, flags, z)` | The height of the first surface under a point, at most `depth` below it. |
+| `findGround(point, depth, world, flags, z)` | The height of the first surface under a point, at most `depth` below it. The map is read from the ground columns since 0.8.6. |
 | `findWalkPath(from, to, points, size, partial)` | The corners of the shortest walk on the navigation mesh between two points on the ground, at most `size` of them, the first one where it starts. With `partial`, a walk that cannot reach the end goes to the reachable point nearest it. It gives `0` until the mesh is read, and never waits for it. Since 0.8.2. |
 | `castRayAll(from, to, world, interior, flags, hits, size)` | Everything of the kinds in `flags` a segment touches, nearest first, at most `size` hits, in one interior or `-1` for every interior. A hit on the map has its model as `id`. Since 0.8.3. |
 | `getMaterialFlags(material)` | The flags of a surface of the game, as [Surfaces](Surfaces) lists them, or `0` for an unknown one. Since 0.8.3. |
