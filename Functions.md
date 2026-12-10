@@ -82,6 +82,7 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | Function | Description |
 | --- | --- |
 | [A3D_SweepSphere](A3D_SweepSphere) | Move a sphere along a segment and find where it first touches something. |
+| [A3D_SweepModel](A3D_SweepModel) | Move a model, as the game draws it, along a segment and find where it first touches something. |
 | [A3D_OverlapSphere](A3D_OverlapSphere) | Find everything a sphere overlaps. |
 | [A3D_OverlapBox](A3D_OverlapBox) | Find everything a box overlaps, such as the room a vehicle or an object needs. |
 | [A3D_OverlapModel](A3D_OverlapModel) | Find everything a model would overlap at a position, such as before placing an object. |
@@ -138,6 +139,8 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | Function | Description |
 | --- | --- |
 | [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox) | Find the box that holds a model, around its position. |
+| [A3D_GetModelVisualBox](A3D_GetModelVisualBox) | Find the box that holds a model as the game draws it, around its position. |
+| [A3D_GetModelRestRotation](A3D_GetModelRestRotation) | Find how a model, as the game draws it, rests on level ground when it is laid there with a rotation. |
 | [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere) | Find the sphere that holds a model, around its position. |
 | [A3D_GetModelPhysics](A3D_GetModelPhysics) | Find how the game moves a model that can be knocked over, such as a bin or a crate, in the values the natives of this include take. |
 | [A3D_GetMaterialName](A3D_GetMaterialName) | Find the name the game gives a surface, such as `TARMAC` or `GRASS_SHORT_LUSH`. |

@@ -119,6 +119,7 @@
 <summary>Shapes</summary>
 
 - [A3D_SweepSphere](A3D_SweepSphere)
+- [A3D_SweepModel](A3D_SweepModel)
 - [A3D_OverlapSphere](A3D_OverlapSphere)
 - [A3D_OverlapBox](A3D_OverlapBox)
 - [A3D_OverlapModel](A3D_OverlapModel)
@@ -181,6 +182,8 @@
 <summary>Models and surfaces</summary>
 
 - [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox)
+- [A3D_GetModelVisualBox](A3D_GetModelVisualBox)
+- [A3D_GetModelRestRotation](A3D_GetModelRestRotation)
 - [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere)
 - [A3D_GetModelPhysics](A3D_GetModelPhysics)
 - [A3D_GetMaterialName](A3D_GetMaterialName)

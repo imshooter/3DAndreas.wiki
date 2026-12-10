@@ -11,14 +11,17 @@ The map the component simulates comes from `scriptfiles/3dandreas/world.db`, a d
 | Models the game moves | 826 | `object.dat` |
 | Road nodes and links | 30,587 and 62,936 | `nodes0.dat` to `nodes63.dat` in `gta3.img` |
 | Path nodes and links for pedestrians | 37,650 and 80,686 | The same files |
+| Drawn models | 15,743 | The .dff files in the IMG archives, named by the IDE files, weapons included |
 
 Each model keeps its spheres, boxes and faces with the surface of each, its bounding box and sphere, and for the 826 models of `object.dat` how the game moves them. Each map object keeps its model, position, rotation and interior.
+
+Each drawn model keeps the corners of the convex hull of what its .dff file draws, without the damaged parts and the flash of a gun, 450,166 corners in all. [A3D_GetModelVisualBox](A3D_GetModelVisualBox), [A3D_GetModelRestRotation](A3D_GetModelRestRotation) and [A3D_SweepModel](A3D_SweepModel) read them.
 
 About 2,800 models have no collision. They keep their bounds for [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox), and their 5,577 map objects, plants and other things players walk through, are left out of the world. The low detail models are left out too.
 
 Each road node keeps whether it is on a highway, on a road the traffic of the game leaves alone or on a lane for boats, and each link of a road how many lanes go its way, from the navigation nodes of the game. Each link of a path for pedestrians keeps whether it crosses a road and whether lights guard the crossing. [Routes](Routes) are found on them.
 
-The file takes 21.1 MB. It is read in about 130 milliseconds, and the bodies of the map are built in about as long, on every core.
+The file takes 26.6 MB, 5.4 MB of them for the drawn models. It is read in about 150 milliseconds, and the bodies of the map are built in about as long, on every core.
 
 ## Building it
 
@@ -33,7 +36,8 @@ phydb "C:\Games\GTA San Andreas" world.db --no-samp
 
 - `data/default.dat` and `data/gta.dat`, for the IDE and IPL files they list,
 - the IDE files, and `SAMP/SAMP.ide` and `SAMP/CUSTOM.ide`,
-- `models/gta3.img`, `models/gta_int.img` and `SAMP/SAMPCOL.img`,
+- `models/gta3.img`, `models/gta_int.img`, `SAMP/SAMPCOL.img` and `SAMP/SAMP.img`,
+- the .dff file of every model the IDE files define, weapons included,
 - the IPL files and the binary streams inside the archives,
 - `data/object.dat`, `data/surfinfo.dat` and `data/water.dat`,
 - `nodes0.dat` to `nodes63.dat` inside `models/gta3.img`, for the paths.
@@ -45,7 +49,8 @@ It cleans the collision on the way: it welds the vertices that lie at the same p
 1426441 faces and 938834 vertices kept of 1434474 and 939623, 8033 faces without area or given twice
 38995 placements of 50769 read (185 streams, 5577 of models without collision), 307 water polygons, 179 surfaces
 30587 road nodes and 62936 links, 37650 walk nodes and 80686 links
-world.db written in 1.06 s, 21126370 bytes
+15743 models drawn by 450166 hull corners, at most 544, 1 model files missing and 0 unread
+world.db written in 7.04 s, 26591338 bytes
 ```
 
 The same game folder always gives the same file.
@@ -73,7 +78,7 @@ For those who write tools, `world.db` is little endian, written field by field w
 
 | Part | Fields |
 | --- | --- |
-| Header | `char[4]` magic `PHDB`, `u32` version `2`, `u32` counts of surfaces, models, map objects and water polygons |
+| Header | `char[4]` magic `PHDB`, `u32` version `3`, `u32` counts of surfaces, models, map objects and water polygons |
 | Surface | name and group as a `u8` length and that many bytes, `f32` tyre grip, `f32` wet grip, `u32` flags |
 | Model | `u16` id, `u8` flags (`1` when `object.dat` moves it), `u8` reserved, `f32[10]` bounds (min, max, centre, radius), then the dynamics when flagged, then `u16` spheres, `u16` boxes, `u32` vertices, `u32` faces and each of them |
 | Dynamics | `f32` mass, turn mass, air resistance, elasticity, percent submerged, uproot limit, damage multiplier, then `u8` damage effect, special response, camera avoid, explosion |
@@ -86,7 +91,8 @@ For those who write tools, `world.db` is little endian, written field by field w
 | Paths | the roads, then the paths of pedestrians, each as `u32` nodes, `u32` links, each node, then `u32` first link of each node and one more for the end, then each link |
 | Path node | `f32` x, y, z, `u8` flags (`1` highway, `2` left alone by the traffic, `4` lane for boats), `u8` width |
 | Path link | `u32` node it leads to, `f32` length, `u8` lanes going that way, `u8` flags (`1` crosses a road, `2` lights guard the crossing) |
+| Drawn models | after the paths, `u32` count, then each as `u16` model, `u16` corners and `f32` x, y, z of each corner of its convex hull |
 
-The links of node `n` run from the first link of `n` to the first link of `n + 1`. A road link with no lanes is one way the other way. A database of version `1` ends after the water and has no paths.
+The links of node `n` run from the first link of `n` to the first link of `n + 1`. A road link with no lanes is one way the other way. A database of version `1` ends after the water and has no paths, and one of version `2` ends after the paths and has no drawn models. The component reads all three.
 
 The flags of a surface hold one bit for each of the 29 columns of `surfinfo.dat` from `SOFTLAND` to `CLIMBABLE` that is not zero, in the order of the file. A water polygon of four corners is a quad given as its corners in the order of `water.dat`, two triangles.
