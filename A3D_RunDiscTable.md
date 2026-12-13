@@ -2,7 +2,7 @@
 
 Set a disc moving and work out every step until all discs stop, replacing the steps of the last run.
 
-Steps come in the order of their time. Each disc that moves has a first step where it starts and one more wherever its speed changes: a drop of speed, a knock, a wall or a pocket. Contacts are exact between drops of speed.
+Steps come in the order of their time. Each disc that moves has a first step where it starts and one more wherever its speed changes: a slowdown, a knock, a wall or a pocket. Between slowdowns, contacts are found at their exact moment.
 
 ```pawn
 native A3D_RunDiscTable(
@@ -37,7 +37,7 @@ The run is worked out at once, in the native. Measured on one computer, a break 
 
 ## Example
 
-Strikes the cue ball towards an angle on the table.
+Strikes the cue ball at a given angle and speed.
 
 ```pawn
 stock StrikeCueBall(DiscTable:tableid, cue, Float:angle, Float:speed) {

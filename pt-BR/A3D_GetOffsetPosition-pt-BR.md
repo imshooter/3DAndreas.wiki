@@ -44,7 +44,7 @@ native bool:A3D_GetOffsetPosition(
 
 ## Observações
 
-O deslocamento é dado ao longo dos eixos do objeto, que giram com ele: X para a direita dele, Y para a frente e Z para cima, como um objeto sem rotação tem. O resultado é o lugar no mundo, o mesmo que o `AttachObjectToObject` usaria para esse deslocamento.
+O deslocamento é dado ao longo dos eixos do objeto, que giram com ele: X para a direita dele, Y para a frente e Z para cima, como num objeto sem rotação. O resultado é o lugar no mundo, o mesmo que o `AttachObjectToObject` usaria para esse deslocamento.
 
 ## Exemplo
 
@@ -91,4 +91,4 @@ stock SeatChairs(Float:x, Float:y, Float:z, Float:angle) {
 
 - [A3D_GetPositionOffset](A3D_GetPositionOffset-pt-BR): Acha onde um ponto do mundo fica em relação a um objeto, o inverso da `A3D_GetOffsetPosition`.
 - [A3D_GetOffsetRotation](A3D_GetOffsetRotation-pt-BR): Acha a rotação no mundo de algo girado em relação a um objeto, como um objeto preso a outro.
-- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora.
+- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora.

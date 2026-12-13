@@ -39,18 +39,18 @@ El juego no sabe nada de los cuerpos. Los jugadores atraviesan las cajas estáti
 
 ## Cómo sigue el objeto a su cuerpo
 
-El componente nunca envía una posición en cada paso. Envía un movimiento, como hace `MoveObject`, dirigido a donde estará el cuerpo `3dandreas.sync_horizon` segundos después, o a donde se detiene si va frenando hasta pararse, y girado según lo lleve su giro. A partir de ese movimiento calcula dónde ven el objeto los jugadores. Si la forma del cuerpo fuera a chocar con algo por el camino, el movimiento termina donde lo toca, en el momento en que el cuerpo llega allí. Así, el objeto que ven los jugadores nunca entra en el suelo ni en una pared mientras llega el siguiente movimiento. Cuando el cuerpo se duerme, el objeto se coloca exactamente donde reposa.
+El componente no envía la posición en cada paso. Envía un movimiento, como hace `MoveObject`, hasta el punto donde estará el cuerpo dentro de `3dandreas.sync_horizon` segundos (o hasta donde se va a detener, si está frenando), ya con la rotación que le dará su giro. Con ese movimiento, el componente sabe en todo momento dónde ven el objeto los jugadores. Si el cuerpo va a chocar con algo por el camino, el movimiento termina en el punto de contacto, en el instante en que el cuerpo llega allí. Así, el objeto que ven los jugadores nunca entra en el suelo ni en una pared mientras llega el siguiente movimiento. Cuando el cuerpo se duerme, el objeto se coloca exactamente donde reposa.
 
 Se envía un nuevo movimiento cuando:
 
 - el objeto que ven los jugadores se aleja del cuerpo más que el error de sincronización, más lo que todavía le falta recorrer al movimiento en curso;
 - el cuerpo frena y se detendrá antes del punto al que el movimiento lleva el objeto;
-- la rotación a la que gira el movimiento ya no coincide con la que daría el giro del cuerpo, por más del ángulo que mueve el extremo del objeto una distancia igual al error de sincronización, como cuando una caja cae y deja de girar o una pelota rebota;
+- la rotación que el movimiento le va a dar al objeto deja de coincidir con el giro del cuerpo, y la diferencia ya desplaza el extremo del objeto más que el error de sincronización (por ejemplo, cuando una caja cae y deja de girar, o cuando una pelota rebota);
 - o el movimiento terminó y el cuerpo todavía se mueve.
 
-Un giro constante, como el de una pelota rodando, no envía nada más. Un cuerpo en caída libre apunta a lo largo de su caída, así que una caja que cae cuesta tres o cuatro actualizaciones por segundo. Un cuerpo que se queda quieto recibe su movimiento en una décima de segundo, así que una caja que deja de girar también se detiene en pantalla, y un cuerpo que se duerme se desliza hasta donde reposa en una décima de segundo.
+Un giro constante, como el de una pelota rodando, no genera actualizaciones extra. En un cuerpo en caída libre, cada movimiento acompaña la caída, así que una caja que cae cuesta tres o cuatro actualizaciones por segundo. Cuando un cuerpo se detiene, el movimiento de parada sale en una décima de segundo como mucho: una caja que deja de girar también se detiene en pantalla, y un cuerpo que se duerme se desliza hasta donde reposa en una décima de segundo.
 
-Salen como máximo `3dandreas.max_updates` actualizaciones por segundo, 1000 por defecto, primero las de los objetos más alejados de sus cuerpos. Un cliente confirma cada actualización. Por encima de `network.acks_limit`, 3000 por segundo, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Por eso una lluvia de cientos de objetos se mantiene dentro del límite, a costa de verse menos exacta mientras dura.
+Salen como máximo `3dandreas.max_updates` actualizaciones por segundo, 1000 por defecto, y salen primero las de los objetos más alejados de sus cuerpos. Un cliente confirma cada actualización. Por encima de `network.acks_limit`, 3000 por segundo, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Por eso una lluvia de cientos de objetos se mantiene dentro del límite, a costa de verse menos exacta mientras dura.
 
 El error de sincronización es `3dandreas.sync_error`, `0.1` metros por defecto, y [A3D_SetSyncError](A3D_SetSyncError-es) lo cambia para un objeto. Cada actualización llega a cada jugador que ve el objeto, así que los objetos que deben verse exactos cuestan más. Una pelota que vuela recta cuesta unas pocas actualizaciones por segundo, y una que rebota cuesta una en cada rebote. [A3D_GetStats](A3D_GetStats-es) cuenta las actualizaciones.
 
@@ -75,7 +75,7 @@ Un objeto se duerme cuando se movió menos de unos tres centímetros por segundo
 
 La fricción de un contacto es la raíz cuadrada del producto de ambas fricciones, y su rebote, el producto de ambos rebotes.
 
-Un objeto móvil creado con [A3D_CreateObject](A3D_CreateObject-es) toma los valores de [models.json](Model-Settings-es) para su modelo. Si no los hay, toma una masa según su volumen y una fricción y un rebote según el material de su colisión. Los valores de arriba son lo que queda cuando ninguno de los dos dice nada.
+Un objeto móvil creado con [A3D_CreateObject](A3D_CreateObject-es) toma los valores de [models.json](Model-Settings-es) para su modelo. Si no los hay, toma una masa según su volumen y una fricción y un rebote según el material de su colisión. Los valores de la tabla solo se aplican cuando ni el archivo ni el material dicen nada.
 
 ## Jugadores, vehículos y actores
 
@@ -87,7 +87,7 @@ Siguen al servidor en cada paso. Los objetos móviles rebotan en ellos, y las co
 
 Un cliente envía su posición cada 30 milisegundos más o menos, y la simulación avanza cada 17. Entre dos posiciones, un jugador o un vehículo sigue moviéndose con la velocidad que envió su cliente, durante una décima de segundo como máximo. Si se moviera directamente a cada posición, saltaría y se quedaría quieto alternadamente, y una caja que empuja saldría disparada al doble de la velocidad y se alejaría con cada paquete.
 
-Un jugador es un cuerpo de 80 kilogramos llevado hasta ese lugar, nunca más rápido de lo que camina más un metro por segundo, y colocado allí de golpe cuando se queda un metro atrás. Las cajas atrapadas entre un jugador y otra cosa empujan de vuelta en lugar de salir despedidas, y un jugador que se mete en una pila la empuja como lo haría una persona. Los vehículos y los actores no se pueden empujar.
+En la simulación, el jugador es un cuerpo de 80 kilogramos que se lleva hasta su posición, nunca más rápido de lo que camina más un metro por segundo. Si se queda más de un metro atrás, se coloca allí de golpe. Las cajas atrapadas entre un jugador y otra cosa empujan de vuelta en lugar de salir despedidas, y un jugador que se mete en una pila la empuja como lo haría una persona. Los vehículos y los actores no se pueden empujar.
 
 ## Mundos virtuales
 
@@ -99,4 +99,4 @@ Un objeto de un mundo choca con los cuerpos de ese mundo y con los de todos los 
 - [A3D_OnStopped](A3D_OnStopped-es): un objeto móvil quedó en reposo.
 - [A3D_OnEntered](A3D_OnEntered-es) y [A3D_OnLeft](A3D_OnLeft-es): un objeto móvil entró en una zona o salió de ella.
 
-Los eventos se recogen durante un paso y se llaman después, en el script dueño del objeto o de la zona. Destruir objetos dentro de ellos es seguro.
+Los eventos se acumulan durante un paso y se llaman cuando termina, en el script dueño del objeto o de la zona. Destruir objetos dentro de ellos es seguro.

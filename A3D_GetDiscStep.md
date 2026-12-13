@@ -39,7 +39,7 @@ native bool:A3D_GetDiscStep(
 
 ## Remarks
 
-The steps of a disc are linked through `next`, so the whole way of a disc reads from its first step. [Tables of discs](Disc-Tables#steps) tells what each kind holds in `other` and `speed`. `speed` tells how hard a knock or a wall was, as for the sound it makes.
+The steps of a disc are linked through `next`, so the whole path of a disc can be read from its first step. [Tables of discs](Disc-Tables#steps) tells what each kind holds in `other` and `speed`. `speed` tells how hard a knock or a hit on a wall was, for example to pick its sound.
 
 ## Example
 

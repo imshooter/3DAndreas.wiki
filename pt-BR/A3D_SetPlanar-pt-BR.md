@@ -22,7 +22,7 @@ native bool:A3D_SetPlanar(Physic:physicid, bool:planar = true);
 
 Um objeto plano nunca sobe nem desce. A gravidade e todo empurrão ao longo do eixo Z são ignorados enquanto ele é plano, então ele desliza e rola no plano em que estava. Ele continua girando livre.
 
-Mantém na mesa as bolas que nunca podem pular, ou os objetos de um jogo num piso plano.
+Serve para bolas de mesa que nunca podem pular, ou para as peças de um jogo num piso plano.
 
 ## Exemplo
 

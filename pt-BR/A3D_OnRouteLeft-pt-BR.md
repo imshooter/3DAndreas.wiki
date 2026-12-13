@@ -2,7 +2,7 @@
 
 Um jogador saiu da rota mostrada para ele.
 
-Um jogador sai da rota quando fica 30 metros mais longe dela do que o mais perto que já esteve. Assim, uma rota mostrada para um jogador que está longe dela, como num estacionamento ao lado da estrada, espera ele se afastar. Ela não é chamada de novo até ele voltar a menos de 15 metros dessa distância.
+O jogador conta como fora da rota quando fica 30 metros mais longe dela do que a menor distância em que já esteve. Assim, uma rota mostrada para um jogador que está longe dela, como num estacionamento ao lado da estrada, espera ele se afastar. A callback só pode vir de novo depois que ele voltar para menos de 15 metros dessa menor distância.
 
 ```pawn
 public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance)
@@ -18,7 +18,7 @@ public A3D_OnRouteLeft(playerid, Route:routeid, Float:distance)
 
 ## Observações
 
-O componente confere cinco vezes por segundo. A callback vem uma vez quando o jogador fica 30 metros mais longe da rota do que o mais perto que já esteve dela, e não vem de novo até ele voltar a menos de 15 metros dessa distância. Assim, uma rota mostrada para um jogador que está longe dela, como num estacionamento ao lado da estrada, espera ele se afastar em vez de chamar na hora. Uma rota nova a partir de onde o jogador está, como um GPS calcula, traz ele de volta. Ela é chamada no script que encontrou a rota.
+O componente confere cinco vezes por segundo. A callback vem uma vez quando o jogador fica 30 metros mais longe da rota do que a menor distância em que já esteve dela, e só vem de novo depois que ele voltar para menos de 15 metros dessa menor distância. Assim, uma rota mostrada para um jogador que está longe dela, como num estacionamento ao lado da estrada, espera ele se afastar em vez de chamar na hora. Uma rota nova a partir de onde o jogador está, como um GPS calcula, traz ele de volta. Ela é chamada no script que encontrou a rota.
 
 ## Exemplo
 

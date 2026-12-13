@@ -33,7 +33,7 @@ native bool:A3D_GetNearestWalkPoint(
 
 ## Observações
 
-O ponto fica num piso onde uma pessoa de 1,8 metro fica em pé, a pelo menos 35 centímetros de qualquer parede, então um ator ou um pickup colocado ali fica livre. `reach` procura essa distância na horizontal e o dobro para cima e para baixo, então um ponto dentro de uma parede ou no ar acima do piso acha o piso.
+O ponto fica num piso onde uma pessoa de 1,8 metro fica em pé, a pelo menos 35 centímetros de qualquer parede, então um ator ou um pickup colocado ali fica livre. `reach` é a distância de busca na horizontal, e na vertical a busca vai o dobro, então um ponto dentro de uma parede ou no ar acima do piso acha o piso.
 
 ## Exemplo
 
@@ -57,6 +57,6 @@ stock CreateActorOnFloor(skin, Float:x, Float:y, Float:z, Float:angle) {
 
 ## Relacionadas
 
-- [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR): Acha um ponto aleatório da malha de navegação dentro de um raio, até onde dá para andar a partir do centro, como o próximo lugar por onde um ator passeia.
+- [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR): Acha um ponto aleatório da malha de navegação dentro de um raio, que dê para alcançar a pé a partir do centro, como o próximo lugar para onde um ator vai passear.
 - [A3D_WalkRayCast](A3D_WalkRayCast-pt-BR): Acha onde uma caminhada em linha reta entre dois pontos é barrada por uma parede, um prédio, uma beirada ou a água.
 - [A3D_GetNearestPathPoint](A3D_GetNearestPathPoint-pt-BR): Acha o ponto mais próximo de um caminho que uma rota pode usar, e a direção do caminho nesse ponto.

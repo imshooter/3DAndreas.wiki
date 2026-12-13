@@ -39,7 +39,7 @@ native bool:A3D_WalkRayCast(
 
 ## Remarks
 
-Unlike [A3D_IsLineOfSight](A3D_IsLineOfSight), the walk follows the floor. A wall, a fence, a step higher than 45 centimetres, a drop or deep water stops it, and a gap under a fence or a window does not let it through. Only where the end lies across the floor matters, not its height.
+Unlike [A3D_IsLineOfSight](A3D_IsLineOfSight), the walk follows the floor. A wall, a fence, a step higher than 45 centimetres, a drop or deep water stops it, and it never passes through a gap under a fence or through a window. Only the position of the end across the floor matters, not its height.
 
 ## Example
 

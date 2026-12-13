@@ -34,7 +34,7 @@ Uma chamada copia quantos pontos couberem, o que é mais rápido que uma chamada
 
 ## Exemplo
 
-Margeia uma rota com cones de trânsito.
+Coloca cones de trânsito ao longo de uma rota.
 
 ```pawn
 stock LineWithCones(Route:routeid) {

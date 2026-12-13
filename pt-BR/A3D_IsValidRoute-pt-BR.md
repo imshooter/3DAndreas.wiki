@@ -14,7 +14,7 @@ native bool:A3D_IsValidRoute(Route:routeid);
 
 ## Observações
 
-Uma rota é válida desde o momento em que é encontrada até ser destruída, ou até o script que a encontrou ser descarregado. O id de uma rota destruída pode ir para a próxima rota, então só vale conferir um id enquanto o script ainda guarda ele.
+Uma rota é válida desde o momento em que é encontrada até ser destruída, ou até o script que a encontrou ser descarregado. O id de uma rota destruída pode ir para a próxima rota, então conferir um id só faz sentido enquanto o próprio script ainda o guarda.
 
 ## Exemplo
 

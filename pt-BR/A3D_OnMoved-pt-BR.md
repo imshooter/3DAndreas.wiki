@@ -43,5 +43,5 @@ public A3D_OnMoved(Physic:physicid) {
 
 ## Relacionadas
 
-- [A3D_MoveObject](A3D_MoveObject-pt-BR): Move um objeto estático ou uma zona em linha reta a uma velocidade, como o `MoveObject` move um objeto, girando no caminho para chegar já com a rotação pedida.
+- [A3D_MoveObject](A3D_MoveObject-pt-BR): Move um objeto estático ou uma zona em linha reta, numa velocidade dada, como o `MoveObject` move um objeto, girando no caminho para chegar já com a rotação pedida.
 - [A3D_StopObject](A3D_StopObject-pt-BR): Termina, onde ele está agora, o movimento que a `A3D_MoveObject` deu a um objeto estático ou a uma zona.

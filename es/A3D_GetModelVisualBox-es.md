@@ -72,6 +72,6 @@ stock LayWeapon(modelid, Float:x, Float:y, Float:groundZ) {
 
 ## Relacionado
 
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es): Encuentra cómo queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano cuando se deja allí con una rotación, como un arma acostada de lado que queda tendida a lo largo.
+- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es): Encuentra la rotación en la que queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano después de dejarlo con una rotación cualquiera; por ejemplo, un arma acostada de lado termina tendida a lo largo.
 - [A3D_SweepModel](A3D_SweepModel-es): Mueve un modelo, tal como lo dibuja el juego, a lo largo de un segmento y encuentra dónde toca algo por primera vez, como un objeto que se baja hasta que queda apoyado en una mesa o en el suelo.
 - [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox-es): Encuentra la caja que contiene un modelo, alrededor de su posición.

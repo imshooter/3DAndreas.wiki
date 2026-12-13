@@ -54,7 +54,7 @@ stock Physic:ThrowCrate(Float:x, Float:y, Float:z) {
 
 ## См. также
 
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-ru): Находит, как игра двигает модель, которую можно сбить, — например, урну или ящик, — в тех значениях, которые принимают нативы этого инклуда.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-ru): Читает физику, заданную игрой для модели, которую можно сбить, — например, урны или ящика, — уже пересчитанную в значения для нативов этого инклуда.
 - [A3D_GetWaterLevel](A3D_GetWaterLevel-ru): Находит высоту воды в точке карты.
 - [A3D_IsPointInWater](A3D_IsPointInWater-ru): Находится ли точка в воде карты.
 - [A3D_SetDamping](A3D_SetDamping-ru): Задаёт, как быстро подвижный физический объект сам теряет скорость и вращение.

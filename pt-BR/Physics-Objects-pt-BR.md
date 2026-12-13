@@ -39,7 +39,7 @@ O jogo não sabe nada dos corpos. Os jogadores atravessam caixas estáticas e zo
 
 ## Como o objeto segue o corpo
 
-O componente nunca envia uma posição a cada passo. Ele envia um movimento, como o `MoveObject` faz, mirando onde o corpo vai estar daqui a `3dandreas.sync_horizon` segundos, ou onde ele para quando vai freando até parar, e girado do jeito que o giro do corpo leva. A partir desse movimento, ele calcula onde os jogadores veem o objeto. Quando a forma do corpo for bater em algo no caminho, o movimento termina onde ela encosta, no momento em que o corpo chega lá. Assim, o objeto que os jogadores veem nunca entra no chão ou numa parede enquanto o próximo movimento está a caminho. Quando o corpo dorme, o objeto é colocado exatamente onde ele parou.
+O componente não envia a posição a cada passo. Ele envia um movimento, como faz o `MoveObject`, até o ponto onde o corpo vai estar daqui a `3dandreas.sync_horizon` segundos (ou até onde ele vai parar, se estiver freando), já com a rotação que o giro do corpo vai dar. Com esse movimento, o componente sabe a todo momento onde os jogadores estão vendo o objeto. Se o corpo for bater em algo no caminho, o movimento termina no ponto de contato, no instante em que o corpo chega lá. Assim, o objeto que os jogadores veem nunca entra no chão ou numa parede enquanto o próximo movimento está a caminho. Quando o corpo dorme, o objeto é colocado exatamente onde ele parou.
 
 Um novo movimento é enviado quando:
 
@@ -48,9 +48,9 @@ Um novo movimento é enviado quando:
 - a rotação que o movimento vai dar ao objeto deixa de bater com o giro do corpo, e a diferença já desloca a ponta do objeto mais que o erro de sincronização (por exemplo, quando um caixote cai e para de girar, ou quando uma bola quica);
 - ou o movimento terminou e o corpo ainda se move.
 
-Um giro constante, como o de uma bola rolando, não envia mais nada. Um corpo em queda livre mira ao longo da queda, então um caixote caindo custa três ou quatro atualizações por segundo. Um corpo que fica parado recebe o seu movimento em um décimo de segundo. Assim, um caixote que para de girar também para na tela, e um corpo que dorme desliza até onde parou em um décimo de segundo.
+Um giro constante, como o de uma bola rolando, não gera atualizações extras. Num corpo em queda livre, cada movimento acompanha a queda, então um caixote caindo custa três ou quatro atualizações por segundo. Quando um corpo para, o movimento de parada sai em até um décimo de segundo: um caixote que para de girar também para na tela, e um corpo que dorme desliza até onde parou em um décimo de segundo.
 
-No máximo `3dandreas.max_updates` atualizações saem por segundo, 1000 por padrão, primeiro as dos objetos mais distantes dos corpos. Um cliente confirma cada atualização. Passando de `network.acks_limit`, 3000 por segundo, o open.mp avisa, e o jogo desse jogador fica para trás e pode crashar. Por isso, uma chuva de centenas de objetos fica dentro do limite, ao custo de parecer menos exata enquanto dura.
+No máximo `3dandreas.max_updates` atualizações saem por segundo, 1000 por padrão, e as dos objetos mais afastados dos seus corpos saem primeiro. Um cliente confirma cada atualização. Passando de `network.acks_limit`, 3000 por segundo, o open.mp avisa, e o jogo desse jogador fica para trás e pode crashar. Por isso, uma chuva de centenas de objetos fica dentro do limite, ao custo de parecer menos exata enquanto dura.
 
 O erro de sincronização é o `3dandreas.sync_error`, `0.1` metro por padrão, e a [A3D_SetSyncError](A3D_SetSyncError-pt-BR) muda o valor para um objeto. Cada atualização chega a cada jogador que vê o objeto, então objetos que precisam parecer exatos custam mais. Uma bola voando reta custa poucas atualizações por segundo, e uma bola quicando custa uma a cada quique. A [A3D_GetStats](A3D_GetStats-pt-BR) conta as atualizações.
 
@@ -75,7 +75,7 @@ Um objeto dorme quando se moveu menos de uns três centímetros por segundo dura
 
 O atrito de um contato é a raiz quadrada do produto dos dois atritos, e o quique é o produto dos dois quiques.
 
-Um objeto móvel criado pela [A3D_CreateObject](A3D_CreateObject-pt-BR) pega os valores do [models.json](Model-Settings-pt-BR) para o modelo dele. Se não houver, pega uma massa pelo volume e um atrito e um quique pelo material da colisão. Os valores acima são o que sobra quando nenhum dos dois diz nada.
+Um objeto móvel criado pela [A3D_CreateObject](A3D_CreateObject-pt-BR) pega os valores do [models.json](Model-Settings-pt-BR) para o modelo dele. Se não houver, pega uma massa pelo volume e um atrito e um quique pelo material da colisão. Os valores da tabela só valem quando nem o arquivo nem o material dizem nada.
 
 ## Jogadores, veículos e atores
 
@@ -87,7 +87,7 @@ Eles acompanham o servidor a cada passo. Objetos móveis quicam neles, e as cons
 
 Um cliente envia a posição a cada 30 milissegundos mais ou menos, e a simulação avança a cada 17. Entre duas posições, um jogador ou um veículo continua andando com a velocidade que o cliente dele enviou, por no máximo um décimo de segundo. Se fosse movido direto para cada posição, ele ficaria pulando e parando, e um caixote que ele empurra seria chutado ao dobro da velocidade e escorregaria para longe a cada pacote.
 
-Um jogador é um corpo de 80 quilos levado até aquele lugar, nunca mais rápido que o passo dele mais um metro por segundo, e colocado lá de uma vez quando fica um metro para trás. Caixotes presos entre um jogador e outra coisa empurram de volta em vez de serem arremessados, e um jogador que entra numa pilha empurra ela como uma pessoa empurraria. Veículos e atores não podem ser empurrados.
+Na simulação, o jogador é um corpo de 80 quilos puxado até a posição dele, nunca mais rápido do que ele anda mais um metro por segundo. Se ficar mais de um metro para trás, ele é colocado lá de uma vez. Caixotes presos entre um jogador e outra coisa empurram de volta em vez de serem arremessados, e um jogador que entra numa pilha empurra ela como uma pessoa empurraria. Veículos e atores não podem ser empurrados.
 
 ## Mundos virtuais
 
@@ -99,4 +99,4 @@ Um objeto de um mundo colide com os corpos desse mundo e com os de todos os mund
 - [A3D_OnStopped](A3D_OnStopped-pt-BR): um objeto móvel ficou em repouso.
 - [A3D_OnEntered](A3D_OnEntered-pt-BR) e [A3D_OnLeft](A3D_OnLeft-pt-BR): um objeto móvel entrou numa zona ou saiu dela.
 
-Os eventos são juntados durante um passo e chamados depois dele, no script dono do objeto ou da zona. Destruir objetos dentro deles é seguro.
+Os eventos são acumulados durante um passo e chamados depois que ele termina, no script dono do objeto ou da zona. Destruir objetos dentro deles é seguro.

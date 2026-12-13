@@ -31,7 +31,7 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | [A3D_SetGravity](A3D_SetGravity-pt-BR) | Define com que força um objeto com física móvel cai. |
 | [A3D_SetRollingFriction](A3D_SetRollingFriction-pt-BR) | Freia um objeto com física móvel numa quantidade constante, como uma bola rolando no pano. |
 | [A3D_SetPlanar](A3D_SetPlanar-pt-BR) | Mantém um objeto com física móvel na altura dele, para que só se mova pelo chão. |
-| [A3D_IsMoving](A3D_IsMoving-pt-BR) | Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona está a caminho com a `A3D_MoveObject`. |
+| [A3D_IsMoving](A3D_IsMoving-pt-BR) | Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona ainda está no meio de um movimento da `A3D_MoveObject`. |
 
 ## Posição
 
@@ -40,7 +40,7 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | [A3D_SetPosition](A3D_SetPosition-pt-BR) | Leva um objeto com física para um lugar novo na hora. |
 | [A3D_GetPosition](A3D_GetPosition-pt-BR) | A posição de um objeto com física. |
 | [A3D_SetRotation](A3D_SetRotation-pt-BR) | Gira um objeto com física para uma rotação nova na hora. |
-| [A3D_GetRotation](A3D_GetRotation-pt-BR) | A rotação de um objeto com física, como rotação de objeto. |
+| [A3D_GetRotation](A3D_GetRotation-pt-BR) | A rotação de um objeto com física, nos mesmos ângulos que um objeto comum usa. |
 | [A3D_SetWorld](A3D_SetWorld-pt-BR) | Leva um objeto com física, um objeto estático ou uma zona para outro mundo virtual. |
 | [A3D_GetWorld](A3D_GetWorld-pt-BR) | O mundo virtual de um objeto com física. |
 | [A3D_SetInterior](A3D_SetInterior-pt-BR) | Leva um objeto com física, um objeto estático ou uma zona para outro interior. Um objeto do streamer que o mostra mantém o próprio interior. |
@@ -50,7 +50,7 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 
 | Função | Descrição |
 | --- | --- |
-| [A3D_SetFriction](A3D_SetFriction-pt-BR) | Define o quanto um objeto com física agarra no que encosta. |
+| [A3D_SetFriction](A3D_SetFriction-pt-BR) | Define o atrito de um objeto com física, ou seja, o quanto ele agarra no que encosta. |
 | [A3D_SetBounce](A3D_SetBounce-pt-BR) | Define o quanto um objeto com física quica. |
 | [A3D_SetDamping](A3D_SetDamping-pt-BR) | Define a rapidez com que um objeto com física móvel perde velocidade e giro sozinho. |
 | [A3D_SetBuoyancy](A3D_SetBuoyancy-pt-BR) | Faz um objeto com física móvel boiar na água do mapa. |
@@ -142,9 +142,9 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | --- | --- |
 | [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox-pt-BR) | Acha a caixa que contém um modelo, em volta da posição dele. |
 | [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR) | Acha a caixa que contém um modelo do jeito que o jogo desenha, em volta da posição dele. |
-| [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR) | Acha como um modelo, do jeito que o jogo desenha, fica apoiado num chão plano quando é colocado ali com uma rotação, como uma arma deitada de lado que fica deitada ao longo do comprimento. |
+| [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR) | Acha a rotação em que um modelo, do jeito que o jogo desenha, fica apoiado num chão plano depois de colocado com uma rotação qualquer; por exemplo, uma arma deitada de lado acaba deitada ao comprido. |
 | [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-pt-BR) | Acha a esfera que contém um modelo, em volta da posição dele. |
-| [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR) | Acha como o jogo move um modelo que pode ser derrubado, como uma lixeira ou um caixote, nos valores que as natives deste include recebem. |
+| [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR) | Lê a física que o jogo usa para um modelo que pode ser derrubado, como uma lixeira ou um caixote, já convertida para os valores das natives deste include. |
 | [A3D_GetMaterialName](A3D_GetMaterialName-pt-BR) | Acha o nome que o jogo dá a uma superfície, como `TARMAC` ou `GRASS_SHORT_LUSH`. |
 | [A3D_GetMaterialFlags](A3D_GetMaterialFlags-pt-BR) | Acha o que o jogo diz de uma superfície, como se as balas atravessam ela ou se ela é areia, vidro ou escada. |
 
@@ -159,13 +159,13 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | [A3D_GetOffsetPosition](A3D_GetOffsetPosition-pt-BR) | Acha onde fica no mundo um ponto dado em relação a um objeto, como um lugar em cima de uma mesa ou o fim de uma rampa. |
 | [A3D_GetPositionOffset](A3D_GetPositionOffset-pt-BR) | Acha onde um ponto do mundo fica em relação a um objeto, o inverso da `A3D_GetOffsetPosition`. |
 | [A3D_GetOffsetRotation](A3D_GetOffsetRotation-pt-BR) | Acha a rotação no mundo de algo girado em relação a um objeto, como um objeto preso a outro. |
-| [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR) | Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como uma câmera ou uma torre. |
+| [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR) | Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como numa câmera ou numa torreta. |
 
 ## Veículos
 
 | Função | Descrição |
 | --- | --- |
-| [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR) | Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora. |
+| [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR) | Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora. |
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-pt-BR) | Acha onde um ponto do mundo fica em relação a um veículo, como para saber se um jogador está atrás dele. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-pt-BR) | Acha onde uma peça de um veículo fica no mundo, como o porta-malas para um jogador abrir ou a tampa do tanque para abastecer. |
 
@@ -200,9 +200,9 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 
 | Função | Descrição |
 | --- | --- |
-| [A3D_IsWalkMeshLoaded](A3D_IsWalkMeshLoaded-pt-BR) | Se a malha de navegação foi lida. Uma chamada feita enquanto o servidor inicia espera por ela. |
+| [A3D_IsWalkMeshLoaded](A3D_IsWalkMeshLoaded-pt-BR) | Se a malha de navegação foi lida. Uma chamada feita enquanto o servidor inicia espera a leitura terminar. |
 | [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint-pt-BR) | Acha o ponto mais próximo da malha de navegação, onde um pedestre pode ficar em pé. |
-| [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR) | Acha um ponto aleatório da malha de navegação dentro de um raio, até onde dá para andar a partir do centro, como o próximo lugar por onde um ator passeia. |
+| [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR) | Acha um ponto aleatório da malha de navegação dentro de um raio, que dê para alcançar a pé a partir do centro, como o próximo lugar para onde um ator vai passear. |
 | [A3D_WalkRayCast](A3D_WalkRayCast-pt-BR) | Acha onde uma caminhada em linha reta entre dois pontos é barrada por uma parede, um prédio, uma beirada ou a água. |
 
 ## Mesas de discos

@@ -2,7 +2,7 @@
 
 Si un punto está dentro de la colisión del mapa, como un jugador que cayó bajo el suelo o dentro de un modelo cerrado.
 
-La superficie de encima del punto tiene que verse por detrás, y ningún suelo debajo de él tiene que verse por arriba. Así, un punto bajo un puente, un techo o el suelo de un interior colocado en el cielo está al aire libre. Un punto dentro de una caja o una esfera del mapa está dentro.
+La cara de encima del punto tiene que verse por detrás, y ningún suelo debajo de él puede verse por delante. Así, un punto bajo un puente, un techo o el suelo de un interior colocado en el cielo está al aire libre. Un punto dentro de una caja o una esfera del mapa está dentro.
 
 ```pawn
 native bool:A3D_IsPointInsideMap(

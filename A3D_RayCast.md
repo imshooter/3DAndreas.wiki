@@ -2,7 +2,7 @@
 
 Find the first thing a segment between two points hits.
 
-The map is hit from both sides of its surfaces, since the collision of the game is one sided. Zones are never hit, players only on foot, and a segment that starts inside a box, a sphere, a player or a vehicle leaves it unseen.
+Surfaces of the map are hit from both sides, although each face of the game's collision is solid from one side only. Zones are never hit, players only on foot, and a segment that starts inside a box, a sphere, a player or a vehicle leaves it unseen.
 
 ```pawn
 native bool:A3D_RayCast(

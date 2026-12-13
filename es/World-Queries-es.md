@@ -26,7 +26,7 @@ Las consultas le hacen una pregunta al mundo y responden enseguida, dentro de la
 
 ## Cómo se tocan los cuerpos
 
-- La colisión del juego tiene una sola cara, así que las caras del mapa se tocan desde ambos lados. Un rayo que sale de dentro de un edificio choca con sus paredes.
+- En el juego, cada cara de la colisión solo es sólida por un lado. Aquí, las caras del mapa se tocan desde ambos lados, así que un rayo que sale de dentro de un edificio choca con sus paredes.
 - Las esferas, las cajas, las cápsulas y las cajas de los vehículos son macizas. Un rayo que empieza dentro de una sale sin verla, y eso permite que un rayo empiece en la posición de un jugador sin tocar a ese jugador. Los solapamientos las encuentran siempre que tocan la forma.
 - Las zonas nunca se tocan.
 - Los jugadores solo son cápsulas mientras están a pie. Un jugador dentro de un vehículo está dentro de la caja del vehículo.
@@ -49,7 +49,7 @@ Un impacto da el punto, qué se tocó y su superficie. Algunas natives también 
 
 ## Precisión
 
-Los puntos son exactos al milímetro en todo el mapa. Jolt resuelve el impacto sobre una forma redonda en precisión simple, que se desvía cerca de un centímetro en un rayo de más de un kilómetro. Por eso, un impacto sobre una esfera, una cápsula o un cilindro a más de 50 metros se vuelve a lanzar en un tramo de dos metros a su alrededor.
+Los puntos son exactos al milímetro en todo el mapa. Jolt calcula el impacto sobre formas redondas en precisión simple, que se desvía cerca de un centímetro en un rayo de más de un kilómetro. Por eso, cuando el impacto sobre una esfera, una cápsula o un cilindro queda a más de 50 metros, el rayo se repite en un tramo de dos metros alrededor del punto.
 
 ## Costo
 

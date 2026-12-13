@@ -2,7 +2,7 @@
 
 Faz um objeto com física móvel boiar na água do mapa.
 
-Sem isso, os objetos afundam como pedras. Um objeto boia com `1.0 / buoyancy` do volume embaixo da superfície: `2.0` boia com metade dentro, `1.0` fica em qualquer profundidade, e menos que isso afunda devagar. Enquanto toca a água, ele perde `drag` da velocidade por segundo, então se acalma e para. A `A3D_GetModelPhysics` dá a flutuação que o jogo usa para um modelo.
+Sem isso, os objetos afundam como pedras. Um objeto boia com `1.0 / buoyancy` do volume embaixo da superfície: `2.0` boia com metade dentro, `1.0` fica parado em qualquer profundidade, e menos que isso afunda devagar. Enquanto toca a água, ele perde `drag` da velocidade por segundo, então se acalma e para. A `A3D_GetModelPhysics` dá a flutuação que o jogo usa para um modelo.
 
 ```pawn
 native bool:A3D_SetBuoyancy(Physic:physicid, Float:buoyancy, Float:drag = 1.0);
@@ -54,7 +54,7 @@ stock Physic:ThrowCrate(Float:x, Float:y, Float:z) {
 
 ## Relacionadas
 
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Acha como o jogo move um modelo que pode ser derrubado, como uma lixeira ou um caixote, nos valores que as natives deste include recebem.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Lê a física que o jogo usa para um modelo que pode ser derrubado, como uma lixeira ou um caixote, já convertida para os valores das natives deste include.
 - [A3D_GetWaterLevel](A3D_GetWaterLevel-pt-BR): Acha a altura da água num ponto do mapa.
 - [A3D_IsPointInWater](A3D_IsPointInWater-pt-BR): Se um ponto está na água do mapa.
 - [A3D_SetDamping](A3D_SetDamping-pt-BR): Define a rapidez com que um objeto com física móvel perde velocidade e giro sozinho.

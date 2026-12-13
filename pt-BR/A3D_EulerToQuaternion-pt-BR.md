@@ -36,7 +36,7 @@ Os ângulos são os do `SetObjectRot`. O quatérnio é o que o `GetVehicleRotati
 
 ## Exemplo
 
-Diz se um veículo está girado como um objeto, contando as rampas.
+Diz se um veículo está girado como um objeto, inclusive em rampas.
 
 ```pawn
 stock bool:IsTurnedLike(vehicleid, Float:rx, Float:ry, Float:rz) {
@@ -61,4 +61,4 @@ stock bool:IsTurnedLike(vehicleid, Float:rx, Float:ry, Float:rz) {
 ## Relacionadas
 
 - [A3D_QuaternionToEuler](A3D_QuaternionToEuler-pt-BR): Transforma um quatérnio, como um do `GetVehicleRotationQuat`, na rotação de um objeto.
-- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, como rotação de objeto.
+- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, nos mesmos ângulos que um objeto comum usa.

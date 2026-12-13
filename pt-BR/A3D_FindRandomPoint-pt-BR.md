@@ -43,7 +43,7 @@ native bool:A3D_FindRandomPoint(
 
 ## Como funciona
 
-A native faz até 16 tentativas. Cada uma escolhe uma coluna ao acaso dentro do círculo, espalhadas por igual pela área dele, e desce por ela de `z + height` até `z - height` procurando o mapa e os objetos estáticos. A coluna é aceita quando:
+A native faz até 16 tentativas. Cada uma sorteia uma coluna dentro do círculo, de forma uniforme pela área dele, e desce por ela de `z + height` até `z - height` procurando o mapa e os objetos estáticos. A coluna é aceita quando:
 
 1. o chão está virado para cima com até 45 graus em relação à vertical;
 2. o chão fica fora da água;

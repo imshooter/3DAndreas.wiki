@@ -2,7 +2,7 @@
 
 Define o quanto um objeto com física quica.
 
-Dois objetos que se tocam quicam pelo produto dos quiques deles, e o mapa conta como `1.0`. Um objeto estático sem quique, como o pano de uma mesa, anula qualquer quique nele.
+Quando dois objetos se tocam, o quique é o produto dos quiques dos dois, e o mapa conta como `1.0`. Um objeto estático sem quique, como o pano de uma mesa, anula qualquer quique nele.
 
 ```pawn
 native bool:A3D_SetBounce(Physic:physicid, Float:bounce);
@@ -46,6 +46,6 @@ public OnGameModeInit() {
 
 ## Relacionadas
 
-- [A3D_SetFriction](A3D_SetFriction-pt-BR): Define o quanto um objeto com física agarra no que encosta.
+- [A3D_SetFriction](A3D_SetFriction-pt-BR): Define o atrito de um objeto com física, ou seja, o quanto ele agarra no que encosta.
 - [A3D_SetDamping](A3D_SetDamping-pt-BR): Define a rapidez com que um objeto com física móvel perde velocidade e giro sozinho.
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Acha como o jogo move um modelo que pode ser derrubado, como uma lixeira ou um caixote, nos valores que as natives deste include recebem.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Lê a física que o jogo usa para um modelo que pode ser derrubado, como uma lixeira ou um caixote, já convertida para os valores das natives deste include.

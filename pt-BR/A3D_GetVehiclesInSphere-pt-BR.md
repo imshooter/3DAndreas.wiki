@@ -73,5 +73,5 @@ stock RepairAround(playerid) {
 ## Relacionadas
 
 - [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere-pt-BR): Acha os jogadores a uma certa distância de um ponto, do mais perto para o mais longe.
-- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora.
+- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora.
 - [A3D_OverlapBox](A3D_OverlapBox-pt-BR): Acha tudo o que uma caixa sobrepõe, como o espaço que um veículo ou um objeto precisa.

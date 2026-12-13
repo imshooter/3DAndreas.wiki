@@ -60,11 +60,11 @@ O impacto mais lento, em metros por segundo, que chama a [A3D_OnCollided](A3D_On
 
 ### `bounce_speed`
 
-O impacto mais lento, em metros por segundo, que faz quicar. Contatos mais lentos param na hora, o que mantém parados os objetos em repouso. Abaixe quando objetos lentos ainda precisam quicar uns nos outros, como bolas numa mesa.
+O impacto mais lento, em metros por segundo, que faz um objeto quicar. Abaixo disso o objeto não quica, e é isso que mantém parados os objetos em repouso. Abaixe quando objetos lentos ainda precisam quicar uns nos outros, como bolas numa mesa.
 
 ### `contact_distance`
 
-A quantos metros dois corpos precisam chegar para um contato entre eles ser mantido, antes de se tocarem. O padrão serve para quase tudo.
+A distância, em metros, a partir da qual dois corpos passam a guardar um contato entre eles, antes mesmo de se tocarem. O padrão serve para quase tudo.
 
 ### `contact_cache`
 
@@ -74,15 +74,15 @@ Se dois corpos que quase não se mexeram desde o último passo mantêm os contat
 
 ### `sync_error`
 
-Quantos metros o objeto que os jogadores veem pode se afastar do corpo antes de um novo movimento ser enviado. Também limita a rotação: o objeto pode girar até o ângulo que move a ponta dele por essa distância. A [A3D_SetSyncError](A3D_SetSyncError-pt-BR) muda o valor para um objeto. Um valor menor parece mais exato e envia mais atualizações. Veja [Objetos com física](Physics-Objects-pt-BR).
+Quantos metros o objeto que os jogadores veem pode se afastar do corpo antes de um novo movimento ser enviado. O mesmo limite vale para a rotação: o objeto pode ficar girado em relação ao corpo até a ponta dele se deslocar essa distância. A [A3D_SetSyncError](A3D_SetSyncError-pt-BR) muda o valor para um objeto. Um valor menor parece mais exato e envia mais atualizações. Veja [Objetos com física](Physics-Objects-pt-BR).
 
 ### `sync_horizon`
 
-Quantos segundos à frente cada movimento enviado aos jogadores mira, no mínimo `0.05`. Um movimento que bateria em algo antes disso termina onde o objeto encosta. Um horizonte maior envia menos atualizações enquanto o objeto voa em linha reta, e precisa de mais correções quando a trajetória faz curva.
+Até quantos segundos à frente vai cada movimento enviado aos jogadores, no mínimo `0.05`. Se o objeto for bater em algo antes disso, o movimento termina no ponto onde ele encosta. Um horizonte maior envia menos atualizações enquanto o objeto voa em linha reta, e precisa de mais correções quando a trajetória faz curva.
 
 ### `max_updates`
 
-O máximo de atualizações dos objetos visíveis enviadas por segundo, no mínimo `10`. Cada uma é uma mensagem que cada jogador que vê o objeto confirma. Passando de `network.acks_limit`, 3000 por segundo por padrão, o open.mp avisa, e o jogo desse jogador fica para trás e pode crashar. Quando muitos objetos se afastam ao mesmo tempo, os mais distantes vão primeiro e o resto espera. Só aumente junto com um `acks_limit` maior.
+O máximo de atualizações dos objetos visíveis enviadas por segundo, no mínimo `10`. Cada uma é uma mensagem que cada jogador que vê o objeto confirma. Passando de `network.acks_limit`, 3000 por segundo por padrão, o open.mp avisa, e o jogo desse jogador fica para trás e pode crashar. Quando muitos objetos se afastam dos seus corpos ao mesmo tempo, os mais afastados são atualizados primeiro e o resto espera a vez. Só aumente junto com um `acks_limit` maior.
 
 ### `draw_distance`
 

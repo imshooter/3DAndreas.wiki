@@ -26,7 +26,7 @@ As consultas fazem uma pergunta ao mundo e respondem na hora, dentro da native. 
 
 ## Como os corpos são acertados
 
-- A colisão do jogo tem um lado só, então as faces do mapa são acertadas pelos dois lados. Um raio que sai de dentro de um prédio bate nas paredes dele.
+- No jogo, cada face da colisão só é sólida de um lado. Aqui, as faces do mapa são acertadas pelos dois lados, então um raio que sai de dentro de um prédio bate nas paredes dele.
 - Esferas, caixas, cápsulas e as caixas dos veículos são maciças. Um raio que começa dentro de uma sai sem enxergá-la, o que permite começar um raio na posição de um jogador sem acertar esse jogador. As sobreposições acham elas sempre que encostam na forma.
 - As zonas nunca são acertadas.
 - Os jogadores só são cápsulas enquanto estão a pé. Um jogador num veículo está dentro da caixa do veículo.
@@ -49,7 +49,7 @@ Um acerto dá o ponto, o que foi acertado e a superfície. Algumas natives tamb�
 
 ## Precisão
 
-Os pontos são exatos ao milímetro no mapa inteiro. O Jolt resolve o acerto numa forma redonda em precisão simples, que erra cerca de um centímetro num raio de mais de um quilômetro. Por isso, um acerto numa esfera, cápsula ou cilindro a mais de 50 metros é lançado de novo num trecho de dois metros em volta dele.
+Os pontos são exatos ao milímetro no mapa inteiro. O Jolt calcula o acerto em formas redondas com precisão simples, que erra cerca de um centímetro num raio de mais de um quilômetro. Por isso, quando o acerto numa esfera, cápsula ou cilindro fica a mais de 50 metros, o raio é refeito num trecho de dois metros em volta do ponto.
 
 ## Custo
 

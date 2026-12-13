@@ -57,9 +57,9 @@ native bool:A3D_SweepModel(
 
 ## Observações
 
-O modelo é a envoltória convexa do que o arquivo .dff dele desenha, girada pela rotação, como a [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR) lê. Enquanto a [A3D_SweepSphere](A3D_SweepSphere-pt-BR) move uma esfera, esta native move a forma que o jogador vê, então um item para com o próprio canto encostado numa parede e fica apoiado na borda de uma mesa da qual ele passa. Quando não encosta em nada, o fim do segmento é escrito e a native retorna `false`, então o ponto sempre pode ser usado. Ela não encosta na água.
+O modelo é a envoltória convexa do que o arquivo .dff dele desenha, girada pela rotação, como a [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR) lê. Enquanto a [A3D_SweepSphere](A3D_SweepSphere-pt-BR) move uma esfera, esta native move a forma que o jogador vê, então um item para com o próprio canto encostado numa parede e fica apoiado na borda de uma mesa quando passa um pouco dela. Quando não encosta em nada, o fim do segmento é escrito e a native retorna `false`, então o ponto sempre pode ser usado. Ela não encosta na água.
 
-Um modelo que começa dentro de algo para onde começa. Algo em que ele só encosta sem estar no caminho dele, como uma parede pela qual ele desce ou um piso do qual ele sobe, não para ele. Assim, uma varredura para a frente que termina encostada numa parede pode ser seguida de uma varredura para baixo rente a ela.
+Um modelo que começa dentro de algo para onde começa. Ele também não para em algo que só encosta nele sem estar no caminho, como uma parede pela qual ele desce ou um piso do qual ele sobe. Assim, uma varredura para a frente que termina encostada numa parede pode ser seguida de uma varredura para baixo rente a ela.
 
 Duas varreduras colocam um item na frente de um jogador. A primeira, para a frente a partir das mãos, para o item antes das paredes e das mesas da altura das mãos. A segunda, para baixo, apoia ele no que estiver embaixo da forma inteira dele. Cada uma leva de 0,5 a 5,5 microssegundos; o máximo é no centro de Los Santos, onde o mapa é mais denso.
 
@@ -133,5 +133,5 @@ stock PutGunDown(playerid) {
 ## Relacionadas
 
 - [A3D_SweepSphere](A3D_SweepSphere-pt-BR): Move uma esfera ao longo de um segmento e acha onde ela encosta em algo primeiro.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR): Acha como um modelo, do jeito que o jogo desenha, fica apoiado num chão plano quando é colocado ali com uma rotação, como uma arma deitada de lado que fica deitada ao longo do comprimento.
+- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR): Acha a rotação em que um modelo, do jeito que o jogo desenha, fica apoiado num chão plano depois de colocado com uma rotação qualquer; por exemplo, uma arma deitada de lado acaba deitada ao comprido.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR): Acha a caixa que contém um modelo do jeito que o jogo desenha, em volta da posição dele.

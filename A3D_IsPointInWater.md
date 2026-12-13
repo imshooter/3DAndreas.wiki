@@ -2,7 +2,7 @@
 
 Whether a point lies in the water of the map.
 
-The point must be under the surface with nothing of the map between them, so the pool of an interior placed above the city does not flood the streets below it. Water has no interior metadata, so this occlusion includes the map geometry of every interior.
+The point must be under the surface with nothing of the map between them, so the pool of an interior placed above the city does not flood the streets below it. Water does not record which interior it belongs to, so this check counts the map of every interior.
 
 ```pawn
 native bool:A3D_IsPointInWater(Float:x, Float:y, Float:z, &Float:depth = 0.0, worldid = -1);

@@ -51,7 +51,7 @@ En ese caso, el modelo necesita colisión en la [base de datos del mapa](Map-Dat
 
 El componente crea un objeto global del mismo modelo y lo mueve con el cuerpo. Un objeto global aparece en todos los mundos virtuales. Para mostrar el objeto en un solo mundo, crea el cuerpo con `-1` como modelo y pasa un objeto del streamer a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es).
 
-Un objeto nuevo está despierto y cae enseguida. Salvo que [models.json](Model-Settings-es) o el material del modelo digan otra cosa, empieza con una fricción de `0.5`, un rebote de `0.3`, una amortiguación de `0.1` y `0.3` y la gravedad normal. Los objetos rápidos se barren a lo largo de su trayectoria en cada paso, así que no atraviesan paredes finas.
+Un objeto nuevo está despierto y cae enseguida. Salvo que [models.json](Model-Settings-es) o el material del modelo digan otra cosa, empieza con una fricción de `0.5`, un rebote de `0.3`, una amortiguación lineal de `0.1`, una angular de `0.3` y la gravedad normal. Los objetos rápidos se barren a lo largo de su trayectoria en cada paso, así que no atraviesan paredes finas.
 
 El objeto pertenece al script que lo creó. [A3D_OnCollided](A3D_OnCollided-es) y [A3D_OnStopped](A3D_OnStopped-es) se llaman en ese script, y el objeto se destruye cuando ese script se descarga.
 
@@ -108,6 +108,6 @@ public OnPlayerCommandText(playerid, cmdtext[]) {
 - [A3D_CreateSphere](A3D_CreateSphere-es): Crea un objeto con física móvil con forma de esfera.
 - [A3D_CreateBox](A3D_CreateBox-es): Crea un objeto con física móvil con forma de caja.
 - [A3D_CreateStaticObject](A3D_CreateStaticObject-es): Crea un objeto con física que nunca se mueve, con la forma de la colisión de un modelo.
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Encuentra cómo mueve el juego un modelo que se puede derribar, como un cubo de basura o una caja, en los valores que reciben las natives de este include.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Lee la física que el juego da a un modelo que se puede derribar, como un cubo de basura o una caja, ya convertida a los valores que reciben las natives de este include.
 - [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es): Muestra un objeto con física móvil con un objeto del streamer en lugar de un objeto global.
 - [A3D_DestroyObject](A3D_DestroyObject-es): Destruye un objeto con física, un objeto estático o una zona, y el objeto global que lo muestra.

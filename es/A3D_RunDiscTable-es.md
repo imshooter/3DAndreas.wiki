@@ -2,7 +2,7 @@
 
 Pone un disco en movimiento y calcula cada paso hasta que todos los discos se detienen, reemplazando los pasos de la última ejecución.
 
-Los pasos vienen en orden de tiempo. Cada disco que se mueve tiene un primer paso donde arranca, y uno más cada vez que cambia su velocidad: una bajada de velocidad, un choque, una banda o una tronera. Los contactos son exactos entre las bajadas de velocidad.
+Los pasos vienen en orden de tiempo. Cada disco que se mueve tiene un primer paso donde arranca, y uno más cada vez que cambia su velocidad: una reducción de velocidad, un choque, una banda o una tronera. Entre dos reducciones, los contactos se calculan en su instante exacto.
 
 ```pawn
 native A3D_RunDiscTable(
@@ -37,7 +37,7 @@ La ejecución se calcula de una vez, dentro de la native. Medido en un mismo ord
 
 ## Ejemplo
 
-Golpea la bola blanca hacia un ángulo de la mesa.
+Golpea la bola blanca con un ángulo y una velocidad dados.
 
 ```pawn
 stock StrikeCueBall(DiscTable:tableid, cue, Float:angle, Float:speed) {

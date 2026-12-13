@@ -133,5 +133,5 @@ stock PutGunDown(playerid) {
 ## Relacionado
 
 - [A3D_SweepSphere](A3D_SweepSphere-es): Mueve una esfera a lo largo de un segmento y encuentra dónde toca algo por primera vez.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es): Encuentra cómo queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano cuando se deja allí con una rotación, como un arma acostada de lado que queda tendida a lo largo.
+- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es): Encuentra la rotación en la que queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano después de dejarlo con una rotación cualquiera; por ejemplo, un arma acostada de lado termina tendida a lo largo.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-es): Encuentra la caja que contiene un modelo tal como lo dibuja el juego, alrededor de su posición.

@@ -2,7 +2,7 @@
 
 Acha onde uma caminhada em linha reta entre dois pontos é barrada por uma parede, um prédio, uma beirada ou a água.
 
-A caminhada segue o chão, subindo e descendo rampas e escadas. Um início fora da malha para a caminhada onde ela começa.
+A caminhada segue o chão, subindo e descendo rampas e escadas. Se o início estiver fora da malha, a caminhada para logo no início.
 
 ```pawn
 native bool:A3D_WalkRayCast(
@@ -39,7 +39,7 @@ native bool:A3D_WalkRayCast(
 
 ## Observações
 
-Diferente da [A3D_IsLineOfSight](A3D_IsLineOfSight-pt-BR), a caminhada segue o piso. Uma parede, uma cerca, um degrau de mais de 45 centímetros, uma queda ou água funda barram ela, e um vão embaixo de uma cerca ou uma janela não deixa ela passar. Só importa onde o fim fica sobre o piso, não a altura dele.
+Diferente da [A3D_IsLineOfSight](A3D_IsLineOfSight-pt-BR), a caminhada segue o piso. Uma parede, uma cerca, um degrau de mais de 45 centímetros, uma queda ou água funda barram ela, e ela não passa por vãos embaixo de cercas nem por janelas. Do fim, só importa a posição no piso, não a altura.
 
 ## Exemplo
 

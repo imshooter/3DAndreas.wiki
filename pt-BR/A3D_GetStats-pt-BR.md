@@ -65,4 +65,4 @@ public OnGameModeInit() {
 ## Relacionadas
 
 - [A3D_SetSyncError](A3D_SetSyncError-pt-BR): Define o quanto o objeto que os jogadores veem pode se afastar do corpo antes de um novo movimento ser enviado.
-- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona está a caminho com a `A3D_MoveObject`.
+- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona ainda está no meio de um movimento da `A3D_MoveObject`.

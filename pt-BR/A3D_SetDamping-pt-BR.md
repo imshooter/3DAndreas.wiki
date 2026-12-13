@@ -45,4 +45,4 @@ stock Physic:DropFeather(Float:x, Float:y, Float:z) {
 
 - [A3D_SetRollingFriction](A3D_SetRollingFriction-pt-BR): Freia um objeto com física móvel numa quantidade constante, como uma bola rolando no pano.
 - [A3D_SetBuoyancy](A3D_SetBuoyancy-pt-BR): Faz um objeto com física móvel boiar na água do mapa.
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Acha como o jogo move um modelo que pode ser derrubado, como uma lixeira ou um caixote, nos valores que as natives deste include recebem.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Lê a física que o jogo usa para um modelo que pode ser derrubado, como uma lixeira ou um caixote, já convertida para os valores das natives deste include.

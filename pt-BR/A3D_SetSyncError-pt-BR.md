@@ -2,7 +2,7 @@
 
 Define o quanto o objeto que os jogadores veem pode se afastar do corpo antes de um novo movimento ser enviado.
 
-Também limita a rotação: o objeto pode girar em relação ao corpo até o ângulo que move a ponta dele por essa distância. Objetos pequenos que precisam parecer exatos, como bolas de sinuca, precisam de um valor pequeno. Cada atualização enviada custa um pacote para cada jogador que vê o objeto.
+O mesmo limite vale para a rotação: o objeto pode ficar girado em relação ao corpo até a ponta dele se deslocar essa distância. Objetos pequenos que precisam parecer exatos, como bolas de sinuca, precisam de um valor pequeno. Cada atualização enviada custa um pacote para cada jogador que vê o objeto.
 
 ```pawn
 native bool:A3D_SetSyncError(Physic:physicid, Float:error);

@@ -20,7 +20,7 @@ native bool:A3D_HasExtra(Physic:physicid, slot);
 
 ## Observações
 
-A [A3D_GetExtra](A3D_GetExtra-pt-BR) lê `0` para uma chave que nunca foi definida, então uma biblioteca pergunta isto antes quando `0` é um dos valores que ela guarda, como o primeiro id dos registros dela. Todos os objetos com física passam pelas mesmas callbacks, e as chaves dizem quais uma biblioteca criou.
+A [A3D_GetExtra](A3D_GetExtra-pt-BR) lê `0` para uma chave que nunca foi definida, então uma biblioteca usa esta native antes de ler quando `0` é um dos valores que ela guarda, como o primeiro id dos registros dela. Todos os objetos com física passam pelas mesmas callbacks, e as chaves dizem quais deles a biblioteca criou.
 
 ## Exemplo
 

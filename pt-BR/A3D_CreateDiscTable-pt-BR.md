@@ -20,7 +20,7 @@ native DiscTable:A3D_CreateDiscTable(
 | `Float:rolling` | Velocidade perdida a cada segundo, seja qual for a velocidade, em m/s. | `0.05` |
 | `Float:damping` | Parte da velocidade perdida a cada segundo. | `0.3` |
 | `Float:stop` | Velocidade abaixo da qual um disco para, em m/s. | `0.01` |
-| `Float:step` | Segundos entre duas quedas de velocidade. | `0.1` |
+| `Float:step` | Intervalo, em segundos, entre duas reduções de velocidade. | `0.1` |
 
 ## Retorno
 
@@ -29,7 +29,7 @@ native DiscTable:A3D_CreateDiscTable(
 
 ## Observações
 
-Com os valores padrão, um disco lançado a 1 m/s desliza 2,27 metros e para depois de 6,2 segundos. Um `step` menor acompanha a queda de velocidade mais de perto e gera mais passos. [Mesas de discos](Disc-Tables-pt-BR) explica como uma execução é reproduzida.
+Com os valores padrão, um disco lançado a 1 m/s desliza 2,27 metros e para depois de 6,2 segundos. Um `step` menor deixa a perda de velocidade mais suave e gera mais passos. [Mesas de discos](Disc-Tables-pt-BR) explica como uma execução é reproduzida.
 
 ## Exemplo
 

@@ -6,7 +6,7 @@ Una mesa no forma parte del mundo físico. No tiene gravedad, ni altura, ni mapa
 
 ## La regla de la velocidad
 
-[A3D_CreateDiscTable](A3D_CreateDiscTable-es) recibe cuatro valores. Cada `step` segundos, la velocidad de un disco en movimiento baja `rolling + damping * speed` multiplicado por `step`. Así, `rolling` frena igual a todos los discos y `damping` frena más a los rápidos. Un disco más lento que `stop` se detiene. Entre dos bajadas, un disco conserva su velocidad, y los contactos se encuentran de forma exacta, no en las bajadas.
+[A3D_CreateDiscTable](A3D_CreateDiscTable-es) recibe cuatro valores. Cada `step` segundos, la velocidad de un disco en movimiento baja `rolling + damping * speed` multiplicado por `step`. Así, `rolling` frena igual a todos los discos y `damping` frena más a los rápidos. Un disco más lento que `stop` se detiene. Entre dos reducciones, un disco conserva su velocidad, y los contactos se calculan en el instante exacto, no solo en las reducciones.
 
 Con los valores por defecto, un disco lanzado a 1 m/s se desliza 2,27 metros y se detiene a los 6,2 segundos.
 
@@ -27,7 +27,7 @@ Una ejecución da sus pasos en orden de tiempo, y se leen con [A3D_GetDiscStep](
 | `A3D_DISC_STEP_WALL` | El disco tocó una banda o uno de sus extremos. | La banda | La velocidad hacia la banda |
 | `A3D_DISC_STEP_POCKET` | El disco cayó en una tronera. | La tronera | `0.0` |
 
-Una ejecución detiene todos los discos tras `limit` segundos, o cuando se acerca al máximo de pasos que puede guardar, así una tirada nunca se descontrola.
+Una ejecución para todos los discos tras `limit` segundos, o cuando se acerca al máximo de pasos que puede guardar, para que una tirada nunca se alargue sin fin.
 
 ## Reproducir una ejecución
 

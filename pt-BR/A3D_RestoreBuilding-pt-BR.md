@@ -37,7 +37,7 @@ native A3D_RestoreBuilding(
 - Restaurar para todos os mundos, `-1`, desfaz toda remoção dos objetos do mapa encontrados, tanto para todos os mundos quanto para mundos avulsos.
 - Restaurar para um mundo desfaz só a remoção desse mundo. Um objeto do mapa removido para todos os mundos continua removido até ser restaurado para todos os mundos.
 
-Objetos com física em volta de um objeto do mapa restaurado acordam, então voltam a encontrar ele.
+Objetos com física em volta de um objeto do mapa restaurado acordam, para voltarem a colidir com ele.
 
 O jogo não tem como trazer um prédio de volta para um jogador, que continua vendo ele removido até reconectar. Restaurar serve para remoções feitas só para a física, ou para um mundo virtual em que ninguém vai ver o prédio de novo.
 

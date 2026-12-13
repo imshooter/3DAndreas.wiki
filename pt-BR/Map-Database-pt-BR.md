@@ -21,7 +21,7 @@ Cada modelo desenhado guarda os cantos da envoltória convexa do que o arquivo .
 
 Uns 2.800 modelos não têm colisão. Eles mantêm os limites para a [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox-pt-BR), e os 5.577 objetos do mapa deles, plantas e outras coisas que os jogadores atravessam, ficam fora do mundo. Os modelos de baixo detalhe também ficam de fora.
 
-Cada nó de estrada guarda se fica numa rodovia, numa estrada onde o trânsito do jogo não anda ou numa faixa para barcos. Cada trecho de estrada guarda quantas faixas vão no sentido dele, pelos nós de navegação do jogo. Cada trecho de caminho para pedestres guarda se cruza uma estrada e se um semáforo protege a travessia. As [rotas](Routes-pt-BR) são encontradas neles.
+Cada nó de estrada guarda se fica numa rodovia, numa estrada onde o trânsito do jogo não anda ou numa faixa para barcos. Cada trecho de estrada guarda, a partir dos nós de navegação do jogo, quantas faixas vão no sentido dele. Cada trecho de caminho para pedestres guarda se cruza uma estrada e se um semáforo protege a travessia. As [rotas](Routes-pt-BR) são encontradas neles.
 
 O arquivo tem 26,6 MB, 5,4 MB deles dos modelos desenhados. Ele é lido em cerca de 150 milissegundos, e os corpos do mapa são montados em mais ou menos o mesmo tempo, usando todos os núcleos.
 
@@ -70,7 +70,7 @@ Quando o `world.db` não existe, o componente lê o `scriptfiles/colandreas/ColA
 
 ## O mundo na inicialização
 
-O componente monta a forma de cada modelo que o mapa coloca, dos maiores para os menores e usando todos os núcleos, e adiciona os 38.995 objetos do mapa ao mundo como corpos estáticos. As faces do jogo giram no sentido horário e o Jolt só colide com a frente de uma face, então cada face é virada ao contrário.
+O componente monta a forma de cada modelo que o mapa coloca, dos maiores para os menores e usando todos os núcleos, e adiciona os 38.995 objetos do mapa ao mundo como corpos estáticos. Os vértices das faces do jogo seguem o sentido horário, e o Jolt só colide com a frente de uma face, então cada face é virada ao contrário.
 
 Os interiores do jogo ficam no céu, acima da cidade, e cada objeto do mapa pertence a todos os mundos virtuais. A [A3D_RemoveBuilding](A3D_RemoveBuilding-pt-BR) tira objetos do mapa, em todos os mundos ou em um só.
 

@@ -8,7 +8,7 @@ O 3DAndreas acha rotas nos caminhos do jogo: as estradas por onde os veículos a
 
 O jogo tem 30.587 nós nas estradas e 37.650 nos caminhos para pedestres. A maioria só leva de um nó para o próximo, então o componente junta eles em cadeias entre cruzamentos: 2.304 cruzamentos e 3.185 cadeias para as estradas. Um nó é um cruzamento quando mais de dois caminhos se encontram nele, quando uma estrada começa ou deixa de ser mão única, e quando o tipo de estrada muda.
 
-Cada trecho de estrada sabe quantas faixas vão em cada sentido, pelos nós de navegação do jogo, e 11.524 dos 59.620 trechos das estradas são de mão única. As rotas para veículos respeitam isso, menos a `A3D_ROUTE_ANY_WAY`.
+Pelos nós de navegação do jogo, cada trecho de estrada sabe quantas faixas tem em cada sentido, e 11.524 dos 59.620 trechos das estradas são de mão única. As rotas para veículos respeitam isso, menos a `A3D_ROUTE_ANY_WAY`.
 
 As estradas são de três tipos, que definem as velocidades dos [tipos de rota](Route-Types-pt-BR): rodovias, estradas por onde o trânsito do jogo anda, e estradas onde ele não anda, como estradas de terra, trilhas, becos e o fim de entradas e estacionamentos. A `A3D_ROUTE_TRAFFIC` fica nas duas primeiras.
 
@@ -20,7 +20,7 @@ Um veículo já em movimento passa o `heading` dele para a [A3D_FindRoute](A3D_F
 
 ## Velocidade
 
-Quando o servidor inicia, o componente monta uma hierarquia de contração para cada tipo de rota, numa thread própria, em cerca de um segundo. Uma hierarquia adiciona atalhos entre cruzamentos por ordem de importância. Depois disso, uma rota sobe pelas duas pontas até se encontrar no meio, e visita umas duzentas encruzilhadas em vez de milhares. Enquanto uma hierarquia não fica pronta, as rotas dela são achadas com A* nas cadeias, em cerca de um milissegundo, e saem iguais.
+Quando o servidor inicia, o componente monta uma hierarquia de contração para cada tipo de rota, numa thread própria, em cerca de um segundo. Uma hierarquia adiciona atalhos entre cruzamentos por ordem de importância. Com ela, a busca parte das duas pontas e sobe pela hierarquia até as duas se encontrarem no meio, visitando umas duzentas encruzilhadas em vez de milhares. Enquanto uma hierarquia não fica pronta, as rotas dela são achadas com A* nas cadeias, em cerca de um milissegundo, e saem iguais.
 
 | Pergunta | Tempo |
 | --- | --- |

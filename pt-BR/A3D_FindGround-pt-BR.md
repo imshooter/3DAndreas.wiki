@@ -39,7 +39,7 @@ native bool:A3D_FindGround(
 
 A busca desce em linha reta a partir do ponto, então comece um pouco acima de onde o chão deve estar, como a posição de um jogador. Uma busca lá do alto do céu acha telhados, pontes e os interiores que o jogo coloca no céu antes do chão.
 
-Desde a 0.8.6, o mapa é lido de colunas que uma thread preenche depois que o servidor está rodando, em cerca de um microssegundo e tão exatas quanto um raio. Corpos estáticos e os outros tipos em `flags` ainda vêm do mundo da física, e enquanto as colunas não ficam prontas a busca é um raio.
+Desde a 0.8.6, a busca no mapa usa colunas que uma thread preenche depois que o servidor sobe: leva cerca de um microssegundo e é tão exata quanto um raio. Corpos estáticos e os outros tipos em `flags` ainda vêm do mundo da física, e, enquanto as colunas não ficam prontas, a busca é feita com um raio.
 
 O `CA_FindZ_For2DCoord` do ColAndreas procura de uma altura de `700.0` até `-1000.0`. A mesma busca aqui é um ponto em `700.0` com `depth` de `1700.0` e `A3D_COLLIDE_MAP` como flags.
 

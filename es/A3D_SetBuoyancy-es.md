@@ -54,7 +54,7 @@ stock Physic:ThrowCrate(Float:x, Float:y, Float:z) {
 
 ## Relacionado
 
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Encuentra cómo mueve el juego un modelo que se puede derribar, como un cubo de basura o una caja, en los valores que reciben las natives de este include.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Lee la física que el juego da a un modelo que se puede derribar, como un cubo de basura o una caja, ya convertida a los valores que reciben las natives de este include.
 - [A3D_GetWaterLevel](A3D_GetWaterLevel-es): Encuentra la altura del agua en un punto del mapa.
 - [A3D_IsPointInWater](A3D_IsPointInWater-es): Si un punto está en el agua del mapa.
 - [A3D_SetDamping](A3D_SetDamping-es): Fija lo rápido que un objeto con física móvil pierde velocidad y giro por sí solo.

@@ -20,7 +20,7 @@ native bool:A3D_RemoveExtra(Physic:physicid, slot);
 
 ## Observações
 
-Destruir o objeto esquece todos os números que ele guarda, então um script só remove uma chave de um objeto que continua existindo, como um caixote passado de um trabalho para outro.
+Destruir o objeto esquece todos os números que ele guarda, então só faz sentido remover uma chave de um objeto que vai continuar existindo, como um caixote passado de um trabalho para outro.
 
 ## Exemplo
 

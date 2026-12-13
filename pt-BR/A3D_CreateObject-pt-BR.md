@@ -43,15 +43,15 @@ native Physic:A3D_CreateObject(
 
 Um modelo listado no [models.json](Model-Settings-pt-BR) se move com a esfera, a caixa, o cilindro ou a colisão que o arquivo dá, e começa com o atrito, o quique, o amortecimento, o atrito de rolagem, a flutuação e o erro de sincronização dele. A massa é a do arquivo quando `mass` é `0.0`, o padrão, e uma massa passada pelo script vale mais.
 
-Um modelo fora do arquivo, e cada massa, atrito e quique que uma entrada omite, são [estimados](Model-Settings-pt-BR) a partir do modelo: a massa, pelo volume da forma e pela densidade do material da colisão; o atrito e o quique, por esse material. Um caixote pesa alguns quilos e uma caçamba algumas centenas sem nenhuma linha no arquivo.
+Um modelo fora do arquivo, e cada massa, atrito e quique que uma entrada omite, são [estimados](Model-Settings-pt-BR) a partir do modelo: a massa, pelo volume da forma e pela densidade do material da colisão; o atrito e o quique, por esse material. Assim, sem nenhuma linha no arquivo, um caixote já pesa alguns quilos e uma caçamba, algumas centenas.
 
 Um modelo a que o arquivo não dá forma se move com a envoltória convexa da colisão, ou com a única esfera ou caixa dela quando a colisão só tem uma. Um modelo oco, como uma lixeira ou um caixote aberto em cima, se move como um bloco maciço. Algo que nunca se move mantém a colisão exata com a [A3D_CreateStaticObject](A3D_CreateStaticObject-pt-BR).
 
-Nesse caso, o modelo precisa ter colisão no [banco de dados do mapa](Map-Database-pt-BR). Ele tem todos os modelos do jogo e os que o SA-MP adiciona, mas alguns modelos não têm colisão, como bolas e armas, e os modelos que um servidor adiciona com `AddSimpleModel` não estão nele. Esses dão `INVALID_PHYSIC_ID`, a não ser que o [models.json](Model-Settings-pt-BR) dê uma forma a eles.
+Sem forma no arquivo, o modelo precisa ter colisão no [banco de dados do mapa](Map-Database-pt-BR). Ele tem todos os modelos do jogo e os que o SA-MP adiciona, mas alguns modelos não têm colisão, como bolas e armas, e os modelos que um servidor adiciona com `AddSimpleModel` não estão nele. Esses dão `INVALID_PHYSIC_ID`, a não ser que o [models.json](Model-Settings-pt-BR) dê uma forma a eles.
 
 O componente cria um objeto global do mesmo modelo e move ele junto com o corpo. Um objeto global aparece em todos os mundos virtuais. Para mostrar o objeto num mundo só, crie o corpo com `-1` como modelo e passe um objeto do streamer para a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR).
 
-Um objeto novo está acordado e cai na hora. A não ser que o [models.json](Model-Settings-pt-BR) ou o material do modelo digam outra coisa, ele começa com atrito `0.5`, quique `0.3`, amortecimento `0.1` e `0.3` e a gravidade normal. Objetos rápidos são varridos ao longo da trajetória a cada passo, então não atravessam paredes finas.
+Um objeto novo está acordado e cai na hora. A não ser que o [models.json](Model-Settings-pt-BR) ou o material do modelo digam outra coisa, ele começa com atrito `0.5`, quique `0.3`, amortecimento `0.1` (linear) e `0.3` (angular) e a gravidade normal. Objetos rápidos são varridos ao longo da trajetória a cada passo, então não atravessam paredes finas.
 
 O objeto pertence ao script que o criou. A [A3D_OnCollided](A3D_OnCollided-pt-BR) e a [A3D_OnStopped](A3D_OnStopped-pt-BR) são chamadas nesse script, e o objeto é destruído quando esse script é descarregado.
 
@@ -108,6 +108,6 @@ public OnPlayerCommandText(playerid, cmdtext[]) {
 - [A3D_CreateSphere](A3D_CreateSphere-pt-BR): Cria um objeto com física móvel em forma de esfera.
 - [A3D_CreateBox](A3D_CreateBox-pt-BR): Cria um objeto com física móvel em forma de caixa.
 - [A3D_CreateStaticObject](A3D_CreateStaticObject-pt-BR): Cria um objeto com física que nunca se move, com a forma da colisão de um modelo.
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Acha como o jogo move um modelo que pode ser derrubado, como uma lixeira ou um caixote, nos valores que as natives deste include recebem.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-pt-BR): Lê a física que o jogo usa para um modelo que pode ser derrubado, como uma lixeira ou um caixote, já convertida para os valores das natives deste include.
 - [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR): Mostra um objeto com física móvel com um objeto do streamer em vez de um objeto global.
 - [A3D_DestroyObject](A3D_DestroyObject-pt-BR): Destrói um objeto com física, um objeto estático ou uma zona, e o objeto global que o mostra.

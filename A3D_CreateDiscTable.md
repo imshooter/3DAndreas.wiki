@@ -20,7 +20,7 @@ native DiscTable:A3D_CreateDiscTable(
 | `Float:rolling` | Speed lost every second whatever the speed, in m/s. | `0.05` |
 | `Float:damping` | Share of the speed lost every second. | `0.3` |
 | `Float:stop` | Speed below which a disc stops, in m/s. | `0.01` |
-| `Float:step` | Seconds between two drops of speed. | `0.1` |
+| `Float:step` | Seconds between two slowdowns. | `0.1` |
 
 ## Returns
 
@@ -29,7 +29,7 @@ native DiscTable:A3D_CreateDiscTable(
 
 ## Remarks
 
-With the defaults, a disc set off at 1 m/s slides 2.27 metres and stops after 6.2 seconds. A smaller `step` follows the drop of speed more closely and makes more steps. [Tables of discs](Disc-Tables) tells how a run is played back.
+With the defaults, a disc set off at 1 m/s slides 2.27 metres and stops after 6.2 seconds. A smaller `step` follows the loss of speed more closely, at the cost of more steps. [Tables of discs](Disc-Tables) tells how a run is played back.
 
 ## Example
 

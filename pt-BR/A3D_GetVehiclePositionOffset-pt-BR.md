@@ -69,5 +69,5 @@ stock bool:IsBehindVehicle(playerid, vehicleid) {
 
 ## Relacionadas
 
-- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora.
+- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora.
 - [A3D_GetPositionOffset](A3D_GetPositionOffset-pt-BR): Acha onde um ponto do mundo fica em relação a um objeto, o inverso da `A3D_GetOffsetPosition`.

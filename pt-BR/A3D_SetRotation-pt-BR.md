@@ -45,6 +45,6 @@ stock StandUp(Physic:crate) {
 
 ## Relacionadas
 
-- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, como rotação de objeto.
+- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, nos mesmos ângulos que um objeto comum usa.
 - [A3D_SetPosition](A3D_SetPosition-pt-BR): Leva um objeto com física para um lugar novo na hora.
 - [A3D_GetSurfaceRotation](A3D_GetSurfaceRotation-pt-BR): Acha a rotação que apoia um objeto numa superfície, como um caixote numa rampa.

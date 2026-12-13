@@ -142,9 +142,9 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | --- | --- |
 | [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox-es) | Encuentra la caja que contiene un modelo, alrededor de su posición. |
 | [A3D_GetModelVisualBox](A3D_GetModelVisualBox-es) | Encuentra la caja que contiene un modelo tal como lo dibuja el juego, alrededor de su posición. |
-| [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es) | Encuentra cómo queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano cuando se deja allí con una rotación, como un arma acostada de lado que queda tendida a lo largo. |
+| [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es) | Encuentra la rotación en la que queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano después de dejarlo con una rotación cualquiera; por ejemplo, un arma acostada de lado termina tendida a lo largo. |
 | [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-es) | Encuentra la esfera que contiene un modelo, alrededor de su posición. |
-| [A3D_GetModelPhysics](A3D_GetModelPhysics-es) | Encuentra cómo mueve el juego un modelo que se puede derribar, como un cubo de basura o una caja, en los valores que reciben las natives de este include. |
+| [A3D_GetModelPhysics](A3D_GetModelPhysics-es) | Lee la física que el juego da a un modelo que se puede derribar, como un cubo de basura o una caja, ya convertida a los valores que reciben las natives de este include. |
 | [A3D_GetMaterialName](A3D_GetMaterialName-es) | Encuentra el nombre que el juego da a una superficie, como `TARMAC` o `GRASS_SHORT_LUSH`. |
 | [A3D_GetMaterialFlags](A3D_GetMaterialFlags-es) | Encuentra lo que dice el juego de una superficie, como si las balas la atraviesan o si es arena, vidrio o escalera. |
 

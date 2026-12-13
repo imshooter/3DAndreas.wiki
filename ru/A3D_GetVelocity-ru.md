@@ -46,4 +46,4 @@ stock bool:IsFalling(Physic:physicid) {
 
 - [A3D_SetVelocity](A3D_SetVelocity-ru): Задаёт скорость подвижного физического объекта и будит его.
 - [A3D_GetSpeed](A3D_GetSpeed-ru): Скорость подвижного физического объекта.
-- [A3D_GetMoveAngle](A3D_GetMoveAngle-ru): Направление, в котором подвижный физический объект движется по земле, в виде угла поворота.
+- [A3D_GetMoveAngle](A3D_GetMoveAngle-ru): Направление, в котором подвижный физический объект движется по земле, в виде угла направления.

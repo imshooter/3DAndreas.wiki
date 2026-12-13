@@ -45,5 +45,5 @@ stock Float:GetObjectDistance(playerid, Physic:physicid) {
 ## Relacionadas
 
 - [A3D_SetPosition](A3D_SetPosition-pt-BR): Leva um objeto com física para um lugar novo na hora.
-- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, como rotação de objeto.
+- [A3D_GetRotation](A3D_GetRotation-pt-BR): A rotação de um objeto com física, nos mesmos ângulos que um objeto comum usa.
 - [A3D_GetVelocity](A3D_GetVelocity-pt-BR): A velocidade de um objeto com física móvel.

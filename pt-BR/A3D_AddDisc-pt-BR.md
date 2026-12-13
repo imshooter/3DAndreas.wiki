@@ -14,7 +14,7 @@ native A3D_AddDisc(DiscTable:tableid, Float:x, Float:y, Float:radius, Float:boun
 | `Float:x` | O centro dele, no eixo X da mesa. | |
 | `Float:y` | O centro dele, no eixo Y. | |
 | `Float:radius` | O raio dele. | |
-| `Float:bounce` | Parte da velocidade de uma batida que volta, na média com a do outro disco. | `0.95` |
+| `Float:bounce` | Parte da velocidade que volta numa batida; vale a média com o valor do outro disco. | `0.95` |
 
 ## Retorno
 

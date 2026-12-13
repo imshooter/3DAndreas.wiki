@@ -19,7 +19,7 @@ native Float:A3D_GetRouteLength(Route:routeid);
 
 ## Observações
 
-O comprimento vai ao longo dos caminhos, de onde o início encontra eles até onde o fim encontra, com as caminhadas na [malha de navegação](Navigation-Mesh-pt-BR) nas duas pontas quando houver. Ele é medido em três dimensões, então uma subida conta.
+O comprimento é medido ao longo dos caminhos, desde onde o início se liga a eles até onde o fim se liga, com as caminhadas na [malha de navegação](Navigation-Mesh-pt-BR) nas duas pontas quando houver. Ele é medido em três dimensões, então uma subida conta.
 
 ## Exemplo
 

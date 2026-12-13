@@ -13,7 +13,7 @@ native A3D_AddDiscPocket(DiscTable:tableid, Float:x, Float:y, Float:radius);
 | `DiscTable:tableid` | The table. |
 | `Float:x` | The centre, on the X axis of the table. |
 | `Float:y` | The centre, on the Y axis. |
-| `Float:radius` | How near the centre the edge of a disc falls in. |
+| `Float:radius` | How close to the centre the edge of a disc must come for it to fall in. |
 
 ## Returns
 

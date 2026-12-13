@@ -39,7 +39,7 @@ native bool:A3D_GetDiscStep(
 
 ## Observações
 
-Os passos de um disco são ligados pelo `next`, então o caminho inteiro de um disco é lido a partir do primeiro passo dele. [Mesas de discos](Disc-Tables-pt-BR#passos) explica o que cada tipo guarda em `other` e `speed`. O `speed` diz o quão forte foi uma batida ou uma tabela, por exemplo para o som que ela faz.
+Os passos de um disco são ligados pelo `next`, então o caminho inteiro de um disco é lido a partir do primeiro passo dele. [Mesas de discos](Disc-Tables-pt-BR#passos) explica o que cada tipo guarda em `other` e `speed`. O `speed` diz o quão forte foi a batida, entre discos ou contra uma tabela, por exemplo para escolher o som.
 
 ## Exemplo
 

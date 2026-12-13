@@ -48,4 +48,4 @@ public OnGameModeInit() {
 
 - [A3D_SetFriction](A3D_SetFriction-es): Fija cuánto se agarra un objeto con física a lo que toca.
 - [A3D_SetDamping](A3D_SetDamping-es): Fija lo rápido que un objeto con física móvil pierde velocidad y giro por sí solo.
-- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Encuentra cómo mueve el juego un modelo que se puede derribar, como un cubo de basura o una caja, en los valores que reciben las natives de este include.
+- [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Lee la física que el juego da a un modelo que se puede derribar, como un cubo de basura o una caja, ya convertida a los valores que reciben las natives de este include.

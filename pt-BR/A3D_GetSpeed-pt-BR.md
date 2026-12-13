@@ -19,7 +19,7 @@ native Float:A3D_GetSpeed(Physic:physicid);
 
 ## Observações
 
-O comprimento da velocidade, em todos os eixos. A velocidade de um impacto é passada para a [A3D_OnCollided](A3D_OnCollided-pt-BR).
+É o módulo do vetor velocidade, contando todos os eixos. A velocidade de um impacto é passada para a [A3D_OnCollided](A3D_OnCollided-pt-BR).
 
 ## Exemplo
 

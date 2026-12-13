@@ -22,7 +22,7 @@ native bool:A3D_SetAcceleration(Physic:physicid, Float:ax, Float:ay, Float:az);
 
 ## Observações
 
-A aceleração é aplicada a cada passo, por cima da gravidade, até ser definida como `0.0`, `0.0`, `0.0`. Ela age como uma força de massa vezes aceleração, então todo objeto chega à mesma aceleração, seja qual for a massa. Um objeto acelerado nunca fica em repouso.
+A aceleração é aplicada a cada passo, por cima da gravidade, até ser definida como `0.0`, `0.0`, `0.0`. Ela age como uma força igual à massa vezes a aceleração, então todo objeto chega à mesma aceleração, seja qual for a massa. Um objeto acelerado nunca fica em repouso.
 
 Serve para vento, uma esteira ou um foguete.
 

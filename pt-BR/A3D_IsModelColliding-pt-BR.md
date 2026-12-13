@@ -43,7 +43,7 @@ native bool:A3D_IsModelColliding(
 
 O modelo conta como a envoltória convexa dele, como na [A3D_OverlapModel](A3D_OverlapModel-pt-BR). Um modelo apoiado no chão toca o chão, então levante ele alguns centímetros ou deixe `A3D_COLLIDE_MAP` de fora dos flags.
 
-A resposta vem na primeira coisa encontrada, o que faz dela o teste barato antes de colocar algo. Um teste custa cerca de dois microssegundos.
+A busca para na primeira coisa encontrada, o que faz dela o teste mais barato antes de colocar algo. Um teste custa cerca de dois microssegundos.
 
 ## Exemplo
 

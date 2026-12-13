@@ -34,7 +34,7 @@ Um jogador aparece quando o peito dele está na tela, a menos de `range` da câm
 
 ## Exemplo
 
-Mostra os inimigos que um jogador vê no radar só desse jogador.
+Mostra no radar de um jogador, e só no dele, os inimigos que ele está vendo.
 
 ```pawn
 stock SpotEnemies(playerid) {

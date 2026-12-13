@@ -23,11 +23,11 @@ O tempo de uma rota, que a [A3D_GetRouteTime](A3D_GetRouteTime-pt-BR) dá e que 
 | Faixa para barcos | 15 metros por segundo, 54 km/h |
 | A pé | 5 metros por segundo, 18 km/h |
 
-Uma caminhada por uma estrada pesa um quarto a mais que por um caminho para pedestres, e por uma rodovia duas vezes e meia a mais, então as caminhadas ficam nos caminhos sempre que dá. O tempo continua contando elas a 5 metros por segundo.
+Uma caminhada por uma estrada pesa um quarto a mais que por um caminho para pedestres, e por uma rodovia duas vezes e meia a mais, então as caminhadas ficam nos caminhos sempre que dá. No cálculo do tempo, elas continuam valendo 5 metros por segundo.
 
 ## Curvas
 
-As rotas para veículos também pagam pelas curvas nos cruzamentos: dois segundos para a direita, cinco para a esquerda e trinta para fazer o retorno. A `A3D_ROUTE_SHORTEST` só paga pelo retorno, como 100 metros. Barcos e caminhadas fazem curvas sem custo. Veja [Curvas](Turns-pt-BR).
+As rotas para veículos também pagam pelas curvas nos cruzamentos: dois segundos para a direita, cinco para a esquerda e trinta para fazer o retorno. A `A3D_ROUTE_SHORTEST` só paga pelo retorno, que conta como 100 metros. Barcos e caminhadas fazem curvas sem custo. Veja [Curvas](Turns-pt-BR).
 
 ## Escolhendo um tipo
 

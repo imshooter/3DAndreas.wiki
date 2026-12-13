@@ -39,7 +39,7 @@ native bool:A3D_WalkRayCast(
 
 ## Observaciones
 
-A diferencia de [A3D_IsLineOfSight](A3D_IsLineOfSight-es), la caminata sigue el suelo. Una pared, una valla, un escalón de más de 45 centímetros, una caída o agua profunda la detienen, y un hueco bajo una valla o una ventana no la deja pasar. Solo importa dónde queda el final sobre el suelo, no su altura.
+A diferencia de [A3D_IsLineOfSight](A3D_IsLineOfSight-es), la caminata sigue el suelo. Una pared, una valla, un escalón de más de 45 centímetros, una caída o agua profunda la detienen, y nunca pasa por un hueco bajo una valla ni por una ventana. Del final solo importa su posición sobre el suelo, no su altura.
 
 ## Ejemplo
 

@@ -39,9 +39,9 @@ native bool:A3D_GetPlayerTarget(
 
 ## Observações
 
-O raio sai da câmera do jogador e segue a direção dela, como o cliente enviou por último. O jogador e o veículo em que ele está nunca são acertados, então uma câmera atrás do jogador olha além dele.
+O raio sai da câmera do jogador e segue a direção dela, como o cliente enviou por último. O jogador e o veículo em que ele está nunca são acertados, então, com a câmera atrás do jogador, o raio passa por ele e segue adiante.
 
-O cliente envia a câmera enquanto está a pé. Bots do componente de NPCs não enviam nenhuma, e um jogador que acabou de dar spawn pode ainda não ter enviado. Nos dois casos, o retorno é `false`. [A tela](Screen-pt-BR) explica de onde vêm os dados da câmera.
+O cliente só envia a câmera enquanto o jogador está a pé. Bots do componente de NPCs não enviam nenhuma, e um jogador que acabou de dar spawn pode ainda não ter enviado. Nos dois casos, o retorno é `false`. [A tela](Screen-pt-BR) explica de onde vêm os dados da câmera.
 
 ## Exemplo
 

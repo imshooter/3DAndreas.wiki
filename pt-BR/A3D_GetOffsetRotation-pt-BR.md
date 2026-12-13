@@ -36,7 +36,7 @@ native bool:A3D_GetOffsetRotation(
 
 ## Observações
 
-A rotação relativa é aplicada no referencial do objeto, do jeito que um objeto preso gira junto com aquilo em que está preso. Junto com a [A3D_GetOffsetPosition](A3D_GetOffsetPosition-pt-BR), ela coloca um objeto em cima de outro sem prender.
+A rotação relativa é aplicada no referencial do objeto, do jeito que um objeto preso gira junto com aquilo em que está preso. Junto com a [A3D_GetOffsetPosition](A3D_GetOffsetPosition-pt-BR), dá para colocar um objeto em cima de outro sem prender um no outro.
 
 ## Exemplo
 
@@ -63,4 +63,4 @@ stock StackCrate(Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz) {
 ## Relacionadas
 
 - [A3D_GetOffsetPosition](A3D_GetOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um objeto, como um lugar em cima de uma mesa ou o fim de uma rampa.
-- [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR): Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como uma câmera ou uma torre.
+- [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR): Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como numa câmera ou numa torreta.

@@ -2,7 +2,7 @@
 
 Whether a point lies inside the collision of the map, such as a player who fell under the ground or into a closed model.
 
-The surface above the point must be seen from behind and no floor below it seen from above. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
+The face above the point must be seen from behind, and no floor below it may be seen from its front. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
 
 ```pawn
 native bool:A3D_IsPointInsideMap(
@@ -43,7 +43,7 @@ The collision of the game is a skin of faces with nothing inside, and each face 
 
 ## Limits
 
-A point inside a model with no bottom face, such as a rock set on the terrain, sees the terrain below from above and counts as in the open. A point under the terrain or inside a closed model is found. Across Los Santos, every point a metre above the ground was in the open and 354 of 400 points three metres under it were inside.
+A point inside a model with no bottom face, such as a rock set on the terrain, sees the terrain below from above and counts as in the open. A point under the terrain or inside a closed model is detected. Across Los Santos, every point a metre above the ground was in the open and 354 of 400 points three metres under it were inside.
 
 ## Example
 

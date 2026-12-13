@@ -38,9 +38,9 @@ native A3D_OverlapSphere(
 
 ## Observações
 
-Cada corpo encontrado é escrito uma vez, sem ordem definida. Um objeto do mapa é escrito como o modelo dele, então dois objetos do mapa do mesmo modelo escrevem esse modelo os dois. Jogadores só são encontrados a pé, e zonas nunca. Veja [Tipos de acerto](Hit-Types-pt-BR).
+Cada corpo encontrado é escrito uma vez, sem ordem definida. Um objeto do mapa é escrito como o modelo dele, então dois objetos do mapa do mesmo modelo aparecem como esse mesmo modelo duas vezes. Jogadores só são encontrados a pé, e zonas nunca. Veja [Tipos de acerto](Hit-Types-pt-BR).
 
-Para achar jogadores, veículos ou atores perto de um ponto, a [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere-pt-BR) e as parecidas medem a partir da posição deles e ordenam pela distância.
+Para achar jogadores, veículos ou atores perto de um ponto, a [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere-pt-BR) e as natives parecidas medem a partir da posição deles e ordenam pela distância.
 
 ## Exemplo
 

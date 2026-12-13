@@ -23,7 +23,7 @@ native bool:A3D_GetRoutePoint(Route:routeid, index, &Float:x, &Float:y, &Float:z
 
 ## Observações
 
-O primeiro ponto é onde o início encontra os caminhos, e o último, onde o fim encontra. Numa caminhada na [malha de navegação](Navigation-Mesh-pt-BR), eles são o próprio início e o próprio fim, colocados no chão. A altura é a dos caminhos do jogo, perto do chão.
+O primeiro ponto é onde o início se liga aos caminhos, e o último, onde o fim se liga. Numa caminhada na [malha de navegação](Navigation-Mesh-pt-BR), eles são o próprio início e o próprio fim, colocados no chão. A altura é a dos caminhos do jogo, perto do chão.
 
 ## Exemplo
 

@@ -2,7 +2,7 @@
 
 Acha onde um ponto está ao longo de uma rota: a distância que falta, a distância até a rota e a próxima curva.
 
-O ponto vai para a parte mais próxima da rota e, onde a rota passa duas vezes pelo mesmo lugar, para a parte mais perto de onde a última chamada o colocou. Uma distância até a rota que não para de crescer quer dizer que o jogador pegou outro caminho, e uma rota nova a partir de onde ele está traz ele de volta.
+O ponto é ligado à parte mais próxima da rota. Onde a rota passa duas vezes pelo mesmo lugar, vale a parte mais perto de onde ele estava na última chamada. Uma distância até a rota que não para de crescer quer dizer que o jogador pegou outro caminho, e uma rota nova a partir de onde ele está traz ele de volta.
 
 ```pawn
 native bool:A3D_GetRouteProgress(

@@ -45,7 +45,7 @@ native Physic:A3D_CreateBox(
 
 ## Observações
 
-Os tamanhos são comprimentos inteiros ao longo dos eixos da caixa, não metades. A caixa fica centralizada na posição, enquanto um modelo é desenhado em volta da própria origem. Um modelo cuja colisão não fica centralizada na origem, como um com a origem embaixo, encaixa melhor com a [A3D_CreateObject](A3D_CreateObject-pt-BR).
+Os tamanhos são comprimentos inteiros ao longo dos eixos da caixa, não metades. A caixa fica centralizada na posição, enquanto um modelo é desenhado em volta da própria origem. Para um modelo cuja colisão não fica centralizada na origem (por exemplo, com a origem embaixo), a [A3D_CreateObject](A3D_CreateObject-pt-BR) encaixa melhor.
 
 Uma caixa custa menos que um objeto em forma de modelo, e desliza e tomba do mesmo jeito. A superfície de uma caixa é `0`. O resto funciona como na [A3D_CreateObject](A3D_CreateObject-pt-BR).
 

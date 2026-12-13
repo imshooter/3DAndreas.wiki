@@ -2,7 +2,7 @@
 
 Set how far the object players see may stray from the body before a new move is sent.
 
-It bounds the rotation too: the object may turn away from the body by the angle that moves its far end by that distance. Small objects that must look exact, such as pool balls, need a small value. Every update sent costs a packet for each player who sees the object.
+It bounds the rotation too: the object may turn away from the body until its far end has moved that distance. Small objects that must look exact, such as pool balls, need a small value. Every update sent costs a packet for each player who sees the object.
 
 ```pawn
 native bool:A3D_SetSyncError(Physic:physicid, Float:error);

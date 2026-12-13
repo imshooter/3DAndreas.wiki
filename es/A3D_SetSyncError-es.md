@@ -2,7 +2,7 @@
 
 Fija cuánto puede alejarse del cuerpo el objeto que ven los jugadores antes de enviar un nuevo movimiento.
 
-También limita la rotación: el objeto puede girarse respecto al cuerpo hasta el ángulo que mueve su extremo esa distancia. Los objetos pequeños que deben verse exactos, como las bolas de billar, necesitan un valor pequeño. Cada actualización enviada cuesta un paquete por cada jugador que ve el objeto.
+También limita la rotación: el objeto puede quedar girado respecto al cuerpo hasta que su extremo se haya desplazado esa distancia. Los objetos pequeños que deben verse exactos, como las bolas de billar, necesitan un valor pequeño. Cada actualización enviada cuesta un paquete por cada jugador que ve el objeto.
 
 ```pawn
 native bool:A3D_SetSyncError(Physic:physicid, Float:error);

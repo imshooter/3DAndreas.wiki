@@ -41,7 +41,7 @@ native bool:A3D_GetModelBoundingBox(
 
 ## Remarks
 
-The corners are offsets from the origin of the model, as if it stood at `0.0`, `0.0`, `0.0`. With a rotation, it is the box that holds that box turned, the space the model takes as an object placed with that rotation. `minZ` is how far the model reaches under its origin, which is what a script needs to rest it on the ground.
+The corners are offsets from the origin of the model, as if it stood at `0.0`, `0.0`, `0.0`. With a rotation, it is the box that holds the turned box, the space the model takes as an object placed with that rotation. `minZ` is how far the model reaches under its origin, which is what a script needs to rest it on the ground.
 
 The database knows every model of the game and the models SA-MP adds. Models with no collision, such as most plants, still have the box the game gives them.
 

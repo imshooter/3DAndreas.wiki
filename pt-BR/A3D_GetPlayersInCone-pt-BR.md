@@ -48,7 +48,7 @@ native A3D_GetPlayersInCone(
 
 ## Observações
 
-O cone abre a partir do vértice ao longo da direção, que não precisa de um comprimento específico. `angle` é o ângulo entre essa direção e a lateral do cone, então `10.0` dá um cone de 20 graus de largura. Um jogador está dentro quando o peito dele fica dentro do cone e a menos de `range` do vértice.
+O cone se abre a partir do vértice na direção dada, e o vetor da direção pode ter qualquer comprimento. `angle` é o ângulo entre essa direção e a lateral do cone, então `10.0` dá um cone de 20 graus de largura. Um jogador está dentro quando o peito dele fica dentro do cone e a menos de `range` do vértice.
 
 Os jogadores são escritos do mais perto para o mais longe. `exceptid` deixa um jogador de fora, normalmente o que está no vértice.
 

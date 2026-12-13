@@ -2,7 +2,7 @@
 
 Find the box that holds a model as the game draws it, around its position.
 
-The box holds what the model file draws rather than the collision, which can reach well past it, and weapons, which have no collision, have one too.
+The box holds what the model file draws, not the collision, which can reach well past it. Weapons, which have no collision, have one too.
 
 ```pawn
 native bool:A3D_GetModelVisualBox(
@@ -41,9 +41,9 @@ native bool:A3D_GetModelVisualBox(
 
 ## Remarks
 
-The box comes from the convex hull of what the .dff file of the model draws, which `world.db` keeps from version 3 on, without the damaged parts and without the flash of a gun. With a rotation it holds the drawn model turned, tight to it, where [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox) holds the box of the collision turned, which grows at every angle. `minZ` is how far the model reaches under its position, so an object placed `-minZ` above a floor rests on it, standing or lying.
+The box comes from the convex hull of what the .dff file of the model draws, which `world.db` keeps from version 3 on, without the damaged parts and without the flash of a gun. With a rotation, the box is fitted tightly around the turned drawing. [A3D_GetModelBoundingBox](A3D_GetModelBoundingBox) instead turns the box of the collision, which grows at every angle. `minZ` is how far the model reaches under its position, so an object placed `-minZ` above a floor rests on it, standing or lying.
 
-The collision box of a model often reaches past what it draws. Placed by it, a potted palm of the game floats a metre above the ground and the stand of a television sinks out of sight, where placed by this box each stands on the ground. Custom models added with `AddSimpleModel` read their drawing from their own .dff file the first time a native asks for them. A database of an older version holds no drawing of the models of the game, and the native returns `false` for them.
+The collision box of a model often reaches past what it draws. Placed by it, a potted palm of the game floats a metre above the ground and the stand of a television sinks out of sight. Placed by this box, each stands on the ground. Custom models added with `AddSimpleModel` read their drawing from their own .dff file the first time a native asks for them. A database of an older version holds no drawing of the models of the game, and the native returns `false` for them.
 
 ## Example
 

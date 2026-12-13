@@ -6,13 +6,13 @@ Uma mesa não faz parte do mundo da física. Ela não tem gravidade, nem altura,
 
 ## A regra da velocidade
 
-A [A3D_CreateDiscTable](A3D_CreateDiscTable-pt-BR) recebe quatro valores. A cada `step` segundos, a velocidade de um disco em movimento cai `rolling + damping * speed` vezes `step`. Assim, `rolling` freia todos os discos igual e `damping` freia mais os rápidos. Um disco mais lento que `stop` para. Entre duas quedas, um disco mantém a velocidade, e os contatos são encontrados de forma exata, não nas quedas.
+A [A3D_CreateDiscTable](A3D_CreateDiscTable-pt-BR) recebe quatro valores. A cada `step` segundos, a velocidade de um disco em movimento cai `rolling + damping * speed` vezes `step`. Assim, `rolling` freia todos os discos igual e `damping` freia mais os rápidos. Um disco mais lento que `stop` para. Entre duas reduções, um disco mantém a velocidade, e os contatos são calculados de forma exata, não só nos momentos de redução.
 
 Com os valores padrão, um disco lançado a 1 m/s desliza 2,27 metros e para depois de 6,2 segundos.
 
 ## Contatos
 
-- Dois discos que batem dividem a velocidade ao longo da linha entre os centros, como duas bolas do mesmo peso. Os valores de `bounce` deles viram uma média: `1.0` devolve toda a velocidade e `0.0`, nada.
+- Dois discos que batem dividem a velocidade ao longo da linha entre os centros, como duas bolas do mesmo peso. Vale a média dos `bounce` dos dois: `1.0` devolve toda a velocidade e `0.0`, nada.
 - Uma tabela é um segmento sem espessura. O `bounce` dela age na velocidade contra ela e o `keep`, na velocidade ao longo dela. As pontas são cantos arredondados, como as pontas das tabelas ao lado das caçapas de uma mesa de sinuca.
 - Um disco cuja borda chega a menos do raio de uma caçapa cai nela e sai da mesa.
 
@@ -27,7 +27,7 @@ Uma execução dá os passos em ordem de tempo, lidos com a [A3D_GetDiscStep](A3
 | `A3D_DISC_STEP_WALL` | O disco bateu numa tabela ou numa ponta dela. | A tabela | A velocidade contra a tabela |
 | `A3D_DISC_STEP_POCKET` | O disco caiu numa caçapa. | A caçapa | `0.0` |
 
-Uma execução para todos os discos depois de `limit` segundos, ou quando chega perto do máximo de passos que pode guardar, então uma tacada nunca sai do controle.
+Uma execução faz todos os discos pararem depois de `limit` segundos, ou quando chega perto do máximo de passos que pode guardar, então uma tacada nunca sai do controle.
 
 ## Reproduzindo uma execução
 

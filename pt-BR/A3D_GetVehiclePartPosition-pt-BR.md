@@ -51,5 +51,5 @@ stock bool:IsAtPetrolCap(playerid, vehicleid) {
 
 ## Relacionadas
 
-- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora.
+- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora.
 - [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-pt-BR): Acha onde um ponto do mundo fica em relação a um veículo, como para saber se um jogador está atrás dele.

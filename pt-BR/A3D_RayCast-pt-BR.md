@@ -2,7 +2,7 @@
 
 Acha a primeira coisa que um segmento entre dois pontos acerta.
 
-O mapa é acertado pelos dois lados das superfícies, porque a colisão do jogo tem um lado só. Zonas nunca são acertadas, jogadores só a pé, e um segmento que começa dentro de uma caixa, uma esfera, um jogador ou um veículo sai sem enxergar ele.
+As superfícies do mapa são acertadas pelos dois lados, já que no jogo cada face da colisão só é sólida de um lado. Zonas nunca são acertadas, jogadores só a pé, e um segmento que começa dentro de uma caixa, uma esfera, um jogador ou um veículo sai dele sem acertá-lo.
 
 ```pawn
 native bool:A3D_RayCast(
@@ -53,7 +53,7 @@ native bool:A3D_RayCast(
 
 O segmento é percorrido do início ao fim e o acerto mais perto é guardado. [Consultas ao mundo](World-Queries-pt-BR) cobre o que todas as consultas têm em comum. Resumindo:
 
-- O mapa é acertado pelos dois lados das faces, então um raio lançado de dentro de um prédio bate nas paredes dele. Esferas, caixas, jogadores, veículos e atores só são acertados por fora, então um raio que começa dentro de um jogador sai sem enxergar ele.
+- O mapa é acertado pelos dois lados das faces, então um raio lançado de dentro de um prédio bate nas paredes dele. Esferas, caixas, jogadores, veículos e atores só são acertados por fora, então um raio que começa dentro de um jogador sai dele sem acertá-lo.
 - `hitid` é o modelo de um objeto do mapa, o id de um objeto com física ou de um objeto estático, ou o id do jogador, veículo ou ator acertado. Veja [Tipos de acerto](Hit-Types-pt-BR).
 - `material` é a superfície do jogo acertada, de `0` a `178`. Veja [Superfícies](Surfaces-pt-BR).
 - A água só para o raio quando `flags` tem `A3D_COLLIDE_WATER`. Um acerto na água dá `A3D_HIT_WATER`, com `0` como id e como superfície.

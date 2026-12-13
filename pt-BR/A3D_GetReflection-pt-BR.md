@@ -37,7 +37,7 @@ native bool:A3D_GetReflection(
 
 ## Observações
 
-A direção é espelhada na superfície: a parte ao longo da normal volta e a parte ao longo da superfície continua. O comprimento também continua, então uma velocidade vira a velocidade depois de um quique perfeito.
+A direção é espelhada na superfície: a parte ao longo da normal inverte o sentido e a parte ao longo da superfície se mantém. O comprimento também se mantém, então, se você passar uma velocidade, recebe a velocidade depois de um quique perfeito.
 
 ## Exemplo
 

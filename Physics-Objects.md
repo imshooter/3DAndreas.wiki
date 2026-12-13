@@ -39,13 +39,13 @@ The game knows nothing of the bodies. Players walk through static boxes and zone
 
 ## How the object follows its body
 
-The component never sends a position on every step. It sends a move, the way `MoveObject` does, aimed at where the body will be `3dandreas.sync_horizon` seconds later, or where it stops when it slides to a halt, and turned the way its spin takes it, and works out where players see the object from it. When the shape of the body would meet something on the way, the move ends where it touches, at the time the body gets there, so the object players see never goes into the ground or a wall while the next move is on its way. When the body falls asleep, the object is put exactly where it rests.
+The component never sends a position on every step. It sends a move, the way `MoveObject` does, aimed at where the body will be `3dandreas.sync_horizon` seconds later, or where it stops when it slides to a halt, and turned the way its spin takes it. From that move it works out where players see the object. When the shape of the body would meet something on the way, the move ends where it touches, at the time the body gets there, so the object players see never goes into the ground or a wall while the next move is on its way. When the body falls asleep, the object is put exactly where it rests.
 
 A new move goes out when:
 
 - the object players see strays from the body by more than the sync error, plus what the move it is on still has to close,
 - the body brakes and will stop short of where the move takes the object,
-- the rotation the move turns to no longer matches where the spin of the body takes it, by more than the angle that moves the far end of the object by the sync error, as when a crate lands and stops turning or a ball bounces,
+- the rotation the move gives the object stops matching the spin of the body, and the difference moves the far end of the object by more than the sync error, as when a crate lands and stops turning or a ball bounces,
 - or the move has run its course while the body still moves.
 
 A steady spin, such as a ball rolling, sends nothing more. A body in free fall is aimed along its fall, so a falling crate costs three or four updates a second. A body that stands still gets its move within a tenth of a second, so a crate that stops turning stops on the screen too, and a body that falls asleep glides to where it rests in a tenth of a second.

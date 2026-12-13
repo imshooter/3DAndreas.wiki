@@ -6,7 +6,7 @@ A table is not part of the physics world. It has no gravity, no height and no ma
 
 ## The rule of speed
 
-[A3D_CreateDiscTable](A3D_CreateDiscTable) takes four values. Every `step` seconds the speed of a moving disc drops by `rolling + damping * speed` times `step`, so `rolling` slows every disc the same and `damping` slows the fast ones more. A disc slower than `stop` stops. Between two drops a disc keeps its speed, and contacts are found exactly, not at the drops.
+[A3D_CreateDiscTable](A3D_CreateDiscTable) takes four values. Every `step` seconds the speed of a moving disc drops by `rolling + damping * speed` times `step`, so `rolling` slows every disc the same and `damping` slows the fast ones more. A disc slower than `stop` stops. Between two slowdowns a disc keeps its speed, and contacts are found at their exact moment, not only at the slowdowns.
 
 With the defaults, a disc set off at 1 m/s slides 2.27 metres and stops after 6.2 seconds.
 
@@ -27,7 +27,7 @@ A run gives its steps in the order of their time, read with [A3D_GetDiscStep](A3
 | `A3D_DISC_STEP_WALL` | The disc met a wall or one of its ends. | The wall | The speed into the wall |
 | `A3D_DISC_STEP_POCKET` | The disc fell in a pocket. | The pocket | `0.0` |
 
-A run stops every disc after `limit` seconds, or when it nears the most steps it may keep, so a shot never runs away.
+A run stops every disc after `limit` seconds, or when it nears the most steps it may keep, so a shot never goes on forever.
 
 ## Playing a run back
 

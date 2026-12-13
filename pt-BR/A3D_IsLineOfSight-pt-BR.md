@@ -39,7 +39,7 @@ native bool:A3D_IsLineOfSight(
 
 ## Observações
 
-Por padrão, só o mapa e os objetos estáticos bloqueiam a visão, porque um jogador ou um veículo no meio raramente esconde alguém por muito tempo. Outros flags adicionam eles. Com `A3D_COLLIDE_WATER`, a superfície da água também bloqueia, então um mergulhador não vê a margem.
+Por padrão, só o mapa e os objetos estáticos bloqueiam a visão, porque um jogador ou um veículo no meio raramente esconde alguém por muito tempo. Para incluí-los, acrescente os flags deles. Com `A3D_COLLIDE_WATER`, a superfície da água também bloqueia, então um mergulhador não vê a margem.
 
 A consulta para na primeira coisa que encontra e não calcula o ponto, o que a deixa mais barata que a [A3D_RayCast](A3D_RayCast-pt-BR).
 

@@ -43,7 +43,7 @@ native Route:A3D_FindRoute(
 
 A rota é encontrada na hora, dentro da native, em algumas dezenas de microssegundos para uma rota de um lado a outro do mapa. Não há thread nem callback para esperar. No primeiro segundo depois que o servidor inicia, enquanto as [hierarquias de contração](Routes-pt-BR) são montadas, uma rota leva cerca de um milissegundo e sai igual.
 
-Cada ponta vai para o ponto mais próximo de uma estrada ou de um caminho, na linha entre os nós dele, então uma rota começa ao lado do jogador e termina ao lado do destino. Os pontos da rota são os dos caminhos que ela segue, de onde o início encontra eles até onde o fim encontra. Uma caminhada com a [malha de navegação](Navigation-Mesh-pt-BR) também anda do início até os caminhos e dos caminhos até o fim.
+Cada ponta vai para o ponto mais próximo de uma estrada ou de um caminho, na linha entre os nós dele, então uma rota começa ao lado do jogador e termina ao lado do destino. Os pontos da rota são os dos caminhos que ela segue, desde onde o início se liga a eles até onde o fim se liga. Uma caminhada com a [malha de navegação](Navigation-Mesh-pt-BR) também anda do início até os caminhos e dos caminhos até o fim.
 
 O `heading` importa para um veículo que já está andando. Um carro virado para o lado errado faz o retorno primeiro, e a rota avisa isso com uma curva `A3D_TURN_BACK` no primeiro ponto. Veja [Curvas](Turns-pt-BR).
 

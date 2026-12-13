@@ -36,7 +36,7 @@ O inverso da [A3D_EulerToQuaternion](A3D_EulerToQuaternion-pt-BR). Ela transform
 
 ## Exemplo
 
-Deixa uma carcaça girada exatamente como o veículo estava, numa rampa também.
+Deixa uma carcaça girada exatamente como o veículo estava, inclusive numa rampa.
 
 ```pawn
 stock LeaveWreck(vehicleid) {
@@ -64,4 +64,4 @@ stock LeaveWreck(vehicleid) {
 ## Relacionadas
 
 - [A3D_EulerToQuaternion](A3D_EulerToQuaternion-pt-BR): Transforma a rotação de um objeto num quatérnio, na ordem do `GetVehicleRotationQuat`.
-- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, do jeito que ele está e está inclinado agora.
+- [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR): Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora.

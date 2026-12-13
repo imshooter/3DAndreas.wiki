@@ -2,7 +2,7 @@
 
 Encuentra lo primero que toca un segmento entre dos puntos.
 
-El mapa se toca por los dos lados de sus superficies, porque la colisión del juego tiene una sola cara. Las zonas nunca se tocan, los jugadores solo a pie, y un segmento que empieza dentro de una caja, una esfera, un jugador o un vehículo sale sin verlo.
+Las superficies del mapa se tocan por los dos lados, aunque en el juego cada cara de la colisión solo es sólida por un lado. Las zonas nunca se tocan, los jugadores solo a pie, y un segmento que empieza dentro de una caja, una esfera, un jugador o un vehículo sale sin verlo.
 
 ```pawn
 native bool:A3D_RayCast(

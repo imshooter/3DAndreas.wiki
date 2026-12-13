@@ -60,11 +60,11 @@ El impacto más lento, en metros por segundo, que llama a [A3D_OnCollided](A3D_O
 
 ### `bounce_speed`
 
-El impacto más lento, en metros por segundo, que produce rebote. Los contactos más lentos se detienen en seco, lo que mantiene quietos los objetos en reposo. Bájalo cuando objetos lentos tengan que seguir rebotando entre sí, como las bolas en una mesa.
+El impacto más lento, en metros por segundo, que hace rebotar a un objeto. Por debajo de eso el objeto no rebota, y es lo que mantiene quietos los objetos en reposo. Bájalo cuando objetos lentos tengan que seguir rebotando entre sí, como las bolas en una mesa.
 
 ### `contact_distance`
 
-A cuántos metros tienen que acercarse dos cuerpos para que se mantenga un contacto entre ellos, antes de tocarse. El valor por defecto sirve para casi todo.
+La distancia, en metros, a partir de la cual dos cuerpos empiezan a guardar un contacto entre ellos, incluso antes de tocarse. El valor por defecto sirve para casi todo.
 
 ### `contact_cache`
 
@@ -74,15 +74,15 @@ Si dos cuerpos que apenas se movieron desde el paso anterior conservan los conta
 
 ### `sync_error`
 
-Cuántos metros puede alejarse de su cuerpo el objeto que ven los jugadores antes de enviar un nuevo movimiento. También limita la rotación: el objeto puede girar hasta el ángulo que mueve su extremo esa distancia. [A3D_SetSyncError](A3D_SetSyncError-es) lo cambia para un objeto. Un valor menor se ve más exacto y envía más actualizaciones. Consulta [Objetos con física](Physics-Objects-es).
+Cuántos metros puede alejarse de su cuerpo el objeto que ven los jugadores antes de enviar un nuevo movimiento. El mismo límite vale para la rotación: el objeto puede quedar girado respecto a su cuerpo hasta que su extremo se desplace esa distancia. [A3D_SetSyncError](A3D_SetSyncError-es) lo cambia para un objeto. Un valor menor se ve más exacto y envía más actualizaciones. Consulta [Objetos con física](Physics-Objects-es).
 
 ### `sync_horizon`
 
-Cuántos segundos hacia adelante apunta cada movimiento enviado a los jugadores, como mínimo `0.05`. Un movimiento que chocaría con algo antes de ese tiempo termina donde el objeto lo toca. Un horizonte más largo envía menos actualizaciones mientras un objeto vuela en línea recta y necesita más correcciones cuando su trayectoria se curva.
+Hasta cuántos segundos hacia adelante llega cada movimiento enviado a los jugadores, como mínimo `0.05`. Si el objeto va a chocar con algo antes, el movimiento termina en el punto donde lo toca. Un horizonte más largo envía menos actualizaciones mientras un objeto vuela en línea recta y necesita más correcciones cuando su trayectoria se curva.
 
 ### `max_updates`
 
-El máximo de actualizaciones de los objetos visibles que salen en un segundo, como mínimo `10`. Cada una es un mensaje que confirma cada jugador que ve el objeto. Por encima de `network.acks_limit`, 3000 por segundo por defecto, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Cuando muchos objetos se desvían a la vez, primero salen los más alejados y el resto espera. Súbelo solo junto con un `acks_limit` mayor.
+El máximo de actualizaciones de los objetos visibles que salen en un segundo, como mínimo `10`. Cada una es un mensaje que confirma cada jugador que ve el objeto. Por encima de `network.acks_limit`, 3000 por segundo por defecto, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Cuando muchos objetos se alejan de sus cuerpos a la vez, se actualizan primero los más alejados y el resto espera su turno. Súbelo solo junto con un `acks_limit` mayor.
 
 ### `draw_distance`
 

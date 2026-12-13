@@ -34,5 +34,5 @@ stock StopGate(gate, Physic:gateBody) {
 
 ## Relacionadas
 
-- [A3D_MoveObject](A3D_MoveObject-pt-BR): Move um objeto estático ou uma zona em linha reta a uma velocidade, como o `MoveObject` move um objeto, girando no caminho para chegar já com a rotação pedida.
-- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona está a caminho com a `A3D_MoveObject`.
+- [A3D_MoveObject](A3D_MoveObject-pt-BR): Move um objeto estático ou uma zona em linha reta, numa velocidade dada, como o `MoveObject` move um objeto, girando no caminho para chegar já com a rotação pedida.
+- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona ainda está no meio de um movimento da `A3D_MoveObject`.

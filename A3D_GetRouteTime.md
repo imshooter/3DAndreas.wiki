@@ -21,7 +21,7 @@ native Float:A3D_GetRouteTime(Route:routeid);
 
 ## Remarks
 
-The time is an estimate for a driver who keeps to the speeds of [Route types](Route-Types) and loses the time each turn costs: two seconds to the right, five to the left and thirty to turn back. Players drive faster than that in an empty city and slower in a crowded one, so the time suits comparing routes and giving an idea of the wait, more than a promise.
+The time is an estimate for a driver who keeps to the speeds of [Route types](Route-Types) and loses the time each turn costs: two seconds to the right, five to the left and thirty to turn back. Players drive faster than that in an empty city and slower in a crowded one, so the time suits comparing routes and giving an idea of the wait, rather than as a promise.
 
 ## Example
 

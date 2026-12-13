@@ -2,7 +2,7 @@
 
 Põe um disco em movimento e calcula cada passo até todos os discos pararem, substituindo os passos da última execução.
 
-Os passos vêm em ordem de tempo. Cada disco que se move tem um primeiro passo onde começa e mais um sempre que a velocidade dele muda: uma queda de velocidade, uma batida, uma tabela ou uma caçapa. Os contatos são exatos entre as quedas de velocidade.
+Os passos vêm em ordem de tempo. Cada disco que se move tem um primeiro passo onde começa e mais um sempre que a velocidade dele muda: uma redução de velocidade, uma batida, uma tabela ou uma caçapa. Entre uma redução de velocidade e outra, os contatos são calculados de forma exata.
 
 ```pawn
 native A3D_RunDiscTable(
@@ -33,11 +33,11 @@ native A3D_RunDiscTable(
 
 ## Observações
 
-A execução é calculada de uma vez, dentro da native. Medido num mesmo computador, uma saída de dezesseis discos numa mesa com seis tabelas e seis caçapas dá 837 passos em 0,38 ms. Uma execução começa de onde a anterior deixou os discos. [Mesas de discos](Disc-Tables-pt-BR) explica como os passos dela são reproduzidos.
+A execução é calculada de uma vez, dentro da native. Medido num mesmo computador, a tacada de saída com dezesseis discos numa mesa com seis tabelas e seis caçapas dá 837 passos em 0,38 ms. Uma execução começa de onde a anterior deixou os discos. [Mesas de discos](Disc-Tables-pt-BR) explica como os passos dela são reproduzidos.
 
 ## Exemplo
 
-Bate a bola branca na direção de um ângulo da mesa.
+Dá uma tacada na bola branca, num ângulo e numa velocidade dados.
 
 ```pawn
 stock StrikeCueBall(DiscTable:tableid, cue, Float:angle, Float:speed) {

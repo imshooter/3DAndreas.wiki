@@ -25,7 +25,7 @@ native bool:A3D_IsPointInWater(Float:x, Float:y, Float:z, &Float:depth = 0.0, wo
 
 ## Observações
 
-`depth` é a altura da superfície acima do ponto. Um jogador fica com água até a cintura quando a posição dele está a uns `0.0` de profundidade, e fica embaixo da água quando passa de `1.0`.
+`depth` é a altura da superfície acima do ponto. Quando a posição de um jogador está a cerca de `0.0` de profundidade, a água chega na cintura dele; passando de `1.0`, ele está embaixo da água.
 
 Uma chamada custa cerca de 0,6 microssegundo, com o raio incluído.
 

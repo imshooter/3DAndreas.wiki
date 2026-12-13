@@ -35,7 +35,7 @@ native bool:A3D_GetSurfaceRotation(
 
 ## Observações
 
-Primeiro o objeto gira `heading` em volta do eixo vertical, como ângulo de orientação, e depois o eixo vertical dele se inclina até a normal pelo caminho mais curto. Num chão plano, o resultado é `0.0`, `0.0` e a orientação. Numa rampa, o objeto se inclina com o chão e continua virado para a orientação o máximo possível.
+Primeiro o objeto gira `heading` em volta do eixo vertical, como ângulo de orientação, e depois o eixo vertical dele se inclina até a normal pelo caminho mais curto. Num chão plano, o resultado é `0.0`, `0.0` e a orientação. Numa rampa, o objeto se inclina com o chão e continua virado para a direção pedida o máximo possível.
 
 ## Exemplo
 
@@ -96,5 +96,5 @@ stock PlaceCrate(Float:x, Float:y, Float:z, Float:heading) {
 ## Relacionadas
 
 - [A3D_RayCastNormal](A3D_RayCastNormal-pt-BR): Acha a primeira coisa que um segmento acerta e a direção para onde a superfície dela aponta nesse ponto.
-- [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR): Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como uma câmera ou uma torre.
+- [A3D_GetLookRotation](A3D_GetLookRotation-pt-BR): Acha a rotação que vira a frente de um objeto, o eixo Y dele, para um ponto, como numa câmera ou numa torreta.
 - [A3D_SetRotation](A3D_SetRotation-pt-BR): Gira um objeto com física para uma rotação nova na hora.

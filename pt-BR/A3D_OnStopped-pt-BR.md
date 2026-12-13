@@ -39,6 +39,6 @@ public A3D_OnStopped(Physic:physicid, Float:x, Float:y, Float:z) {
 
 ## Relacionadas
 
-- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona está a caminho com a `A3D_MoveObject`.
+- [A3D_IsMoving](A3D_IsMoving-pt-BR): Se um objeto com física móvel está acordado, ou se um objeto estático ou uma zona ainda está no meio de um movimento da `A3D_MoveObject`.
 - [A3D_OnCollided](A3D_OnCollided-pt-BR): Um objeto com física móvel bateu em algo mais rápido que a velocidade de colisão dele.
 - [A3D_DestroyObject](A3D_DestroyObject-pt-BR): Destrói um objeto com física, um objeto estático ou uma zona, e o objeto global que o mostra.

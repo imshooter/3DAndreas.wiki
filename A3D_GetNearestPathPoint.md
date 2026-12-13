@@ -43,7 +43,7 @@ The point lies on the line of the path, which runs down the middle of a road. On
 
 ## Example
 
-Puts a vehicle on the nearest road, facing the traffic.
+Puts a vehicle on the nearest road, going the way of the traffic.
 
 ```pawn
 stock SpawnOnRoad(modelid, Float:x, Float:y, Float:z) {

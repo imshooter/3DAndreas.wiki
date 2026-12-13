@@ -2,7 +2,7 @@
 
 Find where a point is along a route: the distance left, the distance from the route and the next turn.
 
-The point goes to the nearest part of the route, and where the route passes a place twice, to the part nearer where the last call put it. A distance from the route that keeps growing means the player took another way, and a new route from where they are brings them back.
+The point goes to the nearest part of the route, and where the route passes a place twice, to the part nearer to where the last call placed it. A distance from the route that keeps growing means the player took another way, and a new route from where they are brings them back.
 
 ```pawn
 native bool:A3D_GetRouteProgress(

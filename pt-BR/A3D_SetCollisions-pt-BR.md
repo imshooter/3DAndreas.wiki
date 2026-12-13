@@ -22,7 +22,7 @@ native bool:A3D_SetCollisions(Physic:physicid, A3D_COLLIDE:flags);
 
 ## Observações
 
-Dois corpos só colidem quando cada um colide com o que o outro é. Jogadores, veículos, atores, objetos estáticos e o mapa colidem com tudo, então só os flags do objeto móvel decidem. Dois objetos móveis colidem quando os dois têm `A3D_COLLIDE_OBJECTS`.
+Dois corpos só colidem quando os flags de cada um incluem o tipo do outro. Jogadores, veículos, atores, objetos estáticos e o mapa colidem com tudo, então só os flags do objeto móvel decidem. Dois objetos móveis colidem quando os dois têm `A3D_COLLIDE_OBJECTS`.
 
 `A3D_COLLIDE_WATER` não faz efeito aqui. Os objetos nunca colidem com a água e boiam com a [A3D_SetBuoyancy](A3D_SetBuoyancy-pt-BR). As zonas enxergam um objeto sejam quais forem os flags dele. Veja [Filtros de colisão](Collision-Flags-pt-BR).
 

@@ -31,7 +31,7 @@ A altura da visão sai da largura e da proporção. Sem zoom ou proporção, sã
 - Os dados são os últimos que o cliente enviou, então uma câmera girando rápido fica um pouco atrasada.
 - O cliente envia a câmera enquanto o jogador está a pé, então num veículo a última câmera enviada pode ser antiga.
 - Os bots do componente de NPCs preenchem o zoom e a proporção com valores próprios, então só um cliente de verdade mostra se uma marca fica no lugar certo da tela.
-- Mods que mudam o campo de visão ou esticam a tela afastam o que o jogador vê do que o componente calcula.
+- Mods que mudam o campo de visão ou esticam a tela fazem o que o jogador vê ficar diferente do que o componente calcula.
 
 ## Exemplo
 

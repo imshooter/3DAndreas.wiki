@@ -2,7 +2,7 @@
 
 Se um ponto está dentro da colisão do mapa, como um jogador que caiu embaixo do chão ou dentro de um modelo fechado.
 
-A superfície acima do ponto precisa ser vista por trás, e nenhum piso abaixo dele pode ser visto por cima. Assim, um ponto embaixo de uma ponte, de um teto ou do piso de um interior colocado no céu está ao ar livre. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro.
+A face acima do ponto precisa ser vista pelo lado de trás, e nenhum piso abaixo dele pode ser visto pelo lado da frente. Assim, um ponto embaixo de uma ponte, de um teto ou do piso de um interior colocado no céu está ao ar livre. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro.
 
 ```pawn
 native bool:A3D_IsPointInsideMap(
@@ -43,7 +43,7 @@ A colisão do jogo é uma casca de faces sem nada dentro, e cada face é sólida
 
 ## Limites
 
-Um ponto dentro de um modelo sem face de baixo, como uma pedra apoiada no terreno, enxerga o terreno de baixo por cima e conta como ao ar livre. Um ponto embaixo do terreno ou dentro de um modelo fechado é detectado. Em toda Los Santos, cada ponto a um metro acima do chão ficou ao ar livre, e 354 de 400 pontos a três metros abaixo dele ficaram dentro.
+Um ponto dentro de um modelo sem face de baixo, como uma pedra apoiada no terreno, enxerga o terreno abaixo pelo lado da frente e conta como ao ar livre. Um ponto embaixo do terreno ou dentro de um modelo fechado é detectado. Em toda Los Santos, cada ponto a um metro acima do chão ficou ao ar livre, e 354 de 400 pontos a três metros abaixo dele ficaram dentro.
 
 ## Exemplo
 

@@ -41,7 +41,7 @@ native bool:A3D_GetModelBoundingBox(
 
 ## Observações
 
-Os cantos são deslocamentos a partir da origem do modelo, como se ele estivesse em `0.0`, `0.0`, `0.0`. Com uma rotação, é a caixa que contém essa caixa girada: o espaço que o modelo ocupa como objeto colocado com essa rotação. `minZ` é quanto o modelo desce abaixo da origem, que é o que um script precisa para apoiar ele no chão.
+Os cantos são deslocamentos a partir da origem do modelo, como se ele estivesse em `0.0`, `0.0`, `0.0`. Com uma rotação, o resultado é a caixa que contém essa caixa já girada: o espaço que o modelo ocupa como objeto colocado com essa rotação. `minZ` é quanto o modelo desce abaixo da origem, que é o que um script precisa para apoiar ele no chão.
 
 O banco de dados conhece todos os modelos do jogo e os que o SA-MP adiciona. Modelos sem colisão, como a maioria das plantas, ainda têm a caixa que o jogo dá para eles.
 

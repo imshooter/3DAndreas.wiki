@@ -2,7 +2,7 @@
 
 Acha a altura da água num ponto do mapa.
 
-Onde duas águas cobrem o ponto, conta a mais alta. Além das bordas do mapa fica o mar em `0.0`, como no jogo. O nível é o da água parada, sem ondas.
+Onde duas áreas de água cobrem o ponto, conta a mais alta. Além das bordas do mapa fica o mar em `0.0`, como no jogo. O nível é o da água parada, sem ondas.
 
 ```pawn
 native bool:A3D_GetWaterLevel(Float:x, Float:y, &Float:level);

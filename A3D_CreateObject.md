@@ -51,7 +51,7 @@ The model must then have collision in the [map database](Map-Database). It holds
 
 The component creates a global object of the same model and moves it with the body. A global object shows in every virtual world. To show the object in one world only, create the body with `-1` as the model and hand a streamer object to [A3D_AttachDynamicObject](A3D_AttachDynamicObject).
 
-A new object is awake and falls at once. Unless [models.json](Model-Settings) or the material of the model says otherwise, it starts with a friction of `0.5`, a bounce of `0.3`, a damping of `0.1` and `0.3` and the standard gravity. Fast objects are swept along their path on every step, so they do not pass through thin walls.
+A new object is awake and falls at once. Unless [models.json](Model-Settings) or the material of the model says otherwise, it starts with a friction of `0.5`, a bounce of `0.3`, a linear damping of `0.1`, an angular damping of `0.3` and the standard gravity. Fast objects are swept along their path on every step, so they do not pass through thin walls.
 
 The object belongs to the script that created it. [A3D_OnCollided](A3D_OnCollided) and [A3D_OnStopped](A3D_OnStopped) are called in that script, and the object is destroyed when that script unloads.
 

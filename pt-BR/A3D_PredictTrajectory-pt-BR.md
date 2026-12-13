@@ -59,9 +59,9 @@ native bool:A3D_PredictTrajectory(
 
 ## Como funciona
 
-O voo é cortado em passos de 1/30 de segundo. Cada passo segue a linha reta entre dois pontos da curva, como um raio ou, com um `radius`, como uma varredura de esfera. Um passo se afasta da curva menos de dois milímetros na gravidade do jogo, então o ponto de queda fica na curva. `time` é medido ao longo do passo em que ele cai.
+O voo é cortado em passos de 1/30 de segundo. Cada passo segue a linha reta entre dois pontos da curva, como um raio ou, com um `radius`, como uma varredura de esfera. Com a gravidade do jogo, um passo se afasta da curva menos de dois milímetros, então o ponto de queda fica praticamente sobre a curva. `time` é medido ao longo do passo em que ele cai.
 
-O arremesso não tem resistência do ar nem quique. O primeiro toque é a queda. A busca termina em `duration`, ou quando a trajetória desce abaixo de `3dandreas.floor`.
+O arremesso não tem resistência do ar nem quique. O primeiro toque conta como a queda. A busca termina em `duration`, ou quando a trajetória desce abaixo de `3dandreas.floor`.
 
 Um arremesso que cai a 60 metros custa cerca de 60 microssegundos.
 

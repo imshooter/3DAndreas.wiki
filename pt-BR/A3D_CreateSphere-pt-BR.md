@@ -37,7 +37,7 @@ native Physic:A3D_CreateSphere(
 
 Uma esfera é o corpo mais barato e o único que rola sem balançar. Ela serve para bolas, pedras e qualquer coisa redonda. O modelo só decide o que os jogadores veem, então o tamanho dele deve bater com o raio. A [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-pt-BR) dá o raio de um modelo.
 
-Um modelo `-1` não mostra nada. Essa esfera ainda se move, colide e chama as callbacks, o que faz dela uma sonda ou o corpo de um objeto do streamer passado com a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR).
+Com o modelo `-1`, nada é mostrado. Essa esfera ainda se move, colide e chama as callbacks, o que faz dela uma sonda ou o corpo de um objeto do streamer passado com a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR).
 
 A superfície de uma esfera é `0`, a superfície `DEFAULT`. O resto funciona como na [A3D_CreateObject](A3D_CreateObject-pt-BR).
 
