@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SweepModel-es) | [Português](A3D_SweepModel-pt-BR) | [Русский](A3D_SweepModel-ru)
+
 Move a model, as the game draws it, along a segment and find where it first touches something, such as an item lowered until it rests on a table or the ground.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetDamping-es) | [Português](A3D_SetDamping-pt-BR) | [Русский](A3D_SetDamping-ru)
+
 Set how fast a moving physics object loses speed and spin on its own.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_HasExtra-es) | [Português](A3D_HasExtra-pt-BR) | [Русский](A3D_HasExtra-ru)
+
 Whether a physics object keeps a number in a slot: always for the slots `0` to `7`, and for a key once it was set.
 
 ```pawn

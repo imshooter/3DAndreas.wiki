@@ -1,3 +1,5 @@
+**English** | [Español](A3D_MeasureRoute-es) | [Português](A3D_MeasureRoute-pt-BR) | [Русский](A3D_MeasureRoute-ru)
+
 Measure the best route between two points without keeping it, which is faster than finding it.
 
 ```pawn

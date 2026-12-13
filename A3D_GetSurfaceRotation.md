@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetSurfaceRotation-es) | [Português](A3D_GetSurfaceRotation-pt-BR) | [Русский](A3D_GetSurfaceRotation-ru)
+
 Find the rotation that stands an object on a surface, such as a crate on a slope.
 
 The object turns by `heading` around its own up axis first, as its facing angle, and its up axis then follows the normal. `A3D_RayCastNormal` gives the normal of a surface.

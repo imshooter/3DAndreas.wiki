@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRouteLength-es) | [Português](A3D_GetRouteLength-pt-BR) | [Русский](A3D_GetRouteLength-ru)
+
 Length of a route, in metres.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPlayersOnScreen-es) | [Português](A3D_GetPlayersOnScreen-pt-BR) | [Русский](A3D_GetPlayersOnScreen-ru)
+
 Find the players on the screen of a player, nearest first, in the same virtual world and interior.
 
 A player is measured at the height of the chest.

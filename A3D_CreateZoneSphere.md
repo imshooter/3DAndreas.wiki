@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateZoneSphere-es) | [Português](A3D_CreateZoneSphere-pt-BR) | [Русский](A3D_CreateZoneSphere-ru)
+
 Create a sphere shaped zone that reports moving physics objects entering and leaving it.
 
 ```pawn

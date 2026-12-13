@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetDiscPosition-es) | [Português](A3D_GetDiscPosition-pt-BR) | [Русский](A3D_GetDiscPosition-ru)
+
 Where a disc is, or where it fell in.
 
 ```pawn

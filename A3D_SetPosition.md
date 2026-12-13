@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetPosition-es) | [Português](A3D_SetPosition-pt-BR) | [Русский](A3D_SetPosition-ru)
+
 Move a physics object to a new place at once.
 
 Physics objects resting on it wake up and fall.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_FindNearestByRoute-es) | [Português](A3D_FindNearestByRoute-pt-BR) | [Русский](A3D_FindNearestByRoute-ru)
+
 Find which of several points the best route from a point reaches first, such as the nearest hospital by road rather than in a straight line.
 
 Every point is weighed in one search, which takes about as long as a few routes.

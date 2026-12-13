@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetModelPhysics-es) | [Português](A3D_GetModelPhysics-pt-BR) | [Русский](A3D_GetModelPhysics-ru)
+
 Find how the game moves a model that can be knocked over, such as a bin or a crate, in the values the natives of this include take.
 
 The values come from object.dat. The buoyancy is `100.0` over the share of the object the game keeps under water, and the damping matches the air resistance of the game at 50 frames a second.

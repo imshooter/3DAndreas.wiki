@@ -1,3 +1,5 @@
+**English** | [Español](Navigation-Mesh-es) | [Português](Navigation-Mesh-pt-BR) | [Русский](Navigation-Mesh-ru)
+
 `scriptfiles/3dandreas/navmesh.db` tells where a pedestrian can walk on the whole map and in the interiors: the ground, the floors, the stairs, the bridges and the roofs, around buildings, walls and fences. It is optional. With it, walks start and end where the points are, short walks take the shortest way, and [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint), [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint) and [A3D_WalkRayCast](A3D_WalkRayCast) answer. Without it, they fail and walks keep to the paths.
 
 ![The navigation mesh around Grove Street](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/routes/navmesh.png)

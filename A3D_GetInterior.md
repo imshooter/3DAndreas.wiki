@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetInterior-es) | [Português](A3D_GetInterior-pt-BR) | [Русский](A3D_GetInterior-ru)
+
 The interior of a physics object.
 
 ```pawn

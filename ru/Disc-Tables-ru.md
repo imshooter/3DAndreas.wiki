@@ -1,0 +1,125 @@
+[English](Disc-Tables) | [Español](Disc-Tables-es) | [Português](Disc-Tables-pt-BR) | **Русский**
+
+Стол с дисками за один вызов рассчитывает удар в бильярде, шайбу на льду или камень для кёрлинга. Его диски скользят по собственному плоскому столу с бортами и лузами, а [A3D_RunDiscTable](A3D_RunDiscTable-ru) отслеживает каждый контакт, пока все не остановятся. Ответ — список шагов, у каждого из которых есть место и время. Между двумя шагами диск движется по прямой с одной скоростью. Именно так `MoveObject` рисует движение на клиенте, поэтому скрипт отправляет каждому диску одно движение на каждый отрезок пути, и все игроки видят один и тот же плавный удар при любом пинге.
+
+Стол не входит в физический мир. У него нет гравитации, высоты и карты, а координаты у него свои: скрипт ставит его центр куда-нибудь в мире и прибавляет его к точкам шагов.
+
+## Правило скорости
+
+[A3D_CreateDiscTable](A3D_CreateDiscTable-ru) принимает четыре значения. Каждые `step` секунд скорость движущегося диска падает на `rolling + damping * speed`, умноженное на `step`. Так `rolling` тормозит все диски одинаково, а `damping` сильнее тормозит быстрые. Диск медленнее `stop` останавливается. Между двумя падениями скорости диск сохраняет скорость, а контакты находятся точно, а не в моменты падения.
+
+Со значениями по умолчанию диск, пущенный со скоростью 1 м/с, проходит 2,27 метра и останавливается через 6,2 секунды.
+
+## Контакты
+
+- Два столкнувшихся диска делят скорость вдоль линии между их центрами, как два шара одного веса. Их значения `bounce` усредняются: `1.0` возвращает всю скорость, `0.0` — ничего.
+- Борт — это отрезок без толщины. Его `bounce` действует на скорость в сторону борта, а `keep` — на скорость вдоль него. Концы борта — скруглённые углы, как носики бортов у луз бильярдного стола.
+- Диск, край которого подходит к лузе ближе её радиуса, падает в неё и покидает стол.
+
+## Шаги
+
+Прогон отдаёт шаги в порядке времени; их читает [A3D_GetDiscStep](A3D_GetDiscStep-ru). Первый шаг диска — место, где он начинает движение, а последний, с `next`, равным `-1`, — где он остановился или упал в лузу.
+
+| Вид | Что произошло | `other` | `speed` |
+| --- | --- | --- | --- |
+| `A3D_DISC_STEP_MOVE` | Диск начал движение или его скорость упала. | `-1` | `0.0` |
+| `A3D_DISC_STEP_DISC` | Диск ударил другой. Оба получают шаг. | Другой диск | Скорость сближения |
+| `A3D_DISC_STEP_WALL` | Диск коснулся борта или его конца. | Борт | Скорость в сторону борта |
+| `A3D_DISC_STEP_POCKET` | Диск упал в лузу. | Луза | `0.0` |
+
+Прогон останавливает все диски через `limit` секунд или когда приближается к максимуму шагов, который может сохранить, поэтому удар никогда не выходит из-под контроля.
+
+## Воспроизведение прогона
+
+Воспроизводит удар двумя шарами стола в мире с таймером, который отправляет каждому шару следующее движение, когда приходит его время.
+
+```pawn
+#include <open.mp>
+#include <3DAndreas>
+
+#define TABLE_X (0.0)
+#define TABLE_Y (0.0)
+#define TABLE_Z (3.0)
+
+static
+    DiscTable:gTable = INVALID_DISC_TABLE_ID,
+    gBalls[2],
+    gNext,
+    gStart,
+    gTimer
+;
+
+public OnFilterScriptInit() {
+    gTable = A3D_CreateDiscTable();
+    A3D_AddDiscWall(gTable, -1.0, -0.5, 1.0, -0.5);
+    A3D_AddDiscWall(gTable, -1.0, 0.5, 1.0, 0.5);
+    A3D_AddDiscWall(gTable, -1.0, -0.5, -1.0, 0.5);
+    A3D_AddDiscWall(gTable, 1.0, -0.5, 1.0, 0.5);
+    A3D_AddDisc(gTable, -0.5, 0.0, 0.028);
+    A3D_AddDisc(gTable, 0.5, 0.0, 0.028);
+    gBalls[0] = CreateObject(3003, TABLE_X - 0.5, TABLE_Y, TABLE_Z, 0.0, 0.0, 0.0);
+    gBalls[1] = CreateObject(3002, TABLE_X + 0.5, TABLE_Y, TABLE_Z, 0.0, 0.0, 0.0);
+
+    return 1;
+}
+
+public OnPlayerCommandText(playerid, cmdtext[]) {
+    if (strcmp(cmdtext, "/shot", true) == 0) {
+        if (A3D_RunDiscTable(gTable, 0, 3.0, 0.1) != 0) {
+            gNext = 0;
+            gStart = GetTickCount();
+            KillTimer(gTimer);
+            gTimer = SetTimer("PlayShot", 10, true);
+        }
+
+        return 1;
+    }
+
+    return 0;
+}
+
+forward PlayShot();
+public PlayShot() {
+    new const
+        count = A3D_GetDiscStepCount(gTable),
+        elapsed = GetTickCount() - gStart
+    ;
+    new
+        disc,
+        A3D_DISC_STEP:kind,
+        time,
+        Float:x,
+        Float:y,
+        next,
+        other,
+        Float:speed,
+        nextTime,
+        Float:nextX,
+        Float:nextY,
+        Float:distance
+    ;
+
+    while (gNext != count && A3D_GetDiscStep(gTable, gNext, disc, kind, time, x, y, next, other, speed) && time <= elapsed) {
+        ++gNext;
+        if (next == -1) {
+            StopObject(gBalls[disc]);
+            SetObjectPos(gBalls[disc], TABLE_X + x, TABLE_Y + y, kind == A3D_DISC_STEP_POCKET ? TABLE_Z - 1.0 : TABLE_Z);
+            continue;
+        }
+        A3D_GetDiscStep(gTable, next, disc, kind, nextTime, nextX, nextY, next, other, speed);
+        distance = VectorSize(nextX - x, nextY - y, 0.0);
+        if (distance > 0.0) {
+            MoveObject(gBalls[disc], TABLE_X + nextX, TABLE_Y + nextY, TABLE_Z, distance * 1000.0 / float(max(nextTime - time, 1)));
+        }
+    }
+    if (gNext == count) {
+        KillTimer(gTimer);
+    }
+
+    return 1;
+}
+```
+
+## Ограничения
+
+Диски весят одинаково и не вращаются, поэтому у удара нет оттяжки, бокового винта и закрутки. Они остаются на столе, поэтому ничего не подпрыгивает. Прогон начинается с одного движущегося диска.

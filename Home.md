@@ -1,3 +1,5 @@
+**English** | [Español](Home-es) | [Português](Home-pt-BR) | [Русский](Home-ru)
+
 > [!NOTE]
 > 3DAndreas is experimental and already runs in production. Its natives may still change from one version to the next. It was made with Claude Opus 5.5, a model by [Anthropic](https://www.anthropic.com).
 

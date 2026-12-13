@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateExplosion-es) | [Português](A3D_CreateExplosion-pt-BR) | [Русский](A3D_CreateExplosion-ru)
+
 Push the moving physics objects around a point away from it.
 
 The push is `force` at the centre and fades to nothing at `radius`. Objects behind a wall are pushed too.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRouteTurn-es) | [Português](A3D_GetRouteTurn-pt-BR) | [Русский](A3D_GetRouteTurn-ru)
+
 Read a turn of a route, at a junction where more than two ways meet.
 
 Turns a few metres apart count as one, so crossing a divided road is a single turn. A route that starts against `heading` begins with `A3D_TURN_BACK` at its first point.

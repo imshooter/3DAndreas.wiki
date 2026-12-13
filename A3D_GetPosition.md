@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPosition-es) | [Português](A3D_GetPosition-pt-BR) | [Русский](A3D_GetPosition-ru)
+
 The position of a physics object.
 
 ```pawn

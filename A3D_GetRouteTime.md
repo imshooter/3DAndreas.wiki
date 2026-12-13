@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRouteTime-es) | [Português](A3D_GetRouteTime-pt-BR) | [Русский](A3D_GetRouteTime-ru)
+
 Time a route takes, in seconds.
 
 Vehicles drive at 36 metres a second on highways, 22 on other roads and 14 on the roads the traffic leaves alone, and lose the time the turns cost. Boats sail at 15 metres a second and pedestrians run at 5.

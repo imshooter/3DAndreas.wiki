@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetAcceleration-es) | [Português](A3D_SetAcceleration-pt-BR) | [Русский](A3D_SetAcceleration-ru)
+
 Push a moving physics object with a constant acceleration until it is set to zero.
 
 ```pawn

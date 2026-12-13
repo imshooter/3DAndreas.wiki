@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SweepSphere-es) | [Português](A3D_SweepSphere-pt-BR) | [Русский](A3D_SweepSphere-ru)
+
 Move a sphere along a segment and find where it first touches something.
 
 Like `A3D_RayCast` for something with a size: a camera that must not enter walls, or a spot where a thrown object would stop.

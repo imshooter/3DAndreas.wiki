@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateObject-es) | [Português](A3D_CreateObject-pt-BR) | [Русский](A3D_CreateObject-ru)
+
 Create a moving physics object shaped like the collision of a model, or as `models.json` describes the model.
 
 A model in `models.json` takes the shape, friction, bounce, damping, rolling friction, buoyancy and sync error the file gives it, and its mass when `mass` is `0.0`. What the file leaves out comes from the model: the mass from the volume of its shape and the density of what most of its collision is made of, the friction and bounce from that material.

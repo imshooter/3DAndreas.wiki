@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetModelBoundingSphere-es) | [Português](A3D_GetModelBoundingSphere-pt-BR) | [Русский](A3D_GetModelBoundingSphere-ru)
+
 Find the sphere that holds a model, around its position.
 
 ```pawn

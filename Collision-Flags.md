@@ -1,3 +1,5 @@
+**English** | [Español](Collision-Flags-es) | [Português](Collision-Flags-pt-BR) | [Русский](Collision-Flags-ru)
+
 The flags of `A3D_COLLIDE` pick the kinds of body a query sees and a moving object collides with.
 
 | Flag | Value | Bodies |

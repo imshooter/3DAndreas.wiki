@@ -1,3 +1,5 @@
+**English** | [Español](Screen-es) | [Português](Screen-pt-BR) | [Русский](Screen-ru)
+
 The screen natives work out what a player sees from the camera their client sends, and give positions in the units of text draws.
 
 | Native | Question |

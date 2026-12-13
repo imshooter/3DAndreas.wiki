@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RunDiscTable-es) | [Português](A3D_RunDiscTable-pt-BR) | [Русский](A3D_RunDiscTable-ru)
+
 Set a disc moving and work out every step until all discs stop, replacing the steps of the last run.
 
 Steps come in the order of their time. Each disc that moves has a first step where it starts and one more wherever its speed changes: a drop of speed, a knock, a wall or a pocket. Contacts are exact between drops of speed.

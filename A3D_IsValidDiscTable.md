@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsValidDiscTable-es) | [Português](A3D_IsValidDiscTable-pt-BR) | [Русский](A3D_IsValidDiscTable-ru)
+
 Whether a table of discs exists.
 
 ```pawn

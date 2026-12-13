@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetVelocity-es) | [Português](A3D_SetVelocity-pt-BR) | [Русский](A3D_SetVelocity-ru)
+
 Set the velocity of a moving physics object and wake it up.
 
 ```pawn

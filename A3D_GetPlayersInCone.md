@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPlayersInCone-es) | [Português](A3D_GetPlayersInCone-pt-BR) | [Русский](A3D_GetPlayersInCone-ru)
+
 Find the players inside a cone, such as the view of a guard or the spread of a shotgun, nearest first.
 
 A player is measured at the height of the chest. With `sight`, a player behind the map or a static object is left out.

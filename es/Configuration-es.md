@@ -1,0 +1,101 @@
+[English](Configuration) | **Español** | [Português](Configuration-pt-BR) | [Русский](Configuration-ru)
+
+Los ajustes están en `config.json`, dentro de `3dandreas`. Todos son opcionales, y el que falta toma su valor por defecto. Estos son los valores por defecto:
+
+```json
+"3dandreas": {
+    "database": "scriptfiles/3dandreas/world.db",
+    "models": "scriptfiles/3dandreas/models.json",
+    "navmesh": "scriptfiles/3dandreas/navmesh.db",
+    "threads": 2,
+    "rate": 60.0,
+    "sync_error": 0.1,
+    "sync_horizon": 0.3,
+    "collision_speed": 1.0,
+    "bounce_speed": 0.1,
+    "contact_distance": 0.02,
+    "contact_cache": false,
+    "draw_distance": 0.0,
+    "max_updates": 1000,
+    "floor": -100.0,
+    "vehicles": true
+}
+```
+
+## El mapa
+
+### `database`
+
+La [base de datos del mapa](Map-Database-es), relativa a la carpeta del servidor. Si se deja el valor por defecto y el archivo no existe, el componente lee `scriptfiles/colandreas/ColAndreas.cadb` en su lugar, sin superficies, agua ni datos de modelos.
+
+### `models`
+
+Los [ajustes de modelos](Model-Settings-es), relativos a la carpeta del servidor: la forma y los valores que [A3D_CreateObject](A3D_CreateObject-es) da a cada modelo de la lista. Sin el archivo, todos los modelos conservan la colisión del juego.
+
+### `navmesh`
+
+La [malla de navegación](Navigation-Mesh-es), relativa a la carpeta del servidor. Sin el archivo, las caminatas siguen los caminos del juego y fallan las natives que preguntan por dónde puede caminar un peatón. Quitarla ahorra unos 65 MB de memoria.
+
+### `vehicles`
+
+Si los vehículos participan. Con `true`, cada vehículo es una caja del tamaño de su modelo que se mueve con él, así que los objetos con física rebotan en los vehículos y las consultas los encuentran. Un vehículo estacionado cuesta una comprobación de su posición en cada paso, unos 4 milisegundos por segundo para mil vehículos, y uno en movimiento también se mueve en la simulación. Con `false`, los vehículos quedan fuera de la simulación y de las consultas.
+
+## La simulación
+
+### `threads`
+
+Los hilos de trabajo que reparten la simulación con el hilo del servidor. Con `0`, todo corre en el hilo del servidor. Más hilos ayudan cuando hay cientos de objetos despiertos a la vez. Las consultas siempre corren en el hilo del servidor, dentro de la native que las hace.
+
+### `rate`
+
+Los pasos de simulación por segundo, como mínimo `10`. Cada tick del servidor ejecuta los pasos pendientes desde el anterior, cuatro como máximo, así un servidor que se atrasa hace más lenta la simulación en lugar de acumular trabajo. Más pasos hacen que los objetos rápidos y pequeños choquen con más precisión, pero cuestan más.
+
+### `floor`
+
+La altura por debajo de la cual se detiene un objeto que cae y se llama a [A3D_OnStopped](A3D_OnStopped-es). Atrapa lo que cae por un agujero del mapa o por su borde.
+
+### `collision_speed`
+
+El impacto más lento, en metros por segundo, que llama a [A3D_OnCollided](A3D_OnCollided-es). [A3D_SetCollisionSpeed](A3D_SetCollisionSpeed-es) lo cambia para un objeto.
+
+### `bounce_speed`
+
+El impacto más lento, en metros por segundo, que produce rebote. Los contactos más lentos se detienen en seco, lo que mantiene quietos los objetos en reposo. Bájalo cuando objetos lentos tengan que seguir rebotando entre sí, como las bolas en una mesa.
+
+### `contact_distance`
+
+A cuántos metros tienen que acercarse dos cuerpos para que se mantenga un contacto entre ellos, antes de tocarse. El valor por defecto sirve para casi todo.
+
+### `contact_cache`
+
+Si dos cuerpos que apenas se movieron desde el paso anterior conservan los contactos de ese paso en lugar de buscarlos de nuevo. Ahorra tiempo en pilas de cuerpos en reposo. Pero un cuerpo que rueda a menos de 1 mm por paso pasa a rodar sobre un contacto viejo: sigue rodando y se hunde en lo que tiene debajo, así que las bolas de una mesa nunca se detienen. Déjalo desactivado salvo que muchos cuerpos en reposo cuesten demasiado.
+
+## Lo que ven los jugadores
+
+### `sync_error`
+
+Cuántos metros puede alejarse de su cuerpo el objeto que ven los jugadores antes de enviar un nuevo movimiento. También limita la rotación: el objeto puede girar hasta el ángulo que mueve su extremo esa distancia. [A3D_SetSyncError](A3D_SetSyncError-es) lo cambia para un objeto. Un valor menor se ve más exacto y envía más actualizaciones. Consulta [Objetos con física](Physics-Objects-es).
+
+### `sync_horizon`
+
+Cuántos segundos hacia adelante apunta cada movimiento enviado a los jugadores, como mínimo `0.05`. Un movimiento que chocaría con algo antes de ese tiempo termina donde el objeto lo toca. Un horizonte más largo envía menos actualizaciones mientras un objeto vuela en línea recta y necesita más correcciones cuando su trayectoria se curva.
+
+### `max_updates`
+
+El máximo de actualizaciones de los objetos visibles que salen en un segundo, como mínimo `10`. Cada una es un mensaje que confirma cada jugador que ve el objeto. Por encima de `network.acks_limit`, 3000 por segundo por defecto, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Cuando muchos objetos se desvían a la vez, primero salen los más alejados y el resto espera. Súbelo solo junto con un `acks_limit` mayor.
+
+### `draw_distance`
+
+La distancia de dibujo de los objetos globales que crea el componente. `0.0` conserva la distancia que el juego da al modelo.
+
+## Ejemplo
+
+Un servidor con muchos vehículos que no necesita tenerlos en el mundo físico, y mesas de billar que necesitan bolas exactas:
+
+```json
+"3dandreas": {
+    "vehicles": false,
+    "sync_error": 0.05,
+    "bounce_speed": 0.05
+}
+```

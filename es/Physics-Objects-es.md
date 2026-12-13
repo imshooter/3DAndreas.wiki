@@ -1,0 +1,102 @@
+[English](Physics-Objects) | **Español** | [Português](Physics-Objects-pt-BR) | [Русский](Physics-Objects-ru)
+
+Un objeto con física es un cuerpo que simula el componente. Los scripts crean tres tipos:
+
+| Tipo | Se crea con | Se mueve | Lo que ven los jugadores |
+| --- | --- | --- | --- |
+| Objeto móvil | [A3D_CreateObject](A3D_CreateObject-es), [A3D_CreateSphere](A3D_CreateSphere-es), [A3D_CreateBox](A3D_CreateBox-es) | Sí | Un objeto global que mueve el componente, o un objeto del streamer |
+| Objeto estático | [A3D_CreateStaticObject](A3D_CreateStaticObject-es), [A3D_CreateStaticBox](A3D_CreateStaticBox-es), [A3D_CreateStaticCylinder](A3D_CreateStaticCylinder-es), [A3D_CreateArea](A3D_CreateArea-es) | No | Nada |
+| Zona | [A3D_CreateZone](A3D_CreateZone-es), [A3D_CreateZoneSphere](A3D_CreateZoneSphere-es) | No | Nada |
+
+Los objetos móviles caen, ruedan, rebotan y se empujan entre sí. Los objetos estáticos se quedan quietos y los detienen. Las zonas no detienen nada y avisan qué objetos móviles entran y salen de ellas.
+
+El mapa del juego está en el mundo desde el principio, junto con cada jugador a pie, cada vehículo y cada actor.
+
+## Ids
+
+Los tres tipos comparten una misma serie de ids, con la etiqueta `Physic:`. `INVALID_PHYSIC_ID` significa ninguno. Los ids se reutilizan: el próximo objeto creado después de destruir uno puede recibir el id del destruido. Pon en `INVALID_PHYSIC_ID` las variables que guardaban un id cuando el objeto desaparece.
+
+Un objeto pertenece al script que lo creó. Sus callbacks se llaman en ese script, y se destruye cuando ese script se descarga. Otros scripts pueden seguir usando su id.
+
+Cada objeto puede guardar ocho números con [A3D_SetExtra](A3D_SetExtra-es), como el ítem que representa o el jugador que lo lanzó.
+
+## Formas
+
+| Se crea con | Forma cuando se mueve | Forma cuando es estático |
+| --- | --- | --- |
+| Un modelo | La forma que le da [models.json](Model-Settings-es), o la envolvente convexa de su colisión, o su única esfera o caja | La colisión exacta, con la superficie de cada parte |
+| Una esfera, una caja o un cilindro | Esa forma | Esa forma |
+
+Una envolvente convexa envuelve el modelo como una lámina de plástico, así que un modelo hueco se mueve como un bloque macizo. Un modelo sin colisión en la [base de datos del mapa](Map-Database-es) solo puede ser un objeto móvil si [models.json](Model-Settings-es) le da una forma. El archivo de la versión publicada se la da a pelotas, armas y muchos objetos.
+
+## Lo que ven los jugadores
+
+Un objeto móvil creado con un modelo recibe un objeto global de ese modelo, que el componente crea y mueve. Un objeto global aparece en todos los mundos virtuales. Para objetos que pertenecen a un solo mundo, crea el cuerpo con el modelo `-1` y dale un objeto del streamer de ese mundo con [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es).
+
+Los objetos estáticos y las zonas no muestran nada. Crea tú el objeto que ven los jugadores, en el mismo lugar.
+
+El juego no sabe nada de los cuerpos. Los jugadores atraviesan las cajas estáticas y las zonas, y una pelota que golpea a un jugador rebota en él sin empujarlo.
+
+## Cómo sigue el objeto a su cuerpo
+
+El componente nunca envía una posición en cada paso. Envía un movimiento, como hace `MoveObject`, dirigido a donde estará el cuerpo `3dandreas.sync_horizon` segundos después, o a donde se detiene si va frenando hasta pararse, y girado según lo lleve su giro. A partir de ese movimiento calcula dónde ven el objeto los jugadores. Si la forma del cuerpo fuera a chocar con algo por el camino, el movimiento termina donde lo toca, en el momento en que el cuerpo llega allí. Así, el objeto que ven los jugadores nunca entra en el suelo ni en una pared mientras llega el siguiente movimiento. Cuando el cuerpo se duerme, el objeto se coloca exactamente donde reposa.
+
+Se envía un nuevo movimiento cuando:
+
+- el objeto que ven los jugadores se aleja del cuerpo más que el error de sincronización, más lo que todavía le falta recorrer al movimiento en curso;
+- el cuerpo frena y se detendrá antes del punto al que el movimiento lleva el objeto;
+- la rotación a la que gira el movimiento ya no coincide con la que daría el giro del cuerpo, por más del ángulo que mueve el extremo del objeto una distancia igual al error de sincronización, como cuando una caja cae y deja de girar o una pelota rebota;
+- o el movimiento terminó y el cuerpo todavía se mueve.
+
+Un giro constante, como el de una pelota rodando, no envía nada más. Un cuerpo en caída libre apunta a lo largo de su caída, así que una caja que cae cuesta tres o cuatro actualizaciones por segundo. Un cuerpo que se queda quieto recibe su movimiento en una décima de segundo, así que una caja que deja de girar también se detiene en pantalla, y un cuerpo que se duerme se desliza hasta donde reposa en una décima de segundo.
+
+Salen como máximo `3dandreas.max_updates` actualizaciones por segundo, 1000 por defecto, primero las de los objetos más alejados de sus cuerpos. Un cliente confirma cada actualización. Por encima de `network.acks_limit`, 3000 por segundo, open.mp avisa, y el juego de ese jugador se atrasa y puede cerrarse. Por eso una lluvia de cientos de objetos se mantiene dentro del límite, a costa de verse menos exacta mientras dura.
+
+El error de sincronización es `3dandreas.sync_error`, `0.1` metros por defecto, y [A3D_SetSyncError](A3D_SetSyncError-es) lo cambia para un objeto. Cada actualización llega a cada jugador que ve el objeto, así que los objetos que deben verse exactos cuestan más. Una pelota que vuela recta cuesta unas pocas actualizaciones por segundo, y una que rebota cuesta una en cada rebote. [A3D_GetStats](A3D_GetStats-es) cuenta las actualizaciones.
+
+## La simulación
+
+El mundo avanza en pasos fijos, 60 por segundo por defecto. Cada tick del servidor ejecuta los pasos pendientes, cuatro como máximo. Los objetos rápidos se barren a lo largo de su trayectoria en cada paso, así que no atraviesan paredes finas.
+
+Un objeto se duerme cuando se movió menos de unos tres centímetros por segundo durante medio segundo. Un objeto dormido no cuesta nada ni envía nada. En ese momento se llama a [A3D_OnStopped](A3D_OnStopped-es). Un empujón, un golpe de algo despierto o que se quite lo que tiene debajo lo despiertan de nuevo. Un objeto que cae por debajo de `3dandreas.floor` se detiene allí.
+
+## Valores por defecto
+
+| Propiedad | Objetos móviles | Objetos estáticos y zonas | Mapa, jugadores, vehículos y actores |
+| --- | --- | --- | --- |
+| Fricción | `0.5` | `0.5` | `0.2` |
+| Rebote | `0.3` | `1.0` | `1.0` |
+| Amortiguación lineal | `0.1` | | |
+| Amortiguación angular | `0.3` | | |
+| Gravedad | `9.81` | | |
+| Choca con | `A3D_COLLIDE_ALL` | Todo | Todo |
+| Velocidad de colisión | `3dandreas.collision_speed` | | |
+| Error de sincronización | `3dandreas.sync_error` | | |
+
+La fricción de un contacto es la raíz cuadrada del producto de ambas fricciones, y su rebote, el producto de ambos rebotes.
+
+Un objeto móvil creado con [A3D_CreateObject](A3D_CreateObject-es) toma los valores de [models.json](Model-Settings-es) para su modelo. Si no los hay, toma una masa según su volumen y una fricción y un rebote según el material de su colisión. Los valores de arriba son lo que queda cuando ninguno de los dos dice nada.
+
+## Jugadores, vehículos y actores
+
+- Un jugador a pie es una cápsula vertical de 1,8 metros de alto y 0,7 de ancho, centrada en su posición. Un jugador dentro de un vehículo está dentro de la caja del vehículo.
+- Un vehículo es una caja del tamaño de su modelo, girada con la rotación que conoce el servidor. `3dandreas.vehicles` en `false` deja fuera a los vehículos.
+- Un actor es una cápsula como la de un jugador.
+
+Siguen al servidor en cada paso. Los objetos móviles rebotan en ellos, y las consultas los encuentran como `A3D_HIT_PLAYER`, `A3D_HIT_VEHICLE` y `A3D_HIT_ACTOR`. Sus superficies son `PED` para jugadores y actores y `CAR` para vehículos.
+
+Un cliente envía su posición cada 30 milisegundos más o menos, y la simulación avanza cada 17. Entre dos posiciones, un jugador o un vehículo sigue moviéndose con la velocidad que envió su cliente, durante una décima de segundo como máximo. Si se moviera directamente a cada posición, saltaría y se quedaría quieto alternadamente, y una caja que empuja saldría disparada al doble de la velocidad y se alejaría con cada paquete.
+
+Un jugador es un cuerpo de 80 kilogramos llevado hasta ese lugar, nunca más rápido de lo que camina más un metro por segundo, y colocado allí de golpe cuando se queda un metro atrás. Las cajas atrapadas entre un jugador y otra cosa empujan de vuelta en lugar de salir despedidas, y un jugador que se mete en una pila la empuja como lo haría una persona. Los vehículos y los actores no se pueden empujar.
+
+## Mundos virtuales
+
+Un objeto de un mundo choca con los cuerpos de ese mundo y con los de todos los mundos, `-1`. Los jugadores, vehículos y actores están en su propio mundo. El mapa pertenece a todos los mundos, salvo los objetos del mapa quitados de un mundo con [A3D_RemoveBuilding](A3D_RemoveBuilding-es).
+
+## Eventos
+
+- [A3D_OnCollided](A3D_OnCollided-es): un objeto móvil golpeó algo al menos tan rápido como su velocidad de colisión.
+- [A3D_OnStopped](A3D_OnStopped-es): un objeto móvil quedó en reposo.
+- [A3D_OnEntered](A3D_OnEntered-es) y [A3D_OnLeft](A3D_OnLeft-es): un objeto móvil entró en una zona o salió de ella.
+
+Los eventos se recogen durante un paso y se llaman después, en el script dueño del objeto o de la zona. Destruir objetos dentro de ellos es seguro.

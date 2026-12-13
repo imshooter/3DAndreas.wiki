@@ -1,3 +1,5 @@
+**English** | [Español](A3D_DestroyRoute-es) | [Português](A3D_DestroyRoute-pt-BR) | [Русский](A3D_DestroyRoute-ru)
+
 Destroy a route, and hide it from the players it is shown to.
 
 ```pawn

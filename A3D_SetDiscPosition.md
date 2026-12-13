@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetDiscPosition-es) | [Português](A3D_SetDiscPosition-pt-BR) | [Русский](A3D_SetDiscPosition-ru)
+
 Place a disc. A run leaves every disc where it stopped.
 
 ```pawn

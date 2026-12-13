@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RayCastNormal-es) | [Português](A3D_RayCastNormal-pt-BR) | [Русский](A3D_RayCastNormal-ru)
+
 Find the first thing a segment hits, and the direction its surface faces there.
 
 The normal points towards the start of the segment. A flat floor gives `0.0`, `0.0`, `1.0`.

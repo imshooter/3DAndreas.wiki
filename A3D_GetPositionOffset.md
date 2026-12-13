@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPositionOffset-es) | [Português](A3D_GetPositionOffset-pt-BR) | [Русский](A3D_GetPositionOffset-ru)
+
 Find where a point of the world lies relative to an object, the reverse of `A3D_GetOffsetPosition`.
 
 ```pawn

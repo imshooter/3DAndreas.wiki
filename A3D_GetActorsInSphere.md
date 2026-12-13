@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetActorsInSphere-es) | [Português](A3D_GetActorsInSphere-pt-BR) | [Русский](A3D_GetActorsInSphere-ru)
+
 Find the actors within a distance of a point, nearest first.
 
 ```pawn

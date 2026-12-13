@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRouteTurnCount-es) | [Português](A3D_GetRouteTurnCount-pt-BR) | [Русский](A3D_GetRouteTurnCount-ru)
+
 Number of turns of a route.
 
 ```pawn

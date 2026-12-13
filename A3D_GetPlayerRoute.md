@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPlayerRoute-es) | [Português](A3D_GetPlayerRoute-pt-BR) | [Русский](A3D_GetPlayerRoute-ru)
+
 The route shown to a player.
 
 ```pawn

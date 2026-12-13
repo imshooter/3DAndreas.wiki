@@ -1,3 +1,5 @@
+**English** | [Español](A3D_AttachDynamicObject-es) | [Português](A3D_AttachDynamicObject-pt-BR) | [Русский](A3D_AttachDynamicObject-ru)
+
 Show a moving physics object with a streamer object instead of a global object.
 
 The global object is destroyed, and the component moves the streamer object from then on.

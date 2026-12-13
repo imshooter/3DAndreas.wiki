@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPlayersInSphere-es) | [Português](A3D_GetPlayersInSphere-pt-BR) | [Русский](A3D_GetPlayersInSphere-ru)
+
 Find the players within a distance of a point, nearest first.
 
 Players who are not spawned, are dead or spectate are left out.

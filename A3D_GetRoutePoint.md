@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRoutePoint-es) | [Português](A3D_GetRoutePoint-pt-BR) | [Русский](A3D_GetRoutePoint-ru)
+
 Read a point of a route.
 
 ```pawn

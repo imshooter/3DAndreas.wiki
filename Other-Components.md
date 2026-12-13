@@ -1,3 +1,5 @@
+**English** | [Español](Other-Components-es) | [Português](Other-Components-pt-BR) | [Русский](Other-Components-ru)
+
 Other open.mp components can use the map and the bodies of 3DAndreas in C++, through `include/3DAndreas.hpp`. A damage component can check for walls between a shooter and a target, an anticheat can tell whether a player stands inside the map, or an NPC component can find the ground under a point, without going through Pawn.
 
 ```cpp

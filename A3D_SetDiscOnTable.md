@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetDiscOnTable-es) | [Português](A3D_SetDiscOnTable-pt-BR) | [Русский](A3D_SetDiscOnTable-ru)
+
 Put a disc back on the table or take it off. A run takes off the discs that fall in a pocket.
 
 ```pawn

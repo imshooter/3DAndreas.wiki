@@ -1,3 +1,5 @@
+**English** | [Español](A3D_AddDiscWall-es) | [Português](A3D_AddDiscWall-pt-BR) | [Русский](A3D_AddDiscWall-ru)
+
 Add a wall from one point to another. Discs bounce off both of its sides and off its ends.
 
 ```pawn

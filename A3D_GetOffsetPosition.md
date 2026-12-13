@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetOffsetPosition-es) | [Português](A3D_GetOffsetPosition-pt-BR) | [Русский](A3D_GetOffsetPosition-ru)
+
 Find where a point given relative to an object lies in the world, such as a spot on a table or the end of a ramp.
 
 The offset follows the axes of the object, which turn with it.

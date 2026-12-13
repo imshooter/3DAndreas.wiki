@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateStaticObject-es) | [Português](A3D_CreateStaticObject-pt-BR) | [Русский](A3D_CreateStaticObject-ru)
+
 Create a physics object that never moves, shaped like the collision of a model.
 
 Nothing is shown. Use it under an object created by the script.

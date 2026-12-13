@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetLookRotation-es) | [Português](A3D_GetLookRotation-pt-BR) | [Русский](A3D_GetLookRotation-ru)
+
 Find the rotation that turns the front of an object, its Y axis, to a point, such as a camera or a turret.
 
 ```pawn

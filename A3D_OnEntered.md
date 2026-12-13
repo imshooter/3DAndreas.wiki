@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnEntered-es) | [Português](A3D_OnEntered-pt-BR) | [Русский](A3D_OnEntered-ru)
+
 A moving physics object entered a zone.
 
 ```pawn

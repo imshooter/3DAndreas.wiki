@@ -1,3 +1,5 @@
+**English** | [Español](Hit-Types-es) | [Português](Hit-Types-pt-BR) | [Русский](Hit-Types-ru)
+
 Every native that finds something gives its kind in an `A3D_HIT` and its id in `hitid`. The callback [A3D_OnCollided](A3D_OnCollided) gives them for what a moving object hit.
 
 | Type | Value | `hitid` | `material` |

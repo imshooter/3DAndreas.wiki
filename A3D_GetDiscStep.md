@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetDiscStep-es) | [Português](A3D_GetDiscStep-pt-BR) | [Русский](A3D_GetDiscStep-ru)
+
 A step of the last run.
 
 ```pawn

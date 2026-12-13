@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnStopped-es) | [Português](A3D_OnStopped-pt-BR) | [Русский](A3D_OnStopped-ru)
+
 A moving physics object came to rest, or fell below `3dandreas.floor` and was stopped there.
 
 ```pawn

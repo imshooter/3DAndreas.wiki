@@ -1,3 +1,5 @@
+**English** | [Español](A3D_DestroyObject-es) | [Português](A3D_DestroyObject-pt-BR) | [Русский](A3D_DestroyObject-ru)
+
 Destroy a physics object, a static object or a zone, and the global object that shows it.
 
 Physics objects resting on it wake up and fall.

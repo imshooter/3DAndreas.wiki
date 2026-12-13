@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetMoveAngle-es) | [Português](A3D_GetMoveAngle-pt-BR) | [Русский](A3D_GetMoveAngle-ru)
+
 The direction a moving physics object travels on the ground, as a facing angle.
 
 ```pawn

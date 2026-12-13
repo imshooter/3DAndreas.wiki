@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRotation-es) | [Português](A3D_GetRotation-pt-BR) | [Русский](A3D_GetRotation-ru)
+
 The rotation of a physics object, as an object rotation.
 
 ```pawn

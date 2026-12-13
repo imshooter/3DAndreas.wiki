@@ -1,3 +1,5 @@
+**English** | [Español](Model-Settings-es) | [Português](Model-Settings-pt-BR) | [Русский](Model-Settings-ru)
+
 `scriptfiles/3dandreas/models.json` describes models as [A3D_CreateObject](A3D_CreateObject) makes them. A model listed there moves with the shape the file gives it and starts with its mass, friction, bounce, damping, rolling friction, buoyancy and sync error. A model left out keeps the collision of the game, and its mass, friction and bounce are [estimated](#models-the-file-leaves-out) from the model itself.
 
 The file gives a shape to models the game leaves without one, such as balls and weapons, gives real values where the estimate falls short, and lets one file hold what each script would otherwise set on every object it creates.

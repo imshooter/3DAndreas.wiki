@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsValidObject-es) | [Português](A3D_IsValidObject-pt-BR) | [Русский](A3D_IsValidObject-ru)
+
 Whether a physics object, a static object or a zone exists.
 
 ```pawn

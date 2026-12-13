@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnMoved-es) | [Português](A3D_OnMoved-pt-BR) | [Русский](A3D_OnMoved-ru)
+
 A static object or zone reached the end of the move `A3D_MoveObject` gave it.
 
 ```pawn

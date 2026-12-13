@@ -1,3 +1,5 @@
+**English** | [Español](A3D_QuaternionToEuler-es) | [Português](A3D_QuaternionToEuler-pt-BR) | [Русский](A3D_QuaternionToEuler-ru)
+
 Turn a quaternion, such as one from `GetVehicleRotationQuat`, into the rotation of an object.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetNearestPathPoint-es) | [Português](A3D_GetNearestPathPoint-pt-BR) | [Русский](A3D_GetNearestPathPoint-ru)
+
 Find the nearest point of a path a route can use, and the direction of the path there.
 
 On a one way street the angle points the way the traffic goes, which places a vehicle on the road facing the right way.

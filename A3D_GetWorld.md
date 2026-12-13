@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetWorld-es) | [Português](A3D_GetWorld-pt-BR) | [Русский](A3D_GetWorld-ru)
+
 The virtual world of a physics object.
 
 ```pawn

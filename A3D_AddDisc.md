@@ -1,3 +1,5 @@
+**English** | [Español](A3D_AddDisc-es) | [Português](A3D_AddDisc-pt-BR) | [Русский](A3D_AddDisc-ru)
+
 Add a disc on the table.
 
 ```pawn

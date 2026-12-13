@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetNearestWalkPoint-es) | [Português](A3D_GetNearestWalkPoint-pt-BR) | [Русский](A3D_GetNearestWalkPoint-ru)
+
 Find the nearest point of the navigation mesh, where a pedestrian can stand.
 
 ```pawn

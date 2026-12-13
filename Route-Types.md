@@ -1,3 +1,5 @@
+**English** | [Español](Route-Types-es) | [Português](Route-Types-pt-BR) | [Русский](Route-Types-ru)
+
 The `type` of [A3D_FindRoute](A3D_FindRoute) and the other route natives is an `A3D_ROUTE`, which tells which paths a route uses and how it weighs them.
 
 | Type | Value | Paths | One way streets | Best route |

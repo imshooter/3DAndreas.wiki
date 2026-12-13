@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetModelBoundingBox-es) | [Português](A3D_GetModelBoundingBox-pt-BR) | [Русский](A3D_GetModelBoundingBox-ru)
+
 Find the box that holds a model, around its position.
 
 Models without collision, such as plants, still have the box the game gives them.

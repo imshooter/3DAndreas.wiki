@@ -1,3 +1,5 @@
+**English** | [Español](World-Queries-es) | [Português](World-Queries-pt-BR) | [Русский](World-Queries-ru)
+
 Queries ask the world a question and answer at once, inside the native. They see the same bodies the simulation does: the map, physics objects, static objects, players on foot, vehicles and actors.
 
 | Question | Natives |

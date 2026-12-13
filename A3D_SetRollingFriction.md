@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetRollingFriction-es) | [Português](A3D_SetRollingFriction-pt-BR) | [Русский](A3D_SetRollingFriction-ru)
+
 Slow a moving physics object down by a constant amount, as a ball rolling on cloth.
 
 Only the speed along the ground is reduced. It adds to the friction and the damping.

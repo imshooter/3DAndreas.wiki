@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RayCast-es) | [Português](A3D_RayCast-pt-BR) | [Русский](A3D_RayCast-ru)
+
 Find the first thing a segment between two points hits.
 
 The map is hit from both sides of its surfaces, since the collision of the game is one sided. Zones are never hit, players only on foot, and a segment that starts inside a box, a sphere, a player or a vehicle leaves it unseen.

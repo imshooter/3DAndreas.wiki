@@ -1,3 +1,5 @@
+**English** | [Español](A3D_AddDiscPocket-es) | [Português](A3D_AddDiscPocket-pt-BR) | [Русский](A3D_AddDiscPocket-ru)
+
 Add a pocket. A disc whose edge comes within `radius` of its centre falls in and leaves the table.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateStaticBox-es) | [Português](A3D_CreateStaticBox-pt-BR) | [Русский](A3D_CreateStaticBox-ru)
+
 Create an invisible box that never moves, such as a wall or a floor.
 
 ```pawn

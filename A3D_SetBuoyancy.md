@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetBuoyancy-es) | [Português](A3D_SetBuoyancy-pt-BR) | [Русский](A3D_SetBuoyancy-ru)
+
 Make a moving physics object float in the water of the map.
 
 Without it, objects sink like stones. An object floats with `1.0 / buoyancy` of its volume under the surface: `2.0` floats half under, `1.0` stays at any depth, and less sinks slowly. While it touches the water it loses `drag` of its speed each second, so it settles and rests. `A3D_GetModelPhysics` gives the buoyancy the game uses for a model.

@@ -1,3 +1,5 @@
+**English** | [Español](Functions-es) | [Português](Functions-pt-BR) | [Русский](Functions-ru)
+
 Every native, stock and callback of `3DAndreas.inc`, by subject.
 
 ## Creating objects

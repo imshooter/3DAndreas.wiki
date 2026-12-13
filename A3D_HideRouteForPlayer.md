@@ -1,3 +1,5 @@
+**English** | [Español](A3D_HideRouteForPlayer-es) | [Português](A3D_HideRouteForPlayer-pt-BR) | [Русский](A3D_HideRouteForPlayer-ru)
+
 Hide the route shown to a player.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_FindRoute-es) | [Português](A3D_FindRoute-pt-BR) | [Русский](A3D_FindRoute-ru)
+
 Find the best route between two points along the paths of the game.
 
 Each end goes to the nearest point of a path the route can use, within `reach`. Height counts twice, so a road on a bridge overhead is farther than a road beside. When the nearest paths do not connect, the ends go to the nearest paths of the main network instead. The route keeps its points and its turns until `A3D_DestroyRoute`, or until the script unloads.

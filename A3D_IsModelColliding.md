@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsModelColliding-es) | [Português](A3D_IsModelColliding-pt-BR) | [Русский](A3D_IsModelColliding-ru)
+
 Whether a model would touch anything at a position.
 
 Stops at the first thing found, so it is cheaper than `A3D_OverlapModel`. The model counts as the shape it moves with, like in `A3D_OverlapModel`.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetSyncError-es) | [Português](A3D_SetSyncError-pt-BR) | [Русский](A3D_SetSyncError-ru)
+
 Set how far the object players see may stray from the body before a new move is sent.
 
 It bounds the rotation too: the object may turn away from the body by the angle that moves its far end by that distance. Small objects that must look exact, such as pool balls, need a small value. Every update sent costs a packet for each player who sees the object.

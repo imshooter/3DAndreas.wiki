@@ -1,3 +1,5 @@
+**English** | [Español](Coming-from-ColAndreas-es) | [Português](Coming-from-ColAndreas-pt-BR) | [Русский](Coming-from-ColAndreas-ru)
+
 3DAndreas answers the questions ColAndreas answers, faster and with less memory, and adds physics, water, surfaces, players, vehicles and actors. See [Performance](Performance) for the numbers. No code of ColAndreas is used. The component only reads its database as a fallback.
 
 ## What changes
@@ -8,7 +10,7 @@
 - **Building removal.** `CA_RemoveBuilding` works before `CA_Init` only and for every world. [A3D_RemoveBuilding](A3D_RemoveBuilding) works at any time, for every world or for one, and can be undone.
 - **Players, vehicles and actors.** ColAndreas does not see them. 3DAndreas does, unless the flags of a query leave them out.
 - **Quaternions.** `CA_EulerToQuat` writes `w` last. [A3D_EulerToQuaternion](A3D_EulerToQuaternion) writes it first, as `GetVehicleRotationQuat` does.
-- **Models.** The database holds the models of the game and those SA-MP adds. Models added by the server are not in it, and there is no `CA_LoadFromDff`.
+- **Models.** The database holds the models of the game and those SA-MP adds. Models added by the server are not in it: the component reads each one from its .dff file the first time a native asks for it, so there is no `CA_LoadFromDff`.
 
 Heights match. With water stopping the rays, 113 of 120 vertical rays across the map give the same height as ColAndreas and the other 7 lie within 5 mm.
 
@@ -36,7 +38,7 @@ Heights match. With water stopping the rays, 113 of 120 vertical rays across the
 | `CA_IsValidObject` | [A3D_IsValidObject](A3D_IsValidObject) |
 | `CA_SetObjectPos`, `CA_SetObjectRot` | [A3D_SetPosition](A3D_SetPosition), [A3D_SetRotation](A3D_SetRotation) |
 | `CA_CreateObject_DC` and the other `_DC` stocks | `CreateDynamicObject` and [A3D_CreateStaticObject](A3D_CreateStaticObject) at the same place. |
-| `CA_LoadFromDff` | None. |
+| `CA_LoadFromDff` | Nothing to call. Custom models are read from their .dff files. |
 | `CA_FindZ_For2DCoord` | [A3D_FindGround](A3D_FindGround) from `700.0` with a `depth` of `1700.0`. |
 | `CA_IsPlayerOnSurface` | [A3D_FindGround](A3D_FindGround) under the player, compared with their height. |
 | `CA_IsPlayerInWater` | [A3D_IsPointInWater](A3D_IsPointInWater) at the position of the player. |

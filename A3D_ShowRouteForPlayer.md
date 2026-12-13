@@ -1,3 +1,5 @@
+**English** | [Español](A3D_ShowRouteForPlayer-es) | [Português](A3D_ShowRouteForPlayer-pt-BR) | [Русский](A3D_ShowRouteForPlayer-ru)
+
 Show a route on the radar and the map of a player as a line, which moves on as they go.
 
 The line is made of gang zones sent straight to the client of the player. They are not gang zones of the server, so they take no memory or id there, only room among the 1024 gang zones the client shows. The line from the player to the end is whole when it takes no more than `squares` gang zones as wide as the line. Otherwise half of them draw the route ahead of the player without a gap, and the rest mark the way beyond as dots, down to a dot at the end. Only the gang zones that change are sent as the player goes.

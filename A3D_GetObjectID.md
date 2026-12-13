@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetObjectID-es) | [Português](A3D_GetObjectID-pt-BR) | [Русский](A3D_GetObjectID-ru)
+
 The global object that shows a physics object.
 
 ```pawn

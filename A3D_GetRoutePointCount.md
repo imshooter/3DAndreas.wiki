@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRoutePointCount-es) | [Português](A3D_GetRoutePointCount-pt-BR) | [Русский](A3D_GetRoutePointCount-ru)
+
 Number of points of a route, from its start to its end.
 
 ```pawn

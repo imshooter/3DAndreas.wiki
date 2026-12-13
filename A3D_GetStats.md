@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetStats-es) | [Português](A3D_GetStats-pt-BR) | [Русский](A3D_GetStats-ru)
+
 What the component has done since the server started.
 
 ```pawn

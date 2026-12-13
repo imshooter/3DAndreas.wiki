@@ -1,3 +1,5 @@
+**English** | [Español](A3D_DestroyDiscTable-es) | [Português](A3D_DestroyDiscTable-pt-BR) | [Русский](A3D_DestroyDiscTable-ru)
+
 Destroy a table of discs with its walls, pockets, discs and steps.
 
 ```pawn

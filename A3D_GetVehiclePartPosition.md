@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetVehiclePartPosition-es) | [Português](A3D_GetVehiclePartPosition-pt-BR) | [Русский](A3D_GetVehiclePartPosition-ru)
+
 Find where a part of a vehicle lies in the world, such as the boot for a player to open it or the petrol cap to refuel.
 
 Parts come from the size of the model and the places the game gives for its seats, wheels and petrol cap. Bumpers lie at the ends of the box at the height the game gives them, doors on its sides at the height of the seats, and the driver sits on the left.

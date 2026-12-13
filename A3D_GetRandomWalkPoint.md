@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRandomWalkPoint-es) | [Português](A3D_GetRandomWalkPoint-pt-BR) | [Русский](A3D_GetRandomWalkPoint-ru)
+
 Find a random point of the navigation mesh within a radius, which can be walked to from the centre, such as where an actor wanders next.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetActorsOnScreen-es) | [Português](A3D_GetActorsOnScreen-pt-BR) | [Русский](A3D_GetActorsOnScreen-ru)
+
 Find the actors on the screen of a player, nearest first, in the same virtual world.
 
 ```pawn

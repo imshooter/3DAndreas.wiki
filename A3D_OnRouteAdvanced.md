@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnRouteAdvanced-es) | [Português](A3D_OnRouteAdvanced-pt-BR) | [Русский](A3D_OnRouteAdvanced-ru)
+
 A player moved along the route shown to them: the next turn or the distance to it changed.
 
 It comes at most five times a second, when the next turn changes or the distance to it passes a multiple of ten metres, and not while the player is away from the route. It suits a text that tells the next turn without a timer.

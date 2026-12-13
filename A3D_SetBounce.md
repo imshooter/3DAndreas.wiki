@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetBounce-es) | [Português](A3D_SetBounce-pt-BR) | [Русский](A3D_SetBounce-ru)
+
 Set how much a physics object bounces.
 
 Two objects that touch bounce by the product of their bounces, and the map counts as `1.0`. A static object with no bounce, such as the cloth of a table, stops every bounce on it.

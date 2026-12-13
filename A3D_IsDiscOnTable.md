@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsDiscOnTable-es) | [Português](A3D_IsDiscOnTable-pt-BR) | [Русский](A3D_IsDiscOnTable-ru)
+
 Whether a disc is on the table.
 
 ```pawn

@@ -1,6 +1,8 @@
+**English** | [Español](Installation-es) | [Português](Installation-pt-BR) | [Русский](Installation-ru)
+
 ## Requirements
 
-- An open.mp server for Windows. 3DAndreas was tested with open.mp 1.6.7, and only a Windows build is available for now.
+- An open.mp server for Windows or Linux. 3DAndreas was tested with open.mp 1.6.7 on Windows, Ubuntu 20.04, Debian 12 and Ubuntu 24.04. The Linux build needs glibc 2.27 or later.
 - No plugin. The streamer plugin is needed only to show physics objects with streamer objects.
 
 ## Files
@@ -9,7 +11,7 @@ Download the latest release from [Releases](https://github.com/imshooter/3DAndre
 
 | File | Purpose |
 | --- | --- |
-| `components/3DAndreas.dll` | The component. open.mp loads every component of the folder. |
+| `components/3DAndreas.dll` or `components/3DAndreas.so` | The component, for Windows or Linux. open.mp loads every component of the folder. |
 | `qawno/include/3DAndreas.inc` | The include for scripts. |
 | `scriptfiles/3dandreas/world.db` | The [map database](Map-Database). |
 | `scriptfiles/3dandreas/models.json` | The [model settings](Model-Settings): shapes and values of 203 models. |
@@ -45,7 +47,7 @@ Two warnings may come instead:
 
 ## Updating
 
-Replace the DLL and the include, then recompile the scripts to use what is new. A script compiled with an older include keeps working as long as the natives it calls kept their arguments. An argument added at the end of a native takes its default in scripts compiled before it.
+Replace the component and the include, then recompile the scripts to use what is new. A script compiled with an older include keeps working as long as the natives it calls kept their arguments. An argument added at the end of a native takes its default in scripts compiled before it.
 
 ## Next
 

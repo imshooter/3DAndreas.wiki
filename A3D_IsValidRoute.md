@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsValidRoute-es) | [Português](A3D_IsValidRoute-pt-BR) | [Русский](A3D_IsValidRoute-ru)
+
 Whether a route exists.
 
 ```pawn

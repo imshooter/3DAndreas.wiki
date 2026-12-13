@@ -1,3 +1,5 @@
+**English** | [Español](A3D_FindRandomPoint-es) | [Português](A3D_FindRandomPoint-pt-BR) | [Русский](A3D_FindRandomPoint-ru)
+
 Find a random spot on the ground around a point where something fits, such as a spawn or a dropped item.
 
 The spot lies on ground that faces up within 45 degrees, out of the water, with room for a sphere of `clearance` resting on it, free of the map and of every kind of body.

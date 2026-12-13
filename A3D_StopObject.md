@@ -1,3 +1,5 @@
+**English** | [Español](A3D_StopObject-es) | [Português](A3D_StopObject-pt-BR) | [Русский](A3D_StopObject-ru)
+
 End the move `A3D_MoveObject` gave a static object or zone, where it is now.
 
 ```pawn

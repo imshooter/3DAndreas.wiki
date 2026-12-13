@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetFriction-es) | [Português](A3D_SetFriction-pt-BR) | [Русский](A3D_SetFriction-ru)
+
 Set how much a physics object grips what it touches.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](Physics-Objects-es) | [Português](Physics-Objects-pt-BR) | [Русский](Physics-Objects-ru)
+
 A physics object is a body the component simulates. Scripts create three kinds:
 
 | Kind | Created with | Moves | Players see |

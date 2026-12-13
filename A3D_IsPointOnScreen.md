@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsPointOnScreen-es) | [Português](A3D_IsPointOnScreen-pt-BR) | [Русский](A3D_IsPointOnScreen-ru)
+
 Whether a point shows on the screen of a player.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](Routes-es) | [Português](Routes-pt-BR) | [Русский](Routes-ru)
+
 3DAndreas finds routes on the paths of the game: the roads vehicles drive, the lanes for boats and the paths pedestrians walk, which the [map database](Map-Database) holds since version 0.7.0. A route is found inside the native that asks for it, in some tens of microseconds, with no thread and no callback.
 
 ![Fastest routes across San Andreas](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/routes/routes.png)

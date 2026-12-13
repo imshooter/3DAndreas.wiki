@@ -1,3 +1,5 @@
+**English** | [Español](A3D_ApplyImpulse-es) | [Português](A3D_ApplyImpulse-pt-BR) | [Русский](A3D_ApplyImpulse-ru)
+
 Push a moving physics object through its centre of mass.
 
 ```pawn

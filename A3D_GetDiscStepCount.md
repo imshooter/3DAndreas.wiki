@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetDiscStepCount-es) | [Português](A3D_GetDiscStepCount-pt-BR) | [Русский](A3D_GetDiscStepCount-ru)
+
 The number of steps of the last run.
 
 ```pawn

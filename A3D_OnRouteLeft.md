@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnRouteLeft-es) | [Português](A3D_OnRouteLeft-pt-BR) | [Русский](A3D_OnRouteLeft-ru)
+
 A player strayed from the route shown to them.
 
 A player strays when they are 30 metres farther from the route than the nearest they have been to it, so a route shown to a player who is away from it, as in a car park beside the road, waits until they move off. It is not called again until they come back within 15 metres of that distance.

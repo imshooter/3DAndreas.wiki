@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRoutePoints-es) | [Português](A3D_GetRoutePoints-pt-BR) | [Русский](A3D_GetRoutePoints-ru)
+
 Copy points of a route into three arrays.
 
 ```pawn

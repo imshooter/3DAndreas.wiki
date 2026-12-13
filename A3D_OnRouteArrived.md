@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnRouteArrived-es) | [Português](A3D_OnRouteArrived-pt-BR) | [Русский](A3D_OnRouteArrived-ru)
+
 A player reached the end of the route shown to them. The route stays on the map until it is hidden or destroyed.
 
 ```pawn

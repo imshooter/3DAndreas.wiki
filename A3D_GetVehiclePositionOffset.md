@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetVehiclePositionOffset-es) | [Português](A3D_GetVehiclePositionOffset-pt-BR) | [Русский](A3D_GetVehiclePositionOffset-ru)
+
 Find where a point of the world lies relative to a vehicle, such as whether a player stands behind it.
 
 ```pawn

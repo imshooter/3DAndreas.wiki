@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetRouteProgress-es) | [Português](A3D_GetRouteProgress-pt-BR) | [Русский](A3D_GetRouteProgress-ru)
+
 Find where a point is along a route: the distance left, the distance from the route and the next turn.
 
 The point goes to the nearest part of the route, and where the route passes a place twice, to the part nearer where the last call put it. A distance from the route that keeps growing means the player took another way, and a new route from where they are brings them back.

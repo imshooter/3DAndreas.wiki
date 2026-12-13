@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetPlanar-es) | [Português](A3D_SetPlanar-pt-BR) | [Русский](A3D_SetPlanar-ru)
+
 Keep a moving physics object at its height, so it only moves along the ground.
 
 ```pawn

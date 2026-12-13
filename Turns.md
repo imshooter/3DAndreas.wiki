@@ -1,3 +1,5 @@
+**English** | [Español](Turns-es) | [Português](Turns-pt-BR) | [Русский](Turns-ru)
+
 [A3D_GetRouteTurn](A3D_GetRouteTurn) and [A3D_GetRouteProgress](A3D_GetRouteProgress) give the turns of a route as an `A3D_TURN`, by the angle between the road before the junction and the road after it.
 
 | Turn | Value | Angle |

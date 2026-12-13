@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetReflection-es) | [Português](A3D_GetReflection-pt-BR) | [Русский](A3D_GetReflection-ru)
+
 Find the direction something takes after bouncing off a surface, such as a bullet that ricochets.
 
 ```pawn

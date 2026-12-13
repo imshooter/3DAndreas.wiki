@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetModelVisualBox-es) | [Português](A3D_GetModelVisualBox-pt-BR) | [Русский](A3D_GetModelVisualBox-ru)
+
 Find the box that holds a model as the game draws it, around its position.
 
 The box holds what the model file draws rather than the collision, which can reach well past it, and weapons, which have no collision, have one too.

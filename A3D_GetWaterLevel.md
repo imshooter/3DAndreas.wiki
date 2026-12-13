@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetWaterLevel-es) | [Português](A3D_GetWaterLevel-pt-BR) | [Русский](A3D_GetWaterLevel-ru)
+
 Find the height of the water at a point of the map.
 
 Where two pools cover the point, the higher one counts. Past the edges of the map lies the sea at `0.0`, as in the game. The level is that of calm water, without waves.

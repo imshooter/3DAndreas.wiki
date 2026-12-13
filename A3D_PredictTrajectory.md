@@ -1,3 +1,5 @@
+**English** | [Español](A3D_PredictTrajectory-es) | [Português](A3D_PredictTrajectory-pt-BR) | [Русский](A3D_PredictTrajectory-ru)
+
 Follow something thrown, such as a grenade, and find where it first lands.
 
 The path is the curve of the throw under `gravity`, without air resistance. With a `radius`, a sphere of that size is followed and the point is its centre when it touches. Start outside the thrower, or leave `A3D_COLLIDE_PLAYERS` out of `flags`.

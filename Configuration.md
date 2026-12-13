@@ -1,3 +1,5 @@
+**English** | [Español](Configuration-es) | [Português](Configuration-pt-BR) | [Русский](Configuration-ru)
+
 The settings live in `config.json` under `3dandreas`. Every one is optional, and a missing one takes its default. These are the defaults:
 
 ```json

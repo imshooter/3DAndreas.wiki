@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetInterior-es) | [Português](A3D_SetInterior-pt-BR) | [Русский](A3D_SetInterior-ru)
+
 Move a physics object, a static object or a zone to another interior. A streamer object shown with it keeps its own interior.
 
 ```pawn

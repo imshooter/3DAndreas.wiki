@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetCollisions-es) | [Português](A3D_SetCollisions-pt-BR) | [Русский](A3D_SetCollisions-ru)
+
 Choose what a moving physics object collides with.
 
 Zones see it whatever is chosen.

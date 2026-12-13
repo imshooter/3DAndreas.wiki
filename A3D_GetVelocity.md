@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetVelocity-es) | [Português](A3D_GetVelocity-pt-BR) | [Русский](A3D_GetVelocity-ru)
+
 The velocity of a moving physics object.
 
 ```pawn

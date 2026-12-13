@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetModelRestRotation-es) | [Português](A3D_GetModelRestRotation-pt-BR) | [Русский](A3D_GetModelRestRotation-ru)
+
 Find how a model, as the game draws it, rests on level ground when it is laid there with a rotation, such as a gun laid on its side lying along its length.
 
 ```pawn

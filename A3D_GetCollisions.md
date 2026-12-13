@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetCollisions-es) | [Português](A3D_GetCollisions-pt-BR) | [Русский](A3D_GetCollisions-ru)
+
 What a moving physics object collides with.
 
 ```pawn

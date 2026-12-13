@@ -1,3 +1,5 @@
+**English** | [Español](Map-Database-es) | [Português](Map-Database-pt-BR) | [Русский](Map-Database-ru)
+
 The map the component simulates comes from `scriptfiles/3dandreas/world.db`, a database built from the files of the game. The release ships one built from GTA San Andreas and the models SA-MP adds.
 
 ## What it holds

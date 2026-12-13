@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateStaticCylinder-es) | [Português](A3D_CreateStaticCylinder-pt-BR) | [Русский](A3D_CreateStaticCylinder-ru)
+
 Create an invisible upright cylinder that never moves, such as a pillar.
 
 ```pawn

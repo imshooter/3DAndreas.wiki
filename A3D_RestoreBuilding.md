@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RestoreBuilding-es) | [Português](A3D_RestoreBuilding-pt-BR) | [Русский](A3D_RestoreBuilding-ru)
+
 Bring back map objects removed by `A3D_RemoveBuilding`.
 
 Restoring undoes the removals of every script. Restoring for every world undoes every removal of a map object. A map object removed for every world comes back only when it is restored for every world.

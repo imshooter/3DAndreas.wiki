@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetActorsInCone-es) | [Português](A3D_GetActorsInCone-pt-BR) | [Русский](A3D_GetActorsInCone-ru)
+
 Find the actors inside a cone, such as the view of a guard, nearest first.
 
 An actor is measured at the height of the chest.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetExtra-es) | [Português](A3D_GetExtra-pt-BR) | [Русский](A3D_GetExtra-ru)
+
 Read a number kept on a physics object with `A3D_SetExtra`.
 
 ```pawn

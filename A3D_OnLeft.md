@@ -1,3 +1,5 @@
+**English** | [Español](A3D_OnLeft-es) | [Português](A3D_OnLeft-pt-BR) | [Русский](A3D_OnLeft-ru)
+
 A moving physics object left a zone.
 
 ```pawn

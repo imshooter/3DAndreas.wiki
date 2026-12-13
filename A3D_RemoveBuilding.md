@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RemoveBuilding-es) | [Português](A3D_RemoveBuilding-pt-BR) | [Русский](A3D_RemoveBuilding-ru)
+
 Remove the map objects of a model around a point, as `RemoveBuildingForPlayer` does for what players see.
 
 A removal may hold for one virtual world only. Physics objects resting on a removed map object wake up and fall. A removal lasts while the script that made it is loaded. When that script unloads, as a gamemode does on a restart, the map objects no other script removed come back.

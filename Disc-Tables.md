@@ -1,3 +1,5 @@
+**English** | [Español](Disc-Tables-es) | [Português](Disc-Tables-pt-BR) | [Русский](Disc-Tables-ru)
+
 A table of discs works out a shot of pool, a puck on ice or a curling stone in one call. Its discs slide on a flat table of their own, with walls and pockets, and [A3D_RunDiscTable](A3D_RunDiscTable) follows every contact until they all stop. The answer is a list of steps, each a place and a time, and between two steps a disc goes in a straight line at one speed. That is what `MoveObject` draws on the client, so a script sends each disc one move for each piece of its way, and every player sees the same smooth shot whatever their ping.
 
 A table is not part of the physics world. It has no gravity, no height and no map, and its coordinates are its own: a script puts its centre somewhere in the world and adds it to the places of the steps.

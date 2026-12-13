@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsPointInsideMap-es) | [Português](A3D_IsPointInsideMap-pt-BR) | [Русский](A3D_IsPointInsideMap-ru)
+
 Whether a point lies inside the collision of the map, such as a player who fell under the ground or into a closed model.
 
 The surface above the point must be seen from behind and no floor below it seen from above. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.

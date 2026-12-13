@@ -1,3 +1,5 @@
+**English** | [Español](A3D_MoveObject-es) | [Português](A3D_MoveObject-pt-BR) | [Русский](A3D_MoveObject-ru)
+
 Move a static object or zone in a straight line at a speed, as `MoveObject` moves an object, turning it on the way so it reaches the rotation as it arrives.
 
 ```pawn

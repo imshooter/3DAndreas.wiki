@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateDiscTable-es) | [Português](A3D_CreateDiscTable-pt-BR) | [Русский](A3D_CreateDiscTable-ru)
+
 Create a table of discs: circles that slide on a plane and knock each other, the walls and the pockets of the table, as pool balls seen from above, pucks or curling stones.
 
 A table has its own coordinates and is not part of the physics world. A run moves one disc and works out at once every contact until all of them stop, as steps that a script plays back with moves of objects. A moving disc goes in a straight line at one speed until the next step, and every `step` seconds its speed drops by `rolling + damping * speed` times `step`. The discs weigh the same. The table lasts until `A3D_DestroyDiscTable`, or until the script that made it unloads.

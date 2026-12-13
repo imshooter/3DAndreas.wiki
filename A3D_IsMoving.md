@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsMoving-es) | [Português](A3D_IsMoving-pt-BR) | [Русский](A3D_IsMoving-ru)
+
 Whether a moving physics object is awake, or a static object or zone is on the way of `A3D_MoveObject`.
 
 ```pawn

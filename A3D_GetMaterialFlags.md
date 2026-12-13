@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetMaterialFlags-es) | [Português](A3D_GetMaterialFlags-pt-BR) | [Русский](A3D_GetMaterialFlags-ru)
+
 Find what the game says of a surface, such as whether bullets pass through it or it is sand, glass or stairs.
 
 ```pawn

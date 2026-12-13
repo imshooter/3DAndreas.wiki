@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetCollisionSpeed-es) | [Português](A3D_SetCollisionSpeed-pt-BR) | [Русский](A3D_SetCollisionSpeed-ru)
+
 Set the slowest impact of a moving physics object that calls `A3D_OnCollided`.
 
 ```pawn

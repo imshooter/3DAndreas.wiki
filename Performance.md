@@ -1,3 +1,5 @@
+**English** | [Español](Performance-es) | [Português](Performance-pt-BR) | [Русский](Performance-ru)
+
 Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the comparison and the first queries with 3DAndreas 0.8.6, the physics with 0.8.5, the other queries with 0.5.1 and the routes with 0.7.0. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
 
 ## Against ColAndreas and MapAndreas

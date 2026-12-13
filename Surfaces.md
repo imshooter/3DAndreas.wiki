@@ -1,3 +1,5 @@
+**English** | [Español](Surfaces-es) | [Português](Surfaces-pt-BR) | [Русский](Surfaces-ru)
+
 A surface is a line of `surfinfo.dat`, numbered from `0` for `DEFAULT` to `178`. Every face, box and sphere of the map has one, and the natives that hit something give it as `material`. [A3D_GetMaterialName](A3D_GetMaterialName) gives its name and [A3D_GetMaterialFlags](A3D_GetMaterialFlags) its flags.
 
 Players and actors carry `62`, the surface `PED`, and vehicles `63`, the surface `CAR`. Spheres and boxes created by scripts carry `0`, and so does the water. A ColAndreas database has no surfaces, so every hit gives `0`.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetExtra-es) | [Português](A3D_SetExtra-pt-BR) | [Русский](A3D_SetExtra-ru)
+
 Keep a number on a physics object, such as the item it stands for.
 
 ```pawn

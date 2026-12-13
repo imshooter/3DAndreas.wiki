@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetPlayerTarget-es) | [Português](A3D_GetPlayerTarget-pt-BR) | [Русский](A3D_GetPlayerTarget-ru)
+
 Find what a player looks at, from their camera.
 
 Reads the camera the client last sent. The player and the vehicle they are in are never hit.

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetOffsetRotation-es) | [Português](A3D_GetOffsetRotation-pt-BR) | [Русский](A3D_GetOffsetRotation-ru)
+
 Find the rotation in the world of something turned relative to an object, such as an object attached to another.
 
 ```pawn

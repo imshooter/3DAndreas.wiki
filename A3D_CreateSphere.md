@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateSphere-es) | [Português](A3D_CreateSphere-pt-BR) | [Русский](A3D_CreateSphere-ru)
+
 Create a moving physics object shaped like a sphere.
 
 ```pawn

@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetScreenTarget-es) | [Português](A3D_GetScreenTarget-pt-BR) | [Русский](A3D_GetScreenTarget-ru)
+
 Find what a point of the screen of a player shows, such as the place they clicked on a grid of text draws.
 
 The player and the vehicle they are in are never hit.

@@ -1,3 +1,5 @@
+**English** | [Español](Vehicle-Parts-es) | [Português](Vehicle-Parts-pt-BR) | [Русский](Vehicle-Parts-ru)
+
 [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition) finds a part of a vehicle in the world. Each part comes from what the game gives for the model with `GetVehicleModelInfo`: the size of its box, the places of its seats, wheels and petrol cap, and the heights of its bumpers. The offset is then turned with the vehicle, so it follows slopes and rolls.
 
 Offsets are measured from the centre of the model, with X to the right of the vehicle, Y to its front and Z up. The driver sits on the left.

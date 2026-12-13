@@ -1,3 +1,5 @@
+**English** | [Español](A3D_CreateArea-es) | [Português](A3D_CreateArea-pt-BR) | [Русский](A3D_CreateArea-ru)
+
 Create four walls around a rectangle on the ground.
 
 ```pawn

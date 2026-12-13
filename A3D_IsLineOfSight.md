@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsLineOfSight-es) | [Português](A3D_IsLineOfSight-pt-BR) | [Русский](A3D_IsLineOfSight-ru)
+
 Whether nothing stands between two points.
 
 Stops at the first thing found, so it is cheaper than `A3D_RayCast`.

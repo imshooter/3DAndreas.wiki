@@ -1,3 +1,5 @@
+**English** | [Español](A3D_SetGravity-es) | [Português](A3D_SetGravity-pt-BR) | [Русский](A3D_SetGravity-ru)
+
 Set how strongly a moving physics object falls.
 
 ```pawn

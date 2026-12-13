@@ -1,3 +1,5 @@
+**English** | [Español](A3D_GetMaterialName-es) | [Português](A3D_GetMaterialName-pt-BR) | [Русский](A3D_GetMaterialName-ru)
+
 Find the name the game gives a surface, such as `TARMAC` or `GRASS_SHORT_LUSH`.
 
 ```pawn

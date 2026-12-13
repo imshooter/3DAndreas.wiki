@@ -1,3 +1,5 @@
+**English** | [Español](A3D_RemoveExtra-es) | [Português](A3D_RemoveExtra-pt-BR) | [Русский](A3D_RemoveExtra-ru)
+
 Forget a number kept on a physics object: a key goes, and a slot from `0` to `7` goes back to `0`.
 
 ```pawn

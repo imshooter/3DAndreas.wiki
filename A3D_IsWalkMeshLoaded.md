@@ -1,3 +1,5 @@
+**English** | [Español](A3D_IsWalkMeshLoaded-es) | [Português](A3D_IsWalkMeshLoaded-pt-BR) | [Русский](A3D_IsWalkMeshLoaded-ru)
+
 Whether the navigation mesh was read. A call made while the server starts waits for it.
 
 ```pawn
