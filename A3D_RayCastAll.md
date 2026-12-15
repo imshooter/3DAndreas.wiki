@@ -4,6 +4,8 @@ Find everything a segment hits, nearest first.
 
 A model the segment goes through is hit where it enters and where it leaves.
 
+![A ray through a lamp post and a chain fence returns three hits](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastAll.png)
+
 ```pawn
 native A3D_RayCastAll(
     Float:startX,

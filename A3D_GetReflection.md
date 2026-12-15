@@ -2,6 +2,8 @@
 
 Find the direction something takes after bouncing off a surface, such as a bullet that ricochets.
 
+![A direction that meets a fence, the normal of the fence and the direction after the bounce](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetReflection.png)
+
 ```pawn
 native bool:A3D_GetReflection(
     Float:directionX,

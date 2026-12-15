@@ -2,6 +2,8 @@
 
 Протягивает модель — такую, какой её рисует игра, — вдоль отрезка и находит, где она впервые чего-то коснётся: например, предмет, опускаемый, пока не ляжет на стол или землю.
 
+![Ящик, опущенный на сгоревшую машину, останавливается на её крыше](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepModel.png)
+
 ```pawn
 native bool:A3D_SweepModel(
     modelid,

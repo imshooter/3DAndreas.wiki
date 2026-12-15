@@ -4,6 +4,8 @@ Acha tudo o que um segmento acerta, do mais perto para o mais longe.
 
 Um modelo que o segmento atravessa é acertado onde ele entra e onde ele sai.
 
+![Um raio que atravessa um poste e uma cerca de arame devolve três batidas](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastAll.png)
+
 ```pawn
 native A3D_RayCastAll(
     Float:startX,

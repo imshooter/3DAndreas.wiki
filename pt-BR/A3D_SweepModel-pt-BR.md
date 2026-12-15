@@ -2,6 +2,8 @@
 
 Move um modelo, do jeito que o jogo desenha, ao longo de um segmento e acha onde ele encosta em algo primeiro, como um item abaixado até ficar apoiado numa mesa ou no chão.
 
+![Uma caixa baixada sobre um carro queimado para no teto dele](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepModel.png)
+
 ```pawn
 native bool:A3D_SweepModel(
     modelid,

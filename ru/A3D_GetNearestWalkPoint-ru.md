@@ -2,6 +2,8 @@
 
 Находит ближайшую точку навигационной сетки, где может стоять пешеход.
 
+![От точки внутри сгоревшей машины — ближайший пол рядом с ней](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetNearestWalkPoint.png)
+
 ```pawn
 native bool:A3D_GetNearestWalkPoint(
     Float:x,

@@ -4,6 +4,8 @@ Acha o chão embaixo de um ponto.
 
 Olha para baixo a partir do ponto, então embaixo de uma ponte ou dentro de um prédio ele acha o piso de baixo, e não o teto de cima.
 
+![Corte de uma rua sobre a vala do trem no Market: acima da rua o chão é a rua, dentro da vala são os trilhos](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindGround.png)
+
 ```pawn
 native bool:A3D_FindGround(
     Float:x,

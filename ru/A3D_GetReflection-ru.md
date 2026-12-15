@@ -2,6 +2,8 @@
 
 Находит направление, в котором что-то полетит после отскока от поверхности, — например, срикошетившая пуля.
 
+![Направление, падающее на забор, нормаль забора и направление после отскока](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetReflection.png)
+
 ```pawn
 native bool:A3D_GetReflection(
     Float:directionX,

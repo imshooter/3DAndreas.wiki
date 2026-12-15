@@ -4,6 +4,8 @@ Find the ground under a point.
 
 Looks down from the point, so under a bridge or inside a building it finds the floor below and not the roof above.
 
+![A section through a road over the rail trench in Market: above the road the ground is the road, inside the trench it is the rails](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindGround.png)
+
 ```pawn
 native bool:A3D_FindGround(
     Float:x,

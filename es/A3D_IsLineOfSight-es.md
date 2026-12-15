@@ -4,6 +4,8 @@ Si no hay nada entre dos puntos.
 
 Se detiene en lo primero que encuentra, así que es más barata que `A3D_RayCast`.
 
+![Desde un punto, un objetivo al descubierto está a la vista y uno detrás de una valla no](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsLineOfSight.png)
+
 ```pawn
 native bool:A3D_IsLineOfSight(
     Float:x1,

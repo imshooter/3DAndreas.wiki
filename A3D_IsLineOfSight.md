@@ -4,6 +4,8 @@ Whether nothing stands between two points.
 
 Stops at the first thing found, so it is cheaper than `A3D_RayCast`.
 
+![From one point, a target in the open is in sight and one behind a fence is not](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsLineOfSight.png)
+
 ```pawn
 native bool:A3D_IsLineOfSight(
     Float:x1,

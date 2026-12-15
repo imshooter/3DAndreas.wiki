@@ -4,6 +4,8 @@ Whether a point lies inside the collision of the map, such as a player who fell 
 
 The face above the point must be seen from behind, and no floor below it may be seen from its front. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
 
+![A section of the road on Grove Street: a point three metres under it is inside the map and a point above it is not](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsPointInsideMap.png)
+
 ```pawn
 native bool:A3D_IsPointInsideMap(
     Float:x,

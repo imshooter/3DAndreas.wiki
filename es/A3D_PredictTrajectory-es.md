@@ -4,6 +4,8 @@ Sigue algo lanzado, como una granada, y encuentra dónde cae primero.
 
 La trayectoria es la curva del lanzamiento bajo `gravity`, sin resistencia del aire. Con un `radius`, se sigue una esfera de ese tamaño y el punto es su centro cuando toca algo. Empieza fuera del que lanza, o deja `A3D_COLLIDE_PLAYERS` fuera de `flags`.
 
+![La curva de un lanzamiento desde la calle cae en la escalera de una casa](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_PredictTrajectory.png)
+
 ```pawn
 native bool:A3D_PredictTrajectory(
     Float:x,

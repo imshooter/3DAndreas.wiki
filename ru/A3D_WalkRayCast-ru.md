@@ -4,6 +4,8 @@
 
 Путь идёт по земле, вверх и вниз по склонам и лестницам. Если начало вне сетки, путь останавливается в начале.
 
+![Прямую прогулку с улицы останавливает забор](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_WalkRayCast.png)
+
 ```pawn
 native bool:A3D_WalkRayCast(
     Float:fromX,

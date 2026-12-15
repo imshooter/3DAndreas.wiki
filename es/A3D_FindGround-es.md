@@ -4,6 +4,8 @@ Encuentra el suelo bajo un punto.
 
 Mira hacia abajo desde el punto, así que bajo un puente o dentro de un edificio encuentra el piso de abajo y no el techo de arriba.
 
+![Un corte de una calle sobre la trinchera del tren en Market: encima de la calle el suelo es la calle, dentro de la trinchera son las vías](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindGround.png)
+
 ```pawn
 native bool:A3D_FindGround(
     Float:x,

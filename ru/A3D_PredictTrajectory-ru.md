@@ -4,6 +4,8 @@
 
 Траектория — это кривая броска под действием `gravity`, без сопротивления воздуха. С `radius` отслеживается сфера такого размера, а точка — её центр в момент касания. Начинайте за пределами бросающего или уберите `A3D_COLLIDE_PLAYERS` из `flags`.
 
+![Траектория броска с улицы заканчивается на лестнице дома](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_PredictTrajectory.png)
+
 ```pawn
 native bool:A3D_PredictTrajectory(
     Float:x,

@@ -2,6 +2,8 @@
 
 Acha a direção que algo toma depois de quicar numa superfície, como uma bala que ricocheteia.
 
+![Uma direção que chega a uma cerca, a normal da cerca e a direção depois do ricochete](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetReflection.png)
+
 ```pawn
 native bool:A3D_GetReflection(
     Float:directionX,

@@ -4,6 +4,8 @@ Follow something thrown, such as a grenade, and find where it first lands.
 
 The path is the curve of the throw under `gravity`, without air resistance. With a `radius`, a sphere of that size is followed and the point is its centre when it touches. Start outside the thrower, or leave `A3D_COLLIDE_PLAYERS` out of `flags`.
 
+![The curve of a throw from the street lands on the stairs of a house](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_PredictTrajectory.png)
+
 ```pawn
 native bool:A3D_PredictTrajectory(
     Float:x,

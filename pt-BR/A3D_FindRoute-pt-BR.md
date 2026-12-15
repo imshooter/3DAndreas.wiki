@@ -6,6 +6,8 @@ Cada ponta vai para o ponto mais próximo de um caminho que a rota pode usar, de
 
 A `A3D_ROUTE_FASTEST` pega a de menor tempo e a `A3D_ROUTE_SHORTEST`, a de menor distância. A `A3D_ROUTE_ANY_WAY` pega a de menor tempo andando nas ruas de mão única nos dois sentidos, como fazem os serviços de emergência. A `A3D_ROUTE_TRAFFIC` fica nas estradas por onde o trânsito do jogo anda, o que deixa de fora estradas de terra, trilhas e becos. A `A3D_ROUTE_BOAT` fica nas faixas para barcos, e a `A3D_ROUTE_WALK`, nos caminhos para pedestres, ou nas estradas onde eles não existem. Com a malha de navegação, uma caminhada de menos de 500 metros vai pelo caminho mais curto na malha, e uma mais longa anda na malha do início até os caminhos, e dos caminhos até o fim.
 
+![Uma rota a pé de dez pontos em volta das casas da Grove Street](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindRoute.png)
+
 ```pawn
 native Route:A3D_FindRoute(
     Float:fromX,

@@ -2,6 +2,8 @@
 
 Mueve un modelo, tal como lo dibuja el juego, a lo largo de un segmento y encuentra dónde toca algo por primera vez, como un objeto que se baja hasta que queda apoyado en una mesa o en el suelo.
 
+![Una caja bajada sobre un coche quemado se detiene en su techo](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepModel.png)
+
 ```pawn
 native bool:A3D_SweepModel(
     modelid,

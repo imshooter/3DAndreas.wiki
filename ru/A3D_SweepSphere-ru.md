@@ -4,6 +4,8 @@
 
 Как `A3D_RayCast`, но для чего-то с размером: камеры, которая не должна заходить в стены, или места, где остановится брошенный предмет.
 
+![Сфера радиусом полметра, протянутая вдоль улицы, останавливается у дома](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepSphere.png)
+
 ```pawn
 native bool:A3D_SweepSphere(
     Float:radius,

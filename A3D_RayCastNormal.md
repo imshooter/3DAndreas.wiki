@@ -4,6 +4,8 @@ Find the first thing a segment hits, and the direction its surface faces there.
 
 The normal points towards the start of the segment. A flat floor gives `0.0`, `0.0`, `1.0`.
 
+![A ray hits the stairs of a house on Grove Street, with the normal of the step](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastNormal.png)
+
 ```pawn
 native bool:A3D_RayCastNormal(
     Float:startX,

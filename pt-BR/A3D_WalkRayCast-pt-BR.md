@@ -4,6 +4,8 @@ Acha onde uma caminhada em linha reta entre dois pontos é barrada por uma pared
 
 A caminhada segue o chão, subindo e descendo rampas e escadas. Se o início estiver fora da malha, a caminhada para logo no início.
 
+![Uma caminhada em linha reta da rua para numa cerca](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_WalkRayCast.png)
+
 ```pawn
 native bool:A3D_WalkRayCast(
     Float:fromX,

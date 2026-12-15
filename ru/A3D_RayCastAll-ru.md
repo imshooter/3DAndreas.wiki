@@ -4,6 +4,8 @@
 
 В модель, сквозь которую проходит отрезок, есть попадание там, где он входит, и там, где выходит.
 
+![Луч сквозь фонарный столб и сетчатый забор возвращает три попадания](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastAll.png)
+
 ```pawn
 native A3D_RayCastAll(
     Float:startX,

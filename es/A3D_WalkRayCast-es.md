@@ -4,6 +4,8 @@ Encuentra dónde detiene una pared, un edificio, un borde o el agua una caminata
 
 La caminata sigue el suelo, subiendo y bajando pendientes y escaleras. Si el inicio está fuera de la malla, se detiene donde empieza.
 
+![Una caminata en línea recta desde la calle se detiene en una valla](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_WalkRayCast.png)
+
 ```pawn
 native bool:A3D_WalkRayCast(
     Float:fromX,

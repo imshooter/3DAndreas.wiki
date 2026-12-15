@@ -4,6 +4,8 @@ Encuentra lo primero que toca un segmento y la dirección hacia la que mira su s
 
 La normal apunta hacia el inicio del segmento. Un suelo plano da `0.0`, `0.0`, `1.0`.
 
+![Un rayo toca la escalera de una casa de Grove Street, con la normal del escalón](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastNormal.png)
+
 ```pawn
 native bool:A3D_RayCastNormal(
     Float:startX,

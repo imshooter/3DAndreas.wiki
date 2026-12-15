@@ -2,6 +2,8 @@
 
 Acha o ponto mais próximo da malha de navegação, onde um pedestre pode ficar em pé.
 
+![De um ponto dentro de um carro queimado, o chão mais próximo ao lado dele](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetNearestWalkPoint.png)
+
 ```pawn
 native bool:A3D_GetNearestWalkPoint(
     Float:x,

@@ -2,6 +2,8 @@
 
 Encuentra el punto más cercano de la malla de navegación, donde puede estar de pie un peatón.
 
+![Desde un punto dentro de un coche quemado, el suelo más cercano a su lado](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetNearestWalkPoint.png)
+
 ```pawn
 native bool:A3D_GetNearestWalkPoint(
     Float:x,

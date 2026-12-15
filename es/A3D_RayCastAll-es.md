@@ -4,6 +4,8 @@ Encuentra todo lo que toca un segmento, primero lo más cercano.
 
 Un modelo que el segmento atraviesa se toca donde entra y donde sale.
 
+![Un rayo que atraviesa una farola y una valla de alambre devuelve tres impactos](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastAll.png)
+
 ```pawn
 native A3D_RayCastAll(
     Float:startX,

@@ -4,6 +4,8 @@
 
 Смотрит вниз от точки, поэтому под мостом или внутри здания находит пол внизу, а не крышу сверху.
 
+![Разрез улицы над железнодорожной выемкой в районе Маркет: над улицей земля — это улица, внутри выемки — рельсы](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindGround.png)
+
 ```pawn
 native bool:A3D_FindGround(
     Float:x,

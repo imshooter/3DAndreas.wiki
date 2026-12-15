@@ -4,6 +4,8 @@ Acha a primeira coisa que um segmento entre dois pontos acerta.
 
 As superfícies do mapa são acertadas pelos dois lados, já que no jogo cada face da colisão só é sólida de um lado. Zonas nunca são acertadas, jogadores só a pé, e um segmento que começa dentro de uma caixa, uma esfera, um jogador ou um veículo sai dele sem acertá-lo.
 
+![Um raio do meio da Grove Street para numa cerca de madeira](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCast.png)
+
 ```pawn
 native bool:A3D_RayCast(
     Float:startX,

@@ -4,6 +4,8 @@
 
 Нормаль направлена к началу отрезка. Ровный пол даёт `0.0`, `0.0`, `1.0`.
 
+![Луч попадает в лестницу дома на Гроув-стрит, с нормалью ступени](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastNormal.png)
+
 ```pawn
 native bool:A3D_RayCastNormal(
     Float:startX,

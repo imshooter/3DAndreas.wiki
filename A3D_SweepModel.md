@@ -2,6 +2,8 @@
 
 Move a model, as the game draws it, along a segment and find where it first touches something, such as an item lowered until it rests on a table or the ground.
 
+![A crate lowered over a wreck stops on its roof](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepModel.png)
+
 ```pawn
 native bool:A3D_SweepModel(
     modelid,

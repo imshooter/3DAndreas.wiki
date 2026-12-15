@@ -4,6 +4,8 @@ Move uma esfera ao longo de um segmento e acha onde ela encosta em algo primeiro
 
 Como a `A3D_RayCast`, mas para algo com tamanho: uma câmera que não pode entrar nas paredes, ou o lugar onde um objeto arremessado pararia.
 
+![Uma esfera de meio metro varrida pela rua para encostada numa casa](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepSphere.png)
+
 ```pawn
 native bool:A3D_SweepSphere(
     Float:radius,

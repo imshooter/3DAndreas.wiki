@@ -4,6 +4,8 @@ Se um ponto está dentro da colisão do mapa, como um jogador que caiu embaixo d
 
 A face acima do ponto precisa ser vista pelo lado de trás, e nenhum piso abaixo dele pode ser visto pelo lado da frente. Assim, um ponto embaixo de uma ponte, de um teto ou do piso de um interior colocado no céu está ao ar livre. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro.
 
+![Corte da rua na Grove Street: um ponto três metros abaixo está dentro do mapa e um ponto acima não](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsPointInsideMap.png)
+
 ```pawn
 native bool:A3D_IsPointInsideMap(
     Float:x,

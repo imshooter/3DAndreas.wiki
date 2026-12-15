@@ -4,6 +4,8 @@ Find the first thing a segment between two points hits.
 
 Surfaces of the map are hit from both sides, although each face of the game's collision is solid from one side only. Zones are never hit, players only on foot, and a segment that starts inside a box, a sphere, a player or a vehicle leaves it unseen.
 
+![A ray from the middle of Grove Street stops on a wooden fence](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCast.png)
+
 ```pawn
 native bool:A3D_RayCast(
     Float:startX,

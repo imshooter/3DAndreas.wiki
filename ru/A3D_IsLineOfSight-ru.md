@@ -4,6 +4,8 @@
 
 Останавливается на первом найденном, поэтому дешевле `A3D_RayCast`.
 
+![Из одной точки цель на открытом месте видна, а цель за забором нет](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsLineOfSight.png)
+
 ```pawn
 native bool:A3D_IsLineOfSight(
     Float:x1,

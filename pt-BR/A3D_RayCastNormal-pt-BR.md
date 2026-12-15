@@ -4,6 +4,8 @@ Acha a primeira coisa que um segmento acerta e a direção para onde a superfíc
 
 A normal aponta para o início do segmento. Um piso plano dá `0.0`, `0.0`, `1.0`.
 
+![Um raio bate na escada de uma casa da Grove Street, com a normal do degrau](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCastNormal.png)
+
 ```pawn
 native bool:A3D_RayCastNormal(
     Float:startX,

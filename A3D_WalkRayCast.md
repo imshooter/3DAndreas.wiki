@@ -4,6 +4,8 @@ Find where a straight walk between two points is stopped by a wall, a building, 
 
 The walk follows the ground, up and down slopes and stairs. A start off the mesh stops it where it starts.
 
+![A straight walk from the street is stopped by a fence](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_WalkRayCast.png)
+
 ```pawn
 native bool:A3D_WalkRayCast(
     Float:fromX,

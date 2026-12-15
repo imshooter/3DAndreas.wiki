@@ -4,6 +4,8 @@ Mueve una esfera a lo largo de un segmento y encuentra dónde toca algo por prim
 
 Como `A3D_RayCast`, pero para algo con tamaño: una cámara que no debe entrar en las paredes, o el lugar donde se detendría un objeto lanzado.
 
+![Una esfera de medio metro barrida por la calle se detiene contra una casa](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepSphere.png)
+
 ```pawn
 native bool:A3D_SweepSphere(
     Float:radius,

@@ -4,6 +4,8 @@ Acompanha algo arremessado, como uma granada, e acha onde ele cai primeiro.
 
 A trajetória é a curva do arremesso sob `gravity`, sem resistência do ar. Com um `radius`, é seguida uma esfera desse tamanho, e o ponto é o centro dela quando encosta em algo. Comece fora de quem arremessa, ou deixe `A3D_COLLIDE_PLAYERS` de fora de `flags`.
 
+![A curva de um arremesso da rua cai na escada de uma casa](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_PredictTrajectory.png)
+
 ```pawn
 native bool:A3D_PredictTrajectory(
     Float:x,

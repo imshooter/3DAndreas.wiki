@@ -6,6 +6,8 @@ Cada extremo va al punto más cercano de un camino que la ruta puede usar, dentr
 
 `A3D_ROUTE_FASTEST` toma la de menos tiempo y `A3D_ROUTE_SHORTEST`, la de menos distancia. `A3D_ROUTE_ANY_WAY` toma la de menos tiempo recorriendo las calles de sentido único en ambos sentidos, como hacen los servicios de emergencia. `A3D_ROUTE_TRAFFIC` se queda en las carreteras por las que va el tráfico del juego, lo que deja fuera caminos de tierra, pistas y callejones. `A3D_ROUTE_BOAT` se queda en los carriles para barcos, y `A3D_ROUTE_WALK`, en los caminos para peatones, o en las carreteras donde no los hay. Con la malla de navegación, una caminata de menos de 500 metros va por el camino más corto sobre la malla, y una más larga camina sobre la malla desde su inicio hasta los caminos, y desde los caminos hasta su final.
 
+![Una ruta a pie de diez puntos alrededor de las casas de Grove Street](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindRoute.png)
+
 ```pawn
 native Route:A3D_FindRoute(
     Float:fromX,

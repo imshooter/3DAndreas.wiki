@@ -2,6 +2,8 @@
 
 Find the nearest point of the navigation mesh, where a pedestrian can stand.
 
+![From a point inside a wreck, the nearest floor beside it](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetNearestWalkPoint.png)
+
 ```pawn
 native bool:A3D_GetNearestWalkPoint(
     Float:x,

@@ -6,6 +6,8 @@ Each end goes to the nearest point of a path the route can use, within `reach`. 
 
 `A3D_ROUTE_FASTEST` takes the least time and `A3D_ROUTE_SHORTEST` the least distance. `A3D_ROUTE_ANY_WAY` takes the least time driving one way streets both ways, as the emergency services do. `A3D_ROUTE_TRAFFIC` keeps to the roads the traffic of the game drives, which leaves out dirt roads, tracks and alleys. `A3D_ROUTE_BOAT` keeps to the lanes for boats, and `A3D_ROUTE_WALK` to the paths of pedestrians, or the roads where there are none. With the navigation mesh, a walk shorter than 500 metres goes the shortest way on the mesh, and a longer one walks on the mesh from its start to the paths and from the paths to its end.
 
+![A walking route of ten points around the houses of Grove Street](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_FindRoute.png)
+
 ```pawn
 native Route:A3D_FindRoute(
     Float:fromX,

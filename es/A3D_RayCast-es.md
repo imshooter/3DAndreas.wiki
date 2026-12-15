@@ -4,6 +4,8 @@ Encuentra lo primero que toca un segmento entre dos puntos.
 
 Las superficies del mapa se tocan por los dos lados, aunque en el juego cada cara de la colisión solo es sólida por un lado. Las zonas nunca se tocan, los jugadores solo a pie, y un segmento que empieza dentro de una caja, una esfera, un jugador o un vehículo sale sin verlo.
 
+![Un rayo desde el centro de Grove Street se detiene en una valla de madera](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_RayCast.png)
+
 ```pawn
 native bool:A3D_RayCast(
     Float:startX,

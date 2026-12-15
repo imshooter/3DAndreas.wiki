@@ -4,6 +4,8 @@ Se não há nada entre dois pontos.
 
 Para na primeira coisa que encontra, então é mais barata que a `A3D_RayCast`.
 
+![De um ponto, um alvo ao ar livre está à vista e outro atrás de uma cerca não](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsLineOfSight.png)
+
 ```pawn
 native bool:A3D_IsLineOfSight(
     Float:x1,

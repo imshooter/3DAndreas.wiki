@@ -4,6 +4,8 @@ Move a sphere along a segment and find where it first touches something.
 
 Like `A3D_RayCast` for something with a size: a camera that must not enter walls, or a spot where a thrown object would stop.
 
+![A sphere of half a metre swept along a street stops against a house](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_SweepSphere.png)
+
 ```pawn
 native bool:A3D_SweepSphere(
     Float:radius,

@@ -2,6 +2,8 @@
 
 Encuentra la dirección que toma algo después de rebotar en una superficie, como una bala que rebota.
 
+![Una dirección que llega a una valla, la normal de la valla y la dirección tras el rebote](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetReflection.png)
+
 ```pawn
 native bool:A3D_GetReflection(
     Float:directionX,
