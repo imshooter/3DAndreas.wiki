@@ -1,1 +1,1 @@
-3DAndreas 0.9.0 · [Репозиторий](https://github.com/imshooter/3DAndreas) · [Релизы](https://github.com/imshooter/3DAndreas/releases) · [Лицензия MIT](https://github.com/imshooter/3DAndreas/blob/main/LICENSE)
+3DAndreas 0.9.1 · [Репозиторий](https://github.com/imshooter/3DAndreas) · [Релизы](https://github.com/imshooter/3DAndreas/releases) · [Лицензия MIT](https://github.com/imshooter/3DAndreas/blob/main/LICENSE)

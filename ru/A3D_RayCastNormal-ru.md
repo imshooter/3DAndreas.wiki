@@ -25,7 +25,8 @@ native bool:A3D_RayCastNormal(
     &material = 0,
     worldid = -1,
     A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
-    interiorid = -1
+    interiorid = -1,
+    A3D_MATERIAL:through = A3D_MATERIAL:0
 );
 ```
 
@@ -51,6 +52,7 @@ native bool:A3D_RayCastNormal(
 | `worldid` | Виртуальный мир для поиска или `-1` для всех миров. | `-1` |
 | `A3D_COLLIDE:flags` | Во что может попасть отрезок. | `A3D_COLLIDE_ALL` |
 | `interiorid` | Интерьер, к которому относится поиск, или `-1` для всех интерьеров. | `-1` |
+| `A3D_MATERIAL:through` | Поверхности, сквозь которые проходит отрезок, например `A3D_MATERIAL_SHOOT_THROUGH` для выстрела. С версии 0.9.1. | `A3D_MATERIAL:0` |
 
 ## Возвращает
 

@@ -8,7 +8,7 @@ Los jugadores y los actores tienen `62`, la superficie `PED`, y los vehículos `
 
 ## Flags
 
-Cada flag corresponde a una columna de `surfinfo.dat`. Las constantes son `A3D_MATERIAL_` seguido del nombre de la tabla de abajo, como `A3D_MATERIAL_SAND`.
+Cada flag corresponde a una columna de `surfinfo.dat`. Las constantes son `A3D_MATERIAL_` seguido del nombre de la tabla de abajo, como `A3D_MATERIAL_SAND`. Pasadas como `through` a [A3D_RayCast](A3D_RayCast-es), [A3D_RayCastNormal](A3D_RayCastNormal-es) y [A3D_IsLineOfSight](A3D_IsLineOfSight-es), indican las superficies que atraviesa un rayo o una línea de visión, como `A3D_MATERIAL_SEE_THROUGH` para el vidrio y las vallas de alambre.
 
 | Flag | Significado |
 | --- | --- |

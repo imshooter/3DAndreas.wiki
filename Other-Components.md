@@ -30,6 +30,16 @@ bool canSee(Vector3 from, Vector3 to) {
 | `getMaterialFlags(material)` | The flags of a surface of the game, as [Surfaces](Surfaces) lists them, or `0` for an unknown one. Since 0.8.3. |
 | `hasModelPhysics(model)` | Whether a model of the map is one the game knocks over or opens, such as fences, lamp posts and doors. Since 0.8.3. |
 | `isPointInsideMap(point, world, interior, depth)` | Whether a point lies inside the collision of the map, in one interior or `-1` for every interior, with how far under the top of the collision it lies in `depth`, `0.0` inside a solid part. Since 0.8.3. |
+| `tryDiscTable(table, disc, speedX, speedY, limit, count, places, fallen, clearance, trial)` | Strikes a disc on a copy of a disc table, its discs placed as `places` says, and tells in `trial` what happened: the first disc touched and the first to fall, the walls touched after, how near the struck disc came to a pocket and how long until every disc stopped. It also gives where each disc ended, the pocket each one fell in and the closest gap the struck disc left to each other one. The table stays as it was. Since 0.9.1. |
+| `getDiscPockets(table, pockets, size)` | The pockets of a disc table, at most `size` of them. Since 0.9.1. |
+| `getDisc(table, disc, circle)` | Where a disc of a disc table stands and its radius. Since 0.9.1. |
+| `isLineOfSightIn(from, to, world, interior, flags, through)` | As `isLineOfSight`, in one interior or `-1` for every interior, passing the surfaces with any of the `through` flags of `A3D::Material`, such as `MaterialSeeThrough` for glass and fences. Since 0.9.1. |
+| `castRayIn(from, to, world, interior, flags, through, hit)` | As `castRay`, in one interior or `-1` for every interior, passing the surfaces with any of the `through` flags. Since 0.9.1. |
+| `findGroundIn(point, depth, world, interior, flags, z)` | As `findGround`, in one interior or `-1` for every interior. Since 0.9.1. |
+| `findRoadPath(from, to, type, heading, lane, points, size)` | The line a vehicle drives from a place to another, on the right hand lanes of the roads, with the speed each road is made for, at most `size` points. `heading` is the way the vehicle faces at the start, or a negative value for either way, and `lane` the lane to keep to, `0` by the kerb. Since 0.9.1. |
+| `getVehicleTraits(model, traits)` | How a land vehicle stands and drives, from the handling of the game: its rest height, top speed, acceleration, braking and steering lock. Since 0.9.1. |
+| `findWalkNode(point, reach)` | The node of the paths of pedestrians nearest a point, as [A3D_FindWalkNode](A3D_FindWalkNode) finds it. Since 0.9.1. |
+| `getWalkNode(node, position, width, links, size)` | Where a node of the paths of pedestrians is, how wide the path is there and its links, as [A3D_GetWalkNode](A3D_GetWalkNode) and [A3D_GetWalkNodeLink](A3D_GetWalkNodeLink) give them. Since 0.9.1. |
 
 `world` is a virtual world, or `-1` for every world. `flags` takes the values of [Collision flags](Collision-Flags), which `A3D::Collide` names in C++. `hit.type` takes the values of [Hit types](Hit-Types), which `A3D::Hit` names, and `getMaterialFlags` the flags `A3D::Material` names. The other calls check every interior.
 

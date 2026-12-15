@@ -168,6 +168,7 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR) | Acha onde fica no mundo um ponto dado em relação a um veículo, na posição e na inclinação em que ele está agora. |
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-pt-BR) | Acha onde um ponto do mundo fica em relação a um veículo, como para saber se um jogador está atrás dele. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-pt-BR) | Acha onde uma peça de um veículo fica no mundo, como o porta-malas para um jogador abrir ou a tampa do tanque para abastecer. |
+| [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-pt-BR) | Acha a que altura do chão plano fica a posição de um veículo terrestre parado, para colocá-lo no chão sem queda. |
 
 ## Rotas
 
@@ -204,6 +205,9 @@ Cada native, stock e callback do `3DAndreas.inc`, por assunto.
 | [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint-pt-BR) | Acha o ponto mais próximo da malha de navegação, onde um pedestre pode ficar em pé. |
 | [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR) | Acha um ponto aleatório da malha de navegação dentro de um raio, que dê para alcançar a pé a partir do centro, como o próximo lugar para onde um ator vai passear. |
 | [A3D_WalkRayCast](A3D_WalkRayCast-pt-BR) | Acha onde uma caminhada em linha reta entre dois pontos é barrada por uma parede, um prédio, uma beirada ou a água. |
+| [A3D_FindWalkNode](A3D_FindWalkNode-pt-BR) | Acha o nó dos caminhos para pedestres mais próximo de um ponto, por onde os pedestres do jogo passeiam de nó em nó. |
+| [A3D_GetWalkNode](A3D_GetWalkNode-pt-BR) | Obtém onde fica um nó dos caminhos para pedestres e qual a largura do caminho ali. |
+| [A3D_GetWalkNodeLink](A3D_GetWalkNodeLink-pt-BR) | Obtém uma ligação de um nó dos caminhos para pedestres: o nó para onde ela vai e se atravessa uma rua no caminho, com semáforo ou sem. |
 
 ## Mesas de discos
 

@@ -168,6 +168,7 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-es) | Encuentra dónde queda en el mundo un punto dado respecto a un vehículo, tal como está colocado e inclinado ahora. |
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-es) | Encuentra dónde queda un punto del mundo respecto a un vehículo, como si un jugador está detrás de él. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-es) | Encuentra dónde está en el mundo una parte de un vehículo, como el maletero para que un jugador lo abra o la tapa del depósito para repostar. |
+| [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-es) | Encuentra a qué altura sobre el suelo plano queda la posición de un vehículo terrestre cuando está quieto, para colocarlo en el suelo sin que caiga. |
 
 ## Rutas
 
@@ -204,6 +205,9 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint-es) | Encuentra el punto más cercano de la malla de navegación, donde puede estar de pie un peatón. |
 | [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-es) | Encuentra un punto aleatorio de la malla de navegación dentro de un radio, al que se puede llegar caminando desde el centro, como el próximo lugar por el que pasea un actor. |
 | [A3D_WalkRayCast](A3D_WalkRayCast-es) | Encuentra dónde detiene una pared, un edificio, un borde o el agua una caminata en línea recta entre dos puntos. |
+| [A3D_FindWalkNode](A3D_FindWalkNode-es) | Encuentra el nodo de los caminos para peatones más cercano a un punto, por donde los peatones del juego pasean de nodo en nodo. |
+| [A3D_GetWalkNode](A3D_GetWalkNode-es) | Obtiene dónde está un nodo de los caminos para peatones y qué tan ancho es el camino ahí. |
+| [A3D_GetWalkNodeLink](A3D_GetWalkNodeLink-es) | Obtiene un enlace de un nodo de los caminos para peatones: el nodo al que lleva y si cruza una calle por el camino, con semáforo o sin él. |
 
 ## Mesas de discos
 

@@ -8,7 +8,7 @@ Players and actors carry `62`, the surface `PED`, and vehicles `63`, the surface
 
 ## Flags
 
-Each flag stands for a column of `surfinfo.dat`. The constants are `A3D_MATERIAL_` followed by the name in the table below, such as `A3D_MATERIAL_SAND`.
+Each flag stands for a column of `surfinfo.dat`. The constants are `A3D_MATERIAL_` followed by the name in the table below, such as `A3D_MATERIAL_SAND`. Given as `through` to [A3D_RayCast](A3D_RayCast), [A3D_RayCastNormal](A3D_RayCastNormal) and [A3D_IsLineOfSight](A3D_IsLineOfSight), they name the surfaces a ray or a line of sight passes, such as `A3D_MATERIAL_SEE_THROUGH` for glass and chain fences.
 
 | Flag | Meaning |
 | --- | --- |

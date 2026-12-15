@@ -2,7 +2,7 @@
 
 Se um ponto está dentro da colisão do mapa, como um jogador que caiu embaixo do chão ou dentro de um modelo fechado.
 
-A face acima do ponto precisa ser vista pelo lado de trás, e nenhum piso abaixo dele pode ser visto pelo lado da frente. Assim, um ponto embaixo de uma ponte, de um teto ou do piso de um interior colocado no céu está ao ar livre. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro.
+A face acima do ponto precisa ser vista pelo lado de trás, e o piso abaixo dele, se houver, também, e ser do mesmo objeto do mapa. Assim, um ponto embaixo de uma ponte, de um teto ou do piso de um interior colocado no céu está ao ar livre. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro.
 
 ![Corte da rua na Grove Street: um ponto três metros abaixo está dentro do mapa e um ponto acima não](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsPointInsideMap.png)
 
@@ -39,13 +39,13 @@ A colisão do jogo é uma casca de faces sem nada dentro, e cada face é sólida
 
 1. Um ponto dentro de uma caixa ou de uma esfera do mapa está dentro, com `depth` igual a `0.0`.
 2. Se não, um raio sobe. A primeira face que ele encontra precisa ser vista por trás, ou seja, de dentro do modelo. Uma face vista de frente, ou nenhuma face, deixa o ponto ao ar livre.
-3. Depois, um raio desce. Quando a primeira face embaixo é vista de frente, ela é um piso embaixo do ponto e o ponto está ao ar livre. É isso que deixa fora do mapa um ponto embaixo de uma ponte, de um teto ou de um interior colocado no céu.
+3. Depois, um raio desce. Quando a primeira face embaixo é vista de frente, ou pertence a outro objeto do mapa que não o da face de cima, o ponto está ao ar livre: nenhum modelo sozinho o fecha. É isso que deixa fora do mapa um ponto embaixo de uma ponte, de um teto ou de um interior colocado no céu, mesmo sobre um piso feito do avesso, como na vala do trem do Market.
 
 `depth` é a distância do ponto até a face de cima. Os objetos do mapa removidos em `worldid` com a [A3D_RemoveBuilding](A3D_RemoveBuilding-pt-BR) ficam de fora. Só o mapa conta, não os objetos com física nem os estáticos.
 
 ## Limites
 
-Um ponto dentro de um modelo sem face de baixo, como uma pedra apoiada no terreno, enxerga o terreno abaixo pelo lado da frente e conta como ao ar livre. Um ponto embaixo do terreno ou dentro de um modelo fechado é detectado. Em toda Los Santos, cada ponto a um metro acima do chão ficou ao ar livre, e 354 de 400 pontos a três metros abaixo dele ficaram dentro.
+Um ponto dentro de um modelo sem face de baixo, como uma pedra apoiada no terreno, enxerga o terreno abaixo pelo lado da frente e conta como ao ar livre. Um ponto embaixo do terreno ou dentro de um modelo fechado é detectado. Em toda Los Santos, cada ponto a um metro acima do chão ficou ao ar livre, e 353 de 400 pontos a três metros abaixo dele ficaram dentro. De 489 pontos a um metro acima de um piso com algo 4 metros ou mais acima, 354 ficaram ao ar livre, e os demais dentro de uma caixa ou esfera do mapa ou de um único modelo fechado.
 
 ## Exemplo
 

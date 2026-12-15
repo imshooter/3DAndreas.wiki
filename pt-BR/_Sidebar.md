@@ -211,6 +211,7 @@
 - [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition-pt-BR)
 - [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-pt-BR)
 - [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-pt-BR)
+- [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-pt-BR)
 
 </details>
 
@@ -250,6 +251,9 @@
 - [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint-pt-BR)
 - [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint-pt-BR)
 - [A3D_WalkRayCast](A3D_WalkRayCast-pt-BR)
+- [A3D_FindWalkNode](A3D_FindWalkNode-pt-BR)
+- [A3D_GetWalkNode](A3D_GetWalkNode-pt-BR)
+- [A3D_GetWalkNodeLink](A3D_GetWalkNodeLink-pt-BR)
 
 </details>
 

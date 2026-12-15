@@ -16,7 +16,8 @@ native bool:A3D_IsLineOfSight(
     Float:z2,
     worldid = -1,
     A3D_COLLIDE:flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC,
-    interiorid = -1
+    interiorid = -1,
+    A3D_MATERIAL:through = A3D_MATERIAL:0
 );
 ```
 
@@ -33,6 +34,7 @@ native bool:A3D_IsLineOfSight(
 | `worldid` | Виртуальный мир для поиска или `-1` для всех миров. | `-1` |
 | `A3D_COLLIDE:flags` | Что закрывает обзор; по умолчанию карта и статические объекты. | `A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC` |
 | `interiorid` | Интерьер, к которому относится проверка, или `-1` для всех интерьеров. | `-1` |
+| `A3D_MATERIAL:through` | Поверхности, сквозь которые проходит взгляд, например `A3D_MATERIAL_SEE_THROUGH` для стекла и заборов. С версии 0.9.1. | `A3D_MATERIAL:0` |
 
 ## Возвращает
 

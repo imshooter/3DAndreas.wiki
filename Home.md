@@ -11,7 +11,7 @@
 
 Physics objects moved by 3DAndreas, recorded in the game on an open.mp server. The picture opens the video on YouTube.
 
-This wiki describes version 0.9.0.
+This wiki describes version 0.9.1.
 
 ## Guides
 

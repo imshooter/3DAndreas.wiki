@@ -22,7 +22,8 @@ native bool:A3D_RayCast(
     &material = 0,
     worldid = -1,
     A3D_COLLIDE:flags = A3D_COLLIDE_ALL,
-    interiorid = -1
+    interiorid = -1,
+    A3D_MATERIAL:through = A3D_MATERIAL:0
 );
 ```
 
@@ -45,6 +46,7 @@ native bool:A3D_RayCast(
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What the segment may hit. | `A3D_COLLIDE_ALL` |
 | `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |
+| `A3D_MATERIAL:through` | Surfaces the segment passes, such as `A3D_MATERIAL_SHOOT_THROUGH` for a shot. Since 0.9.1. | `A3D_MATERIAL:0` |
 
 ## Returns
 

@@ -2,7 +2,7 @@
 
 Whether a point lies inside the collision of the map, such as a player who fell under the ground or into a closed model.
 
-The face above the point must be seen from behind, and no floor below it may be seen from its front. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
+The face above the point must be seen from behind, and the floor below, if any, too, as part of the same map object. So a point under a bridge, a roof or the floor of an interior placed in the sky is in the open. A point in a box or a sphere of the map is inside.
 
 ![A section of the road on Grove Street: a point three metres under it is inside the map and a point above it is not](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_IsPointInsideMap.png)
 
@@ -39,13 +39,13 @@ The collision of the game is a skin of faces with nothing inside, and each face 
 
 1. A point inside a box or a sphere of the map is inside, with a `depth` of `0.0`.
 2. Otherwise a ray goes up. The first face it meets must be seen from behind, which means from inside the model. A face seen from the front, or no face at all, leaves the point in the open.
-3. A ray then goes down. When the first face below is seen from the front, it is a floor under the point and the point is in the open. This is what keeps a point under a bridge, under a roof or under an interior placed in the sky out of the map.
+3. A ray then goes down. When the first face below is seen from the front, or belongs to another map object than the face above, the point is in the open: no single model closes round it. This is what keeps a point under a bridge, under a roof or under an interior placed in the sky out of the map, even over a floor made inside out, as in the rail trench of Market.
 
 `depth` is the distance from the point up to the face above it. Map objects removed in `worldid` with [A3D_RemoveBuilding](A3D_RemoveBuilding) are left out. Only the map counts, not physics or static objects.
 
 ## Limits
 
-A point inside a model with no bottom face, such as a rock set on the terrain, sees the terrain below from above and counts as in the open. A point under the terrain or inside a closed model is detected. Across Los Santos, every point a metre above the ground was in the open and 354 of 400 points three metres under it were inside.
+A point inside a model with no bottom face, such as a rock set on the terrain, sees the terrain below from above and counts as in the open. A point under the terrain or inside a closed model is detected. Across Los Santos, every point a metre above the ground was in the open and 353 of 400 points three metres under it were inside. Of 489 points a metre above a floor with something 4 metres or more over it, 354 were in the open, and the others in a box or sphere of the map or within one closed model.
 
 ## Example
 

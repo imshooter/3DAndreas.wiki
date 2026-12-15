@@ -11,7 +11,7 @@ O 3DAndreas é um componente do open.mp que simula física no mapa de San Andrea
 
 Objetos com física movidos pelo 3DAndreas, gravados no jogo num servidor open.mp. A imagem abre o vídeo no YouTube.
 
-Esta wiki descreve a versão 0.9.0.
+Esta wiki descreve a versão 0.9.1.
 
 ## Guias
 

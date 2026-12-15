@@ -16,7 +16,8 @@ native bool:A3D_IsLineOfSight(
     Float:z2,
     worldid = -1,
     A3D_COLLIDE:flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC,
-    interiorid = -1
+    interiorid = -1,
+    A3D_MATERIAL:through = A3D_MATERIAL:0
 );
 ```
 
@@ -33,6 +34,7 @@ native bool:A3D_IsLineOfSight(
 | `worldid` | Mundo virtual en el que buscar, o `-1` para todos los mundos. | `-1` |
 | `A3D_COLLIDE:flags` | Lo que tapa la vista: el mapa y los objetos estáticos por defecto. | `A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC` |
 | `interiorid` | Interior al que se aplica, o `-1` para todos los interiores. | `-1` |
+| `A3D_MATERIAL:through` | Superficies que la vista atraviesa, como `A3D_MATERIAL_SEE_THROUGH` para el vidrio y las vallas. Desde la 0.9.1. | `A3D_MATERIAL:0` |
 
 ## Devuelve
 

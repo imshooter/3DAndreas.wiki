@@ -11,7 +11,7 @@
 
 Objetos con física movidos por 3DAndreas, grabados en el juego en un servidor open.mp. La imagen abre el video en YouTube.
 
-Esta wiki describe la versión 0.9.0.
+Esta wiki describe la versión 0.9.1.
 
 ## Guías
 

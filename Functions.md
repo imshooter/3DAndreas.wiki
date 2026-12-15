@@ -168,6 +168,7 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetVehicleOffsetPosition](A3D_GetVehicleOffsetPosition) | Find where a point given relative to a vehicle lies in the world, as the vehicle stands and leans now. |
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset) | Find where a point of the world lies relative to a vehicle, such as whether a player stands behind it. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition) | Find where a part of a vehicle lies in the world, such as the boot for a player to open it or the petrol cap to refuel. |
+| [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight) | Find how far the position of a land vehicle is over level ground when it stands still, to place one on the ground without a drop. |
 
 ## Routes
 
@@ -204,6 +205,9 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetNearestWalkPoint](A3D_GetNearestWalkPoint) | Find the nearest point of the navigation mesh, where a pedestrian can stand. |
 | [A3D_GetRandomWalkPoint](A3D_GetRandomWalkPoint) | Find a random point of the navigation mesh within a radius, which can be walked to from the centre, such as where an actor wanders next. |
 | [A3D_WalkRayCast](A3D_WalkRayCast) | Find where a straight walk between two points is stopped by a wall, a building, a ledge or the water. |
+| [A3D_FindWalkNode](A3D_FindWalkNode) | Find the node of the paths pedestrians of the game walk nearest a point, where the peds of the game wander from node to node. |
+| [A3D_GetWalkNode](A3D_GetWalkNode) | Get where a node of the paths of pedestrians is, and how wide the path is there. |
+| [A3D_GetWalkNodeLink](A3D_GetWalkNodeLink) | Get a link of a node of the paths of pedestrians: the node it goes to, and whether it crosses a road on the way, at traffic lights or not. |
 
 ## Tables of discs
 

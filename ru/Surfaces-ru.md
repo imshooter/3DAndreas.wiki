@@ -8,7 +8,7 @@
 
 ## Флаги
 
-Каждый флаг соответствует столбцу `surfinfo.dat`. Константы называются `A3D_MATERIAL_` плюс имя из таблицы ниже, например `A3D_MATERIAL_SAND`.
+Каждый флаг соответствует столбцу `surfinfo.dat`. Константы называются `A3D_MATERIAL_` плюс имя из таблицы ниже, например `A3D_MATERIAL_SAND`. Переданные как `through` в [A3D_RayCast](A3D_RayCast-ru), [A3D_RayCastNormal](A3D_RayCastNormal-ru) и [A3D_IsLineOfSight](A3D_IsLineOfSight-ru), они задают поверхности, сквозь которые проходит луч или линия видимости, например `A3D_MATERIAL_SEE_THROUGH` для стекла и сетчатых заборов.
 
 | Флаг | Значение |
 | --- | --- |
