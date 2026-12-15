@@ -2,6 +2,8 @@
 
 Encuentra la esfera que contiene un modelo, alrededor de su posición.
 
+![La esfera que contiene la colisión de una puerta, con su centro](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingSphere.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingSphere(modelid, &Float:x, &Float:y, &Float:z, &Float:radius);
 ```

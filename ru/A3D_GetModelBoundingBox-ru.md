@@ -4,6 +4,8 @@
 
 У моделей без коллизии, например у растений, всё равно есть коробка, которую им задаёт игра.
 
+![Коллизия двери с двумя сферами, выступающими за её стороны, внутри коробки, которую ей задаёт игра](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingBox.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingBox(
     modelid,

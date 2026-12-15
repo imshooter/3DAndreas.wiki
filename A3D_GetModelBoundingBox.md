@@ -4,6 +4,8 @@ Find the box that holds a model, around its position.
 
 Models without collision, such as plants, still have the box the game gives them.
 
+![The collision of a door, with two spheres reaching past its sides, inside the box the game gives it](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingBox.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingBox(
     modelid,

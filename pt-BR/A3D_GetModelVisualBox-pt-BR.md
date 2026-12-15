@@ -4,6 +4,8 @@ Acha a caixa que contém um modelo do jeito que o jogo desenha, em volta da posi
 
 A caixa contém o que o arquivo do modelo desenha, e não a colisão, que pode ir bem além disso. Até as armas, que não têm colisão, têm essa caixa.
 
+![A mesma porta como o jogo a desenha, uma folha fina, e a caixa que a contém, enquanto a colisão, em arestas, passa dela](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelVisualBox.png)
+
 ```pawn
 native bool:A3D_GetModelVisualBox(
     modelid,

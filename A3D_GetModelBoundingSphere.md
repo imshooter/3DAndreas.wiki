@@ -2,6 +2,8 @@
 
 Find the sphere that holds a model, around its position.
 
+![The sphere that holds the collision of a door, with its centre](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingSphere.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingSphere(modelid, &Float:x, &Float:y, &Float:z, &Float:radius);
 ```

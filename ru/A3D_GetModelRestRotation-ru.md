@@ -2,6 +2,8 @@
 
 Находит поворот, с которым модель — такая, какой её рисует игра, — ляжет на ровную землю, если положить её туда с любым поворотом: например, оружие, положенное на бок, ляжет плашмя вдоль.
 
+![Стул, поставленный с наклоном 45 градусов и стоящий на ребре, и поворот, в котором он лежит устойчиво](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelRestRotation.png)
+
 ```pawn
 native bool:A3D_GetModelRestRotation(
     modelid,

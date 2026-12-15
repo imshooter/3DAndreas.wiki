@@ -2,6 +2,8 @@
 
 Acha a esfera que contém um modelo, em volta da posição dele.
 
+![A esfera que contém a colisão de uma porta, com o centro dela](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingSphere.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingSphere(modelid, &Float:x, &Float:y, &Float:z, &Float:radius);
 ```

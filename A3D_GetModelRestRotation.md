@@ -2,6 +2,8 @@
 
 Find the rotation at which a model, as the game draws it, rests on level ground after it is laid there with any rotation, such as a gun laid on its side settling flat along its length.
 
+![A chair laid tipped 45 degrees, balanced on an edge, and the rotation at which it lies stable](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelRestRotation.png)
+
 ```pawn
 native bool:A3D_GetModelRestRotation(
     modelid,

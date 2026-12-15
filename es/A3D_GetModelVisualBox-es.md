@@ -4,6 +4,8 @@ Encuentra la caja que contiene un modelo tal como lo dibuja el juego, alrededor 
 
 La caja contiene lo que dibuja el archivo del modelo, no la colisión, que puede ir mucho más allá. Las armas, que no tienen colisión, también tienen una.
 
+![La misma puerta como la dibuja el juego, una hoja fina, y la caja que la contiene, mientras la colisión, en aristas, va más allá](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelVisualBox.png)
+
 ```pawn
 native bool:A3D_GetModelVisualBox(
     modelid,

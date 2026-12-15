@@ -4,6 +4,8 @@ A surface is a line of `surfinfo.dat`, numbered from `0` for `DEFAULT` to `178`.
 
 Players and actors carry `62`, the surface `PED`, and vehicles `63`, the surface `CAR`. Spheres and boxes created by scripts carry `0`, and so does the water. A ColAndreas database has no surfaces, so every hit gives `0`.
 
+![The surfaces of a street of Dillimore: tarmac, pavement, grass and gravel, each with its number and flags](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/Surfaces.png)
+
 ## Flags
 
 Each flag stands for a column of `surfinfo.dat`. The constants are `A3D_MATERIAL_` followed by the name in the table below, such as `A3D_MATERIAL_SAND`.

@@ -2,6 +2,8 @@
 
 Encuentra la rotación en la que queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano después de dejarlo con una rotación cualquiera; por ejemplo, un arma acostada de lado termina tendida a lo largo.
 
+![Una silla puesta inclinada 45 grados, en equilibrio sobre una arista, y la rotación en la que queda estable](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelRestRotation.png)
+
 ```pawn
 native bool:A3D_GetModelRestRotation(
     modelid,

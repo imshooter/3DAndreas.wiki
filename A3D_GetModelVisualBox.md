@@ -4,6 +4,8 @@ Find the box that holds a model as the game draws it, around its position.
 
 The box holds what the model file draws, not the collision, which can reach well past it. Weapons, which have no collision, have one too.
 
+![The same door as the game draws it, a thin leaf, and the box that holds it, while the collision, in edges, reaches past it](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelVisualBox.png)
+
 ```pawn
 native bool:A3D_GetModelVisualBox(
     modelid,

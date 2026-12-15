@@ -2,6 +2,8 @@
 
 Acha a rotação em que um modelo, do jeito que o jogo desenha, fica apoiado num chão plano depois de colocado com uma rotação qualquer; por exemplo, uma arma deitada de lado acaba deitada ao comprido.
 
+![Uma cadeira colocada inclinada 45 graus, equilibrada numa aresta, e a rotação em que ela fica estável](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelRestRotation.png)
+
 ```pawn
 native bool:A3D_GetModelRestRotation(
     modelid,

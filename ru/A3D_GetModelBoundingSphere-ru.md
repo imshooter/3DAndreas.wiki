@@ -2,6 +2,8 @@
 
 Находит сферу, в которую помещается модель, вокруг её позиции.
 
+![Сфера, вмещающая коллизию двери, с её центром](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingSphere.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingSphere(modelid, &Float:x, &Float:y, &Float:z, &Float:radius);
 ```

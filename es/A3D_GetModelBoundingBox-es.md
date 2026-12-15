@@ -4,6 +4,8 @@ Encuentra la caja que contiene un modelo, alrededor de su posición.
 
 Los modelos sin colisión, como las plantas, siguen teniendo la caja que les da el juego.
 
+![La colisión de una puerta, con dos esferas que salen por sus lados, dentro de la caja que le da el juego](https://raw.githubusercontent.com/wiki/imshooter/3DAndreas/images/scenes/A3D_GetModelBoundingBox.png)
+
 ```pawn
 native bool:A3D_GetModelBoundingBox(
     modelid,
