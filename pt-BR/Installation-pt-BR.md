@@ -2,17 +2,18 @@
 
 ## Requisitos
 
-- Um servidor open.mp para Windows ou Linux. O 3DAndreas foi testado com o open.mp 1.6.7 no Windows, Ubuntu 20.04, Debian 12 e Ubuntu 24.04. A versão para Linux precisa da glibc 2.27 ou mais nova.
-- Nenhum plugin. O plugin streamer só é preciso para mostrar objetos com física usando objetos do streamer.
+- Um servidor open.mp, ou um servidor SA-MP 0.3.7, para Windows ou Linux. O 3DAndreas foi testado com o open.mp 1.6.7 no Windows, Ubuntu 20.04, Debian 12 e Ubuntu 24.04, e com o SA-MP 0.3.7-R2 no Windows. As versões para Linux precisam da glibc 2.27 ou mais nova.
+- Nenhum outro plugin. O plugin streamer só é preciso para mostrar objetos com física usando objetos do streamer.
 
 ## Arquivos
 
-Baixe a versão mais recente em [Releases](https://github.com/imshooter/3DAndreas/releases) e extraia na pasta do servidor:
+Baixe a versão mais recente em [Releases](https://github.com/imshooter/3DAndreas/releases) e extraia na pasta do servidor o zip do seu servidor e sistema, `windows-x86` ou `linux-x86` para o open.mp, `samp-windows-x86` ou `samp-linux-x86` para o SA-MP:
 
 | Arquivo | Para que serve |
 | --- | --- |
 | `components/3DAndreas.dll` ou `components/3DAndreas.so` | O componente, para Windows ou Linux. O open.mp carrega todos os componentes da pasta. |
-| `qawno/include/3DAndreas.inc` | O include para os scripts. |
+| `plugins/3DAndreas.dll` ou `plugins/3DAndreas.so` | O plugin, nos zips do SA-MP. Adicione `3DAndreas.dll` ou `3DAndreas.so` à linha `plugins` do `server.cfg`. |
+| `qawno/include/3DAndreas.inc` ou `pawno/include/3DAndreas.inc` | O include para os scripts, na pasta do compilador do open.mp ou do SA-MP. |
 | `scriptfiles/3dandreas/world.db` | O [banco de dados do mapa](Map-Database-pt-BR). |
 | `scriptfiles/3dandreas/models.json` | A [configuração de modelos](Model-Settings-pt-BR): formas e valores de 203 modelos. |
 | `scriptfiles/3dandreas/navmesh.db` | A [malha de navegação](Navigation-Mesh-pt-BR), opcional: por onde um pedestre pode andar. Sem ela, você economiza uns 65 MB de memória. |
@@ -27,6 +28,8 @@ Baixe a versão mais recente em [Releases](https://github.com/imshooter/3DAndrea
 ```
 
 O `streamer` é opcional. Quando um script inclui ele antes do `3DAndreas`, o include adiciona a public que move objetos do streamer para a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR).
+
+No SA-MP, o `<a_samp>` vem no lugar do `<open.mp>`. O include então adiciona uma public própria, a `@A3D_ServerNatives`, que cita as natives do servidor que o plugin chama: um plugin não recebe essas natives e só as acha na tabela de natives de um script. Basta um script que o inclua.
 
 ## A primeira inicialização
 
@@ -44,6 +47,15 @@ Dois avisos podem aparecer no lugar:
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` O banco de dados não existe ou está corrompido, e nenhum banco do ColAndreas foi encontrado. Os objetos com física continuam funcionando, mas o mapa fica vazio.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` O componente usou o `scriptfiles/colandreas/ColAndreas.cadb` no lugar. Veja [Banco de dados do mapa](Map-Database-pt-BR).
+
+## No SA-MP
+
+O plugin tem todas as natives e callbacks do componente, do mesmo código, e escreve as mesmas linhas quando o servidor inicia. O SA-MP não dá aos plugins nenhum dos eventos dele, então há algumas diferenças:
+
+- Jogadores, veículos e atores são lidos uma vez por tick, e um objeto do 3DAndreas que um script destruiu é notado em até um quarto de segundo.
+- Um veículo que nenhum cliente sincronizou ainda gira pelo ângulo com que foi criado, já que o servidor não guarda a rotação dele, e um veículo vazio fica no interior do último jogador que sentou nele.
+- A linha de uma [rota](Routes-pt-BR) no mapa usa gang zones globais, cada quadrado uma das 1.024 do servidor, mostradas só para aquele jogador.
+- O SA-MP 0.3.7 não tem modelos customizados, e a interface em C++ de [outros componentes](Other-Components-pt-BR) é do open.mp.
 
 ## Atualizando
 

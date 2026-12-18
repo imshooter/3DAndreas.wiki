@@ -2,17 +2,18 @@
 
 ## Requisitos
 
-- Un servidor open.mp para Windows o Linux. 3DAndreas se probó con open.mp 1.6.7 en Windows, Ubuntu 20.04, Debian 12 y Ubuntu 24.04. La versión de Linux necesita glibc 2.27 o posterior.
-- Ningún plugin. El plugin streamer solo hace falta para mostrar los objetos con física mediante objetos del streamer.
+- Un servidor open.mp, o un servidor SA-MP 0.3.7, para Windows o Linux. 3DAndreas se probó con open.mp 1.6.7 en Windows, Ubuntu 20.04, Debian 12 y Ubuntu 24.04, y con SA-MP 0.3.7-R2 en Windows. Las versiones de Linux necesitan glibc 2.27 o posterior.
+- Ningún otro plugin. El plugin streamer solo hace falta para mostrar los objetos con física mediante objetos del streamer.
 
 ## Archivos
 
-Descarga la última versión en [Releases](https://github.com/imshooter/3DAndreas/releases) y extráela en la carpeta del servidor:
+Descarga la última versión en [Releases](https://github.com/imshooter/3DAndreas/releases) y extrae en la carpeta del servidor el zip de tu servidor y sistema, `windows-x86` o `linux-x86` para open.mp, `samp-windows-x86` o `samp-linux-x86` para SA-MP:
 
 | Archivo | Para qué sirve |
 | --- | --- |
 | `components/3DAndreas.dll` o `components/3DAndreas.so` | El componente, para Windows o Linux. open.mp carga todos los componentes de la carpeta. |
-| `qawno/include/3DAndreas.inc` | El include para los scripts. |
+| `plugins/3DAndreas.dll` o `plugins/3DAndreas.so` | El plugin, en los zips de SA-MP. Añade `3DAndreas.dll` o `3DAndreas.so` a la línea `plugins` de `server.cfg`. |
+| `qawno/include/3DAndreas.inc` o `pawno/include/3DAndreas.inc` | El include para los scripts, en la carpeta del compilador de open.mp o de SA-MP. |
 | `scriptfiles/3dandreas/world.db` | La [base de datos del mapa](Map-Database-es). |
 | `scriptfiles/3dandreas/models.json` | Los [ajustes de modelos](Model-Settings-es): formas y valores de 203 modelos. |
 | `scriptfiles/3dandreas/navmesh.db` | La [malla de navegación](Navigation-Mesh-es), opcional: por dónde puede caminar un peatón. Si no la pones, ahorras unos 65 MB de memoria. |
@@ -27,6 +28,8 @@ Descarga la última versión en [Releases](https://github.com/imshooter/3DAndrea
 ```
 
 `streamer` es opcional. Si un script lo incluye antes de `3DAndreas`, el include añade la public que mueve los objetos del streamer para [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es).
+
+En SA-MP, `<a_samp>` va en lugar de `<open.mp>`. El include añade entonces una public propia, `@A3D_ServerNatives`, que nombra las natives del servidor que llama el plugin: a un plugin no se las dan y solo las encuentra en la tabla de natives de un script. Basta un script que lo incluya.
 
 ## El primer arranque
 
@@ -44,6 +47,15 @@ En su lugar pueden aparecer dos avisos:
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` Falta la base de datos o está dañada, y tampoco se encontró una base de datos de ColAndreas. Los objetos con física siguen funcionando, pero el mapa está vacío.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` El componente recurrió a `scriptfiles/colandreas/ColAndreas.cadb`. Consulta [Base de datos del mapa](Map-Database-es).
+
+## En SA-MP
+
+El plugin tiene todas las natives y callbacks del componente, con el mismo código, y escribe las mismas líneas al arrancar el servidor. SA-MP no da a los plugins ninguno de sus eventos, así que cambia en algunas cosas:
+
+- Los jugadores, vehículos y actores se leen una vez por tick, y un objeto de 3DAndreas que un script destruyó se nota en menos de un cuarto de segundo.
+- Un vehículo que ningún cliente sincronizó todavía gira según el ángulo con el que se creó, porque el servidor no guarda su rotación, y un vehículo vacío se queda en el interior del último jugador que se sentó en él.
+- La línea de una [ruta](Routes-es) en el mapa usa gang zones globales, cada cuadrado una de las 1.024 del servidor, que solo ve ese jugador.
+- SA-MP 0.3.7 no tiene modelos personalizados, y la interfaz de C++ de [otros componentes](Other-Components-es) es de open.mp.
 
 ## Actualizar
 

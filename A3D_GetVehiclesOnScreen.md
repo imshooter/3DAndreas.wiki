@@ -28,7 +28,7 @@ native A3D_GetVehiclesOnScreen(
 
 ## Remarks
 
-A vehicle shows when its centre lies on the screen, within `range` of the camera, in the same virtual world and interior. The vehicle the viewer is in is left out. With `sight`, vehicles behind the map or a static object are left out too.
+A vehicle shows when its centre lies on the screen, within `range` of the camera, in the same virtual world and interior. The vehicle the viewer is in is left out. With `sight`, vehicles behind the map or a static object are left out too. The vehicles are found as [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere) finds them. The vehicles are found as [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere) finds them.
 
 ## Example
 

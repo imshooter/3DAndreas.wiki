@@ -80,7 +80,7 @@ Um objeto móvel criado pela [A3D_CreateObject](A3D_CreateObject-pt-BR) pega os 
 ## Jogadores, veículos e atores
 
 - Um jogador a pé é uma cápsula em pé com 1,8 metro de altura e 0,7 de largura, centralizada na posição dele. Um jogador num veículo está dentro da caixa do veículo.
-- Um veículo é uma caixa do tamanho do modelo, girada com a rotação que o servidor conhece. `3dandreas.vehicles` em `false` deixa os veículos de fora.
+- Um veículo tem a forma da colisão dele no jogo, com o capô mais baixo que o teto, ou a caixa do tamanho dele num modelo sem colisão, girada com a rotação que o servidor conhece. `3dandreas.vehicles` em `false` deixa os veículos de fora.
 - Um ator é uma cápsula igual à de um jogador.
 
 Eles acompanham o servidor a cada passo. Objetos móveis quicam neles, e as consultas acham eles como `A3D_HIT_PLAYER`, `A3D_HIT_VEHICLE` e `A3D_HIT_ACTOR`. As superfícies deles são `PED` para jogadores e atores e `CAR` para veículos.

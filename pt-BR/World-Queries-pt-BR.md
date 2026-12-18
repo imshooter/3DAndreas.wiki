@@ -27,9 +27,9 @@ As consultas fazem uma pergunta ao mundo e respondem na hora, dentro da native. 
 ## Como os corpos são acertados
 
 - No jogo, cada face da colisão só é sólida de um lado. Aqui, as faces do mapa são acertadas pelos dois lados, então um raio que sai de dentro de um prédio bate nas paredes dele.
-- Esferas, caixas, cápsulas e as caixas dos veículos são maciças. Um raio que começa dentro de uma sai sem enxergá-la, o que permite começar um raio na posição de um jogador sem acertar esse jogador. As sobreposições acham elas sempre que encostam na forma.
+- Esferas, caixas, cápsulas e as formas dos veículos são maciças. Um raio que começa dentro de uma sai sem enxergá-la, o que permite começar um raio na posição de um jogador sem acertar esse jogador. As sobreposições acham elas sempre que encostam na forma.
 - As zonas nunca são acertadas.
-- Os jogadores só são cápsulas enquanto estão a pé. Um jogador num veículo está dentro da caixa do veículo.
+- Os jogadores só são cápsulas enquanto estão a pé. Um jogador num veículo está dentro da forma do veículo.
 
 ## A resposta
 

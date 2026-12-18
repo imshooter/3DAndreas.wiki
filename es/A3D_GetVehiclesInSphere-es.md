@@ -36,7 +36,7 @@ native A3D_GetVehiclesInSphere(
 
 ## Observaciones
 
-Un vehículo se mide desde su posición, el centro de su modelo. Con `sight`, la línea del centro a esa posición tiene que estar libre del mapa y de los objetos estáticos. Los vehículos se escriben de más cercano a más lejano.
+Un vehículo se mide desde su posición, el centro de su modelo. Con `sight`, la línea del centro a esa posición tiene que estar libre del mapa y de los objetos estáticos. Los vehículos se escriben de más cercano a más lejano. La búsqueda solo mira los vehículos cuyos cuerpos están cerca del punto y los creados desde el último paso de la simulación, una sesentava parte de segundo. Un vehículo que un script movió desde lejos después de ese paso se encuentra a partir del siguiente.
 
 ## Ejemplo
 

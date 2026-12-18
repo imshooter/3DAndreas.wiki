@@ -27,9 +27,9 @@ Las consultas le hacen una pregunta al mundo y responden enseguida, dentro de la
 ## Cómo se tocan los cuerpos
 
 - En el juego, cada cara de la colisión solo es sólida por un lado. Aquí, las caras del mapa se tocan desde ambos lados, así que un rayo que sale de dentro de un edificio choca con sus paredes.
-- Las esferas, las cajas, las cápsulas y las cajas de los vehículos son macizas. Un rayo que empieza dentro de una sale sin verla, y eso permite que un rayo empiece en la posición de un jugador sin tocar a ese jugador. Los solapamientos las encuentran siempre que tocan la forma.
+- Las esferas, las cajas, las cápsulas y las formas de los vehículos son macizas. Un rayo que empieza dentro de una sale sin verla, y eso permite que un rayo empiece en la posición de un jugador sin tocar a ese jugador. Los solapamientos las encuentran siempre que tocan la forma.
 - Las zonas nunca se tocan.
-- Los jugadores solo son cápsulas mientras están a pie. Un jugador dentro de un vehículo está dentro de la caja del vehículo.
+- Los jugadores solo son cápsulas mientras están a pie. Un jugador dentro de un vehículo está dentro de la forma del vehículo.
 
 ## La respuesta
 

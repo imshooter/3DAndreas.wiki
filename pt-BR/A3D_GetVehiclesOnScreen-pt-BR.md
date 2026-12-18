@@ -28,7 +28,7 @@ native A3D_GetVehiclesOnScreen(
 
 ## Observações
 
-Um veículo aparece quando o centro dele está na tela, a menos de `range` da câmera, no mesmo mundo virtual e interior. O veículo em que está quem olha fica de fora. Com `sight`, os veículos escondidos pelo mapa ou por um objeto estático também ficam de fora.
+Um veículo aparece quando o centro dele está na tela, a menos de `range` da câmera, no mesmo mundo virtual e interior. O veículo em que está quem olha fica de fora. Com `sight`, os veículos escondidos pelo mapa ou por um objeto estático também ficam de fora. Os veículos são achados como a [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-pt-BR) acha.
 
 ## Exemplo
 

@@ -80,7 +80,7 @@ A moving object made by [A3D_CreateObject](A3D_CreateObject) takes the values of
 ## Players, vehicles and actors
 
 - A player on foot is an upright capsule 1.8 metres tall and 0.7 wide, centred on their position. A player in a vehicle is inside the box of the vehicle.
-- A vehicle is a box the size of its model, turned with the rotation the server knows. `3dandreas.vehicles` set to `false` leaves vehicles out.
+- A vehicle takes the shape of its collision in the game, the bonnet lower than the roof, or the box of its size for a model without one, turned with the rotation the server knows. `3dandreas.vehicles` set to `false` leaves vehicles out.
 - An actor is a capsule like the one of a player.
 
 They follow the server on every step. Moving objects bounce off them, and queries find them as `A3D_HIT_PLAYER`, `A3D_HIT_VEHICLE` and `A3D_HIT_ACTOR`. Their surfaces are `PED` for players and actors and `CAR` for vehicles.

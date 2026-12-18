@@ -27,9 +27,9 @@ Queries ask the world a question and answer at once, inside the native. They see
 ## How bodies are hit
 
 - In the game, each face of the collision is solid from one side only. Here the faces of the map are hit from both sides, so a ray from inside a building meets its walls.
-- Spheres, boxes, capsules and the boxes of vehicles are solid. A ray that starts inside one leaves it unseen, which lets a ray start at the position of a player without hitting that player. Overlaps find them whenever they touch the shape.
+- Spheres, boxes, capsules and the shapes of vehicles are solid. A ray that starts inside one leaves it unseen, which lets a ray start at the position of a player without hitting that player. Overlaps find them whenever they touch the shape.
 - Zones are never hit.
-- Players are capsules only while they are on foot. A player in a vehicle is inside the box of the vehicle.
+- Players are capsules only while they are on foot. A player in a vehicle is inside the shape of the vehicle.
 
 ## The answer
 

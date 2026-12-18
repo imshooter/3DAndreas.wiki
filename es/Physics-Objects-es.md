@@ -80,7 +80,7 @@ Un objeto móvil creado con [A3D_CreateObject](A3D_CreateObject-es) toma los val
 ## Jugadores, vehículos y actores
 
 - Un jugador a pie es una cápsula vertical de 1,8 metros de alto y 0,7 de ancho, centrada en su posición. Un jugador dentro de un vehículo está dentro de la caja del vehículo.
-- Un vehículo es una caja del tamaño de su modelo, girada con la rotación que conoce el servidor. `3dandreas.vehicles` en `false` deja fuera a los vehículos.
+- Un vehículo toma la forma de su colisión en el juego, con el capó más bajo que el techo, o la caja de su tamaño para un modelo sin colisión, girada con la rotación que conoce el servidor. `3dandreas.vehicles` en `false` deja fuera a los vehículos.
 - Un actor es una cápsula como la de un jugador.
 
 Siguen al servidor en cada paso. Los objetos móviles rebotan en ellos, y las consultas los encuentran como `A3D_HIT_PLAYER`, `A3D_HIT_VEHICLE` y `A3D_HIT_ACTOR`. Sus superficies son `PED` para jugadores y actores y `CAR` para vehículos.

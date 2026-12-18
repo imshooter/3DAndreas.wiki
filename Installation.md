@@ -2,17 +2,18 @@
 
 ## Requirements
 
-- An open.mp server for Windows or Linux. 3DAndreas was tested with open.mp 1.6.7 on Windows, Ubuntu 20.04, Debian 12 and Ubuntu 24.04. The Linux build needs glibc 2.27 or later.
-- No plugin. The streamer plugin is needed only to show physics objects with streamer objects.
+- An open.mp server, or a SA-MP 0.3.7 server, for Windows or Linux. 3DAndreas was tested with open.mp 1.6.7 on Windows, Ubuntu 20.04, Debian 12 and Ubuntu 24.04, and with SA-MP 0.3.7-R2 on Windows. The Linux builds need glibc 2.27 or later.
+- No other plugin. The streamer plugin is needed only to show physics objects with streamer objects.
 
 ## Files
 
-Download the latest release from [Releases](https://github.com/imshooter/3DAndreas/releases) and extract it into the folder of the server:
+Download the latest release from [Releases](https://github.com/imshooter/3DAndreas/releases) and extract into the folder of the server the zip for your server and system, `windows-x86` or `linux-x86` for open.mp, `samp-windows-x86` or `samp-linux-x86` for SA-MP:
 
 | File | Purpose |
 | --- | --- |
 | `components/3DAndreas.dll` or `components/3DAndreas.so` | The component, for Windows or Linux. open.mp loads every component of the folder. |
-| `qawno/include/3DAndreas.inc` | The include for scripts. |
+| `plugins/3DAndreas.dll` or `plugins/3DAndreas.so` | The plugin, in the zips for SA-MP. Add `3DAndreas.dll` or `3DAndreas.so` to the `plugins` line of `server.cfg`. |
+| `qawno/include/3DAndreas.inc` or `pawno/include/3DAndreas.inc` | The include for scripts, in the folder of the compiler of open.mp or of SA-MP. |
 | `scriptfiles/3dandreas/world.db` | The [map database](Map-Database). |
 | `scriptfiles/3dandreas/models.json` | The [model settings](Model-Settings): shapes and values of 203 models. |
 | `scriptfiles/3dandreas/navmesh.db` | The [navigation mesh](Navigation-Mesh), optional: where a pedestrian can walk. Leave it out to save about 65 MB of memory. |
@@ -27,6 +28,8 @@ Download the latest release from [Releases](https://github.com/imshooter/3DAndre
 ```
 
 `streamer` is optional. When a script includes it before `3DAndreas`, the include adds the public that moves streamer objects for [A3D_AttachDynamicObject](A3D_AttachDynamicObject).
+
+On SA-MP, `<a_samp>` comes in place of `<open.mp>`. The include then adds a public of its own, `@A3D_ServerNatives`, which names the natives of the server the plugin calls: a plugin is not given them and finds them only in the native table of a script. One script that includes it is enough.
 
 ## The first start
 
@@ -44,6 +47,15 @@ Two warnings may come instead:
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` The database is missing or damaged, and no ColAndreas database was found either. Physics objects still work, but the map is empty.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` The component fell back to `scriptfiles/colandreas/ColAndreas.cadb`. See [Map database](Map-Database).
+
+## On SA-MP
+
+The plugin has every native and callback of the component, from the same code, and writes the same lines when the server starts. SA-MP gives plugins none of its events, so it differs in a few ways:
+
+- Players, vehicles and actors are read once a tick, and an object of 3DAndreas a script destroyed is noticed within a quarter of a second.
+- A vehicle no client synced yet turns by the angle it was made with, since the server keeps no rotation for it, and an empty vehicle stays in the interior of the last player who sat in it.
+- The line of a [route](Routes) on the map uses global gang zones, each square one of the 1,024 of the server, shown to that player alone.
+- SA-MP 0.3.7 has no custom models, and the C++ interface of [other components](Other-Components) is open.mp's.
 
 ## Updating
 

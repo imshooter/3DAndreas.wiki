@@ -3,7 +3,7 @@
 > [!NOTE]
 > 3DAndreas es experimental y ya funciona en producción. Sus natives todavía pueden cambiar de una versión a otra. Fue hecho con Claude Opus 5.5, un modelo de [Anthropic](https://www.anthropic.com).
 
-3DAndreas es un componente de open.mp que simula física sobre el mapa de San Andreas con [Jolt Physics](https://github.com/jrouwe/JoltPhysics), responde preguntas sobre ese mapa y encuentra rutas por él. Los objetos con física caen, ruedan, rebotan y flotan, y los jugadores los ven moverse. Los scripts preguntan qué toca un rayo, dónde está el suelo, qué cruza una forma, dónde hay agua, qué tiene un jugador en pantalla y cuál es el camino a cualquier lugar, por carretera o a pie.
+3DAndreas es un componente de open.mp, y un plugin de SA-MP 0.3.7, que simula física sobre el mapa de San Andreas con [Jolt Physics](https://github.com/jrouwe/JoltPhysics), responde preguntas sobre ese mapa y encuentra rutas por él. Los objetos con física caen, ruedan, rebotan y flotan, y los jugadores los ven moverse. Los scripts preguntan qué toca un rayo, dónde está el suelo, qué cruza una forma, dónde hay agua, qué tiene un jugador en pantalla y cuál es el camino a cualquier lugar, por carretera o a pie.
 
 ## Demo
 
@@ -11,12 +11,12 @@
 
 Objetos con física movidos por 3DAndreas, grabados en el juego en un servidor open.mp. La imagen abre el video en YouTube.
 
-Esta wiki describe la versión 0.9.1.
+Esta wiki describe la versión 0.9.2.
 
 ## Guías
 
-- [Instalación](Installation-es): los archivos de una versión, el include y el primer arranque.
-- [Configuración](Configuration-es): los ajustes de `config.json` y cuándo cambiarlos.
+- [Instalación](Installation-es): los archivos de una versión para open.mp y para SA-MP, el include, el primer arranque y lo que cambia en SA-MP.
+- [Configuración](Configuration-es): los ajustes de `config.json`, o de `server.cfg` en SA-MP, y cuándo cambiarlos.
 - [Objetos con física](Physics-Objects-es): objetos que se mueven, objetos estáticos y zonas, lo que ven los jugadores y cómo funciona la simulación.
 - [Ajustes de modelos](Model-Settings-es): `models.json`, la forma y los valores con los que empieza cada modelo.
 - [Consultas al mundo](World-Queries-es): qué ven los rayos, los barridos y los solapamientos, y qué responden.

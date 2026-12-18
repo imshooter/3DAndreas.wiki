@@ -102,7 +102,7 @@ The numbers change by about a fifth from one session to another on the same comp
 
 ## Vehicles
 
-A thousand parked vehicles cost 4.3 ms a second, the check of their positions on every step. With `3dandreas.vehicles` set to `false`, the same server costs 0.43 ms a second. See [Configuration](Configuration).
+A thousand parked vehicles cost 4.3 ms a second, the check of their positions on every step. With `3dandreas.vehicles` set to `false`, the same server costs 0.43 ms a second. See [Configuration](Configuration). On SA-MP the plugin reads them through the natives of the server: with 1,000 parked vehicles and 200 actors it took 8.5 ms a second, against 5.5 ms on open.mp. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere) looks in the broadphase: among 1,000 vehicles, 2,000 searches take 23 ms.
 
 ## Measuring a server
 

@@ -102,7 +102,7 @@ Os números mudam cerca de um quinto de uma sessão para outra no mesmo computad
 
 ## Veículos
 
-Mil veículos estacionados custam 4,3 ms por segundo, a checagem das posições deles a cada passo. Com `3dandreas.vehicles` em `false`, o mesmo servidor custa 0,43 ms por segundo. Veja [Configuração](Configuration-pt-BR).
+Mil veículos estacionados custam 4,3 ms por segundo, a checagem das posições deles a cada passo. Com `3dandreas.vehicles` em `false`, o mesmo servidor custa 0,43 ms por segundo. Veja [Configuração](Configuration-pt-BR). No SA-MP o plugin lê os veículos pelas natives do servidor: com 1.000 veículos estacionados e 200 atores levou 8,5 ms por segundo, contra 5,5 ms no open.mp. A [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-pt-BR) procura no broadphase: entre 1.000 veículos, 2.000 buscas levam 23 ms.
 
 ## Medindo um servidor
 

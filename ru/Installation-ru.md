@@ -2,17 +2,18 @@
 
 ## Требования
 
-- Сервер open.mp для Windows или Linux. 3DAndreas проверен с open.mp 1.6.7 на Windows, Ubuntu 20.04, Debian 12 и Ubuntu 24.04. Сборке для Linux нужна glibc 2.27 или новее.
-- Никаких плагинов. Плагин streamer нужен, только чтобы показывать физические объекты через объекты стримера.
+- Сервер open.mp или SA-MP 0.3.7 для Windows или Linux. 3DAndreas проверен с open.mp 1.6.7 на Windows, Ubuntu 20.04, Debian 12 и Ubuntu 24.04, а также с SA-MP 0.3.7-R2 на Windows. Сборкам для Linux нужна glibc 2.27 или новее.
+- Никаких других плагинов. Плагин streamer нужен, только чтобы показывать физические объекты через объекты стримера.
 
 ## Файлы
 
-Скачайте последний релиз из [Releases](https://github.com/imshooter/3DAndreas/releases) и распакуйте его в папку сервера:
+Скачайте последний релиз из [Releases](https://github.com/imshooter/3DAndreas/releases) и распакуйте в папку сервера архив для своего сервера и системы: `windows-x86` или `linux-x86` для open.mp, `samp-windows-x86` или `samp-linux-x86` для SA-MP:
 
 | Файл | Назначение |
 | --- | --- |
 | `components/3DAndreas.dll` или `components/3DAndreas.so` | Сам компонент, для Windows или Linux. open.mp загружает все компоненты из этой папки. |
-| `qawno/include/3DAndreas.inc` | Инклуд для скриптов. |
+| `plugins/3DAndreas.dll` или `plugins/3DAndreas.so` | Плагин, в архивах для SA-MP. Добавьте `3DAndreas.dll` или `3DAndreas.so` в строку `plugins` файла `server.cfg`. |
+| `qawno/include/3DAndreas.inc` или `pawno/include/3DAndreas.inc` | Инклуд для скриптов, в папке компилятора open.mp или SA-MP. |
 | `scriptfiles/3dandreas/world.db` | [База данных карты](Map-Database-ru). |
 | `scriptfiles/3dandreas/models.json` | [Настройки моделей](Model-Settings-ru): формы и значения для 203 моделей. |
 | `scriptfiles/3dandreas/navmesh.db` | [Навигационная сетка](Navigation-Mesh-ru), необязательная: где может пройти пешеход. Без неё вы сэкономите около 65 МБ памяти. |
@@ -27,6 +28,8 @@
 ```
 
 `streamer` необязателен. Если скрипт подключает его до `3DAndreas`, инклуд добавляет public, который двигает объекты стримера для [A3D_AttachDynamicObject](A3D_AttachDynamicObject-ru).
+
+В SA-MP вместо `<open.mp>` подключается `<a_samp>`. Тогда инклуд добавляет собственную public-функцию `@A3D_ServerNatives`, которая перечисляет нативы сервера, вызываемые плагином: плагину их не передают, и он находит их только в таблице нативов скрипта. Достаточно одного скрипта, который подключает инклуд.
 
 ## Первый запуск
 
@@ -44,6 +47,15 @@
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` Базы данных нет или она повреждена, и базы ColAndreas тоже не нашлось. Физические объекты работают, но карта пуста.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` Компонент перешёл на `scriptfiles/colandreas/ColAndreas.cadb`. См. [База данных карты](Map-Database-ru).
+
+## В SA-MP
+
+У плагина все нативы и колбэки компонента, из того же кода, и при запуске сервера он пишет те же строки. SA-MP не передаёт плагинам ни одного своего события, поэтому есть несколько отличий:
+
+- Игроки, транспорт и актёры читаются раз в тик, а объект 3DAndreas, который удалил скрипт, замечается в течение четверти секунды.
+- Транспорт, который ещё не синхронизировал ни один клиент, повёрнут на угол, с которым его создали, потому что сервер не хранит для него поворот, а пустой транспорт остаётся в интерьере последнего игрока, который в нём сидел.
+- Линия [маршрута](Routes-ru) на карте использует глобальные гангзоны — каждый квадрат занимает одну из 1024 гангзон сервера, — и видит их только этот игрок.
+- В SA-MP 0.3.7 нет пользовательских моделей, а интерфейс C++ для [других компонентов](Other-Components-ru) есть только в open.mp.
 
 ## Обновление
 

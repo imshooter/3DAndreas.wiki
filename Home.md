@@ -3,7 +3,7 @@
 > [!NOTE]
 > 3DAndreas is experimental and already runs in production. Its natives may still change from one version to the next. It was made with Claude Opus 5.5, a model by [Anthropic](https://www.anthropic.com).
 
-3DAndreas is an open.mp component that simulates physics on the map of San Andreas with [Jolt Physics](https://github.com/jrouwe/JoltPhysics), answers questions about that map and finds routes across it. Physics objects fall, roll, bounce and float, and players see them move. Scripts ask what a ray hits, where the ground is, what a shape overlaps, where the water lies, what a player has on screen, and the way to anywhere by road or on foot.
+3DAndreas is an open.mp component, and a plugin of SA-MP 0.3.7, that simulates physics on the map of San Andreas with [Jolt Physics](https://github.com/jrouwe/JoltPhysics), answers questions about that map and finds routes across it. Physics objects fall, roll, bounce and float, and players see them move. Scripts ask what a ray hits, where the ground is, what a shape overlaps, where the water lies, what a player has on screen, and the way to anywhere by road or on foot.
 
 ## Demo
 
@@ -11,12 +11,12 @@
 
 Physics objects moved by 3DAndreas, recorded in the game on an open.mp server. The picture opens the video on YouTube.
 
-This wiki describes version 0.9.1.
+This wiki describes version 0.9.2.
 
 ## Guides
 
-- [Installation](Installation): the files of a release, the include and the first start.
-- [Configuration](Configuration): the settings in `config.json` and when to change them.
+- [Installation](Installation): the files of a release for open.mp and for SA-MP, the include, the first start and what differs on SA-MP.
+- [Configuration](Configuration): the settings in `config.json`, or `server.cfg` on SA-MP, and when to change them.
 - [Physics objects](Physics-Objects): moving objects, static objects and zones, what players see, and how the simulation runs.
 - [Model settings](Model-Settings): `models.json`, the shape and the values each model starts with.
 - [World queries](World-Queries): what rays, sweeps and overlaps see and what they answer.
