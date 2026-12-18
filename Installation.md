@@ -7,7 +7,7 @@
 
 ## Files
 
-Download the latest release from [Releases](https://github.com/imshooter/3DAndreas/releases) and extract into the folder of the server the zip for your server and system, `windows-x86` or `linux-x86` for open.mp, `samp-windows-x86` or `samp-linux-x86` for SA-MP:
+Download the latest release from [Releases](https://github.com/imshooter/3DAndreas/releases) and extract into the folder of the server the zip for your server and system, `omp-windows-x86` or `omp-linux-x86` for open.mp, `samp-windows-x86` or `samp-linux-x86` for SA-MP:
 
 | File | Purpose |
 | --- | --- |
