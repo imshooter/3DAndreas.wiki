@@ -22,6 +22,26 @@
 }
 ```
 
+В SA-MP те же значения по умолчанию задаются строками `server.cfg`. Переключатель включается значениями `true`, `1`, `yes` или `on`, а любое другое значение его выключает. Сам SA-MP эти строки игнорирует.
+
+```
+3dandreas.database scriptfiles/3dandreas/world.db
+3dandreas.models scriptfiles/3dandreas/models.json
+3dandreas.navmesh scriptfiles/3dandreas/navmesh.db
+3dandreas.threads 2
+3dandreas.rate 60.0
+3dandreas.sync_error 0.1
+3dandreas.sync_horizon 0.3
+3dandreas.collision_speed 1.0
+3dandreas.bounce_speed 0.1
+3dandreas.contact_distance 0.02
+3dandreas.contact_cache false
+3dandreas.draw_distance 0.0
+3dandreas.max_updates 1000
+3dandreas.floor -100.0
+3dandreas.vehicles true
+```
+
 ## Карта
 
 ### `database`
@@ -98,4 +118,12 @@
     "sync_error": 0.05,
     "bounce_speed": 0.05
 }
+```
+
+В SA-MP, в `server.cfg`:
+
+```
+3dandreas.vehicles false
+3dandreas.sync_error 0.05
+3dandreas.bounce_speed 0.05
 ```

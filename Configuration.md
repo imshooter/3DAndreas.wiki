@@ -22,6 +22,26 @@ The settings live in `config.json` under `3dandreas`, or on SA-MP in `server.cfg
 }
 ```
 
+On SA-MP, the same defaults as lines of `server.cfg`. A switch is on with `true`, `1`, `yes` or `on`, and off with any other value. SA-MP itself ignores these lines.
+
+```
+3dandreas.database scriptfiles/3dandreas/world.db
+3dandreas.models scriptfiles/3dandreas/models.json
+3dandreas.navmesh scriptfiles/3dandreas/navmesh.db
+3dandreas.threads 2
+3dandreas.rate 60.0
+3dandreas.sync_error 0.1
+3dandreas.sync_horizon 0.3
+3dandreas.collision_speed 1.0
+3dandreas.bounce_speed 0.1
+3dandreas.contact_distance 0.02
+3dandreas.contact_cache false
+3dandreas.draw_distance 0.0
+3dandreas.max_updates 1000
+3dandreas.floor -100.0
+3dandreas.vehicles true
+```
+
 ## The map
 
 ### `database`
@@ -98,4 +118,12 @@ A server with many vehicles that does not need them in the physics world, and po
     "sync_error": 0.05,
     "bounce_speed": 0.05
 }
+```
+
+On SA-MP, in `server.cfg`:
+
+```
+3dandreas.vehicles false
+3dandreas.sync_error 0.05
+3dandreas.bounce_speed 0.05
 ```
