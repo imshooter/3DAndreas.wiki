@@ -16,7 +16,7 @@ This wiki describes version 0.9.2.
 ## Guides
 
 - [Installation](Installation): the files of a release for open.mp and for SA-MP, the include, the first start and what differs on SA-MP.
-- [Configuration](Configuration): the settings in `config.json`, or `server.cfg` on SA-MP, and when to change them.
+- [Configuration](Configuration): the settings in `config.json`, or `scriptfiles/3dandreas/config.cfg` on SA-MP, and when to change them.
 - [Physics objects](Physics-Objects): moving objects, static objects and zones, what players see, and how the simulation runs.
 - [Model settings](Model-Settings): `models.json`, the shape and the values each model starts with.
 - [World queries](World-Queries): what rays, sweeps and overlaps see and what they answer.

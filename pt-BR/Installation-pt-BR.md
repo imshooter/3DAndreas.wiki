@@ -57,9 +57,11 @@ O plugin tem todas as natives e callbacks do componente, do mesmo código, e esc
 - A linha de uma [rota](Routes-pt-BR) no mapa usa gang zones globais, cada quadrado uma das 1.024 do servidor, mostradas só para aquele jogador.
 - O SA-MP 0.3.7 não tem modelos customizados, e a interface em C++ de [outros componentes](Other-Components-pt-BR) é do open.mp.
 
+As configurações dele ficam no `scriptfiles/3dandreas/config.cfg`, como mostra a página [Configuração](Configuration-pt-BR). Os zips não trazem esse arquivo, então extrair uma versão nova por cima da antiga mantém ele.
+
 ## Atualizando
 
-Troque o componente e o include, e recompile os scripts para usar o que há de novo. Um script compilado com um include antigo continua funcionando enquanto as natives que ele chama mantiverem os argumentos. Um argumento adicionado no fim de uma native assume o valor padrão nos scripts compilados antes dele.
+Troque o componente, ou o plugin no SA-MP, e o include, e recompile os scripts para usar o que há de novo. Um script compilado com um include antigo continua funcionando enquanto as natives que ele chama mantiverem os argumentos. Um argumento adicionado no fim de uma native assume o valor padrão nos scripts compilados antes dele.
 
 ## Próximos passos
 

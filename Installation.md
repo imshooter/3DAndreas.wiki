@@ -57,9 +57,11 @@ The plugin has every native and callback of the component, from the same code, a
 - The line of a [route](Routes) on the map uses global gang zones, each square one of the 1,024 of the server, shown to that player alone.
 - SA-MP 0.3.7 has no custom models, and the C++ interface of [other components](Other-Components) is open.mp's.
 
+Its settings go in `scriptfiles/3dandreas/config.cfg`, as the [Configuration](Configuration) page shows. The zips leave that file out, so extracting a new version over the old keeps it.
+
 ## Updating
 
-Replace the component and the include, then recompile the scripts to use what is new. A script compiled with an older include keeps working as long as the natives it calls kept their arguments. An argument added at the end of a native takes its default in scripts compiled before it.
+Replace the component, or the plugin on SA-MP, and the include, then recompile the scripts to use what is new. A script compiled with an older include keeps working as long as the natives it calls kept their arguments. An argument added at the end of a native takes its default in scripts compiled before it.
 
 ## Next
 

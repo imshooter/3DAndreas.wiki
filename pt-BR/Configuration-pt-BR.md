@@ -1,6 +1,6 @@
 <a href="Configuration"><img src="https://img.shields.io/badge/English-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3QgeT0iMC4wMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEuNTM4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIzLjA3NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iNC42MTUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjYuMTU0IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSI3LjY5MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iOS4yMzEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEwLjc2OSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iMTIuMzA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSIxMy44NDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjE1LjM4NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iMTYuOTIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIxOC40NjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHdpZHRoPSIxMyIgaGVpZ2h0PSIxMC43NyIgZmlsbD0iIzNDM0I2RSIvPjwvc3ZnPg%3D%3D" alt="English"></a> <a href="Configuration-es"><img src="https://img.shields.io/badge/Espa%C3%B1ol-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjQUExNTFCIi8%2BPHJlY3QgeT0iNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjRjFCRjAwIi8%2BPC9zdmc%2B" alt="Español"></a> <img src="https://img.shields.io/badge/Portugu%C3%AAs-0969DA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDA5QzNCIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNSwyIDI4LDEwIDE1LDE4IDIsMTAiIGZpbGw9IiNGRkRGMDAiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjEwIiByPSI0LjYiIGZpbGw9IiMwMDI3NzYiLz48L3N2Zz4%3D" alt="Português"> <a href="Configuration-ru"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiMwMDM5QTYiLz48cmVjdCB5PSIxMy4zMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiNENTJCMUUiLz48L3N2Zz4%3D" alt="Русский"></a>
 
-As configurações ficam no `config.json`, dentro de `3dandreas`, ou no SA-MP no `server.cfg`, uma por linha com o mesmo nome depois de `3dandreas.`, como `3dandreas.threads 2`. Todas são opcionais, e a que faltar assume o valor padrão. Estes são os valores padrão:
+As configurações ficam no `config.json`, dentro de `3dandreas`, ou no SA-MP no `scriptfiles/3dandreas/config.cfg`, uma por linha com o mesmo nome, como `threads 2`. Todas são opcionais, e a que faltar assume o valor padrão. Estes são os valores padrão:
 
 ```json
 "3dandreas": {
@@ -22,24 +22,24 @@ As configurações ficam no `config.json`, dentro de `3dandreas`, ou no SA-MP no
 }
 ```
 
-No SA-MP, os mesmos valores padrão como linhas do `server.cfg`. Uma opção liga com `true`, `1`, `yes` ou `on`, e desliga com qualquer outro valor. O próprio SA-MP ignora essas linhas.
+No SA-MP, os mesmos valores padrão no `scriptfiles/3dandreas/config.cfg`. Uma opção liga com `true`, `1`, `yes` ou `on`, e desliga com qualquer outro valor. Uma linha que começa com `#` é comentário, e um nome que não é configuração é avisado no log.
 
 ```
-3dandreas.database scriptfiles/3dandreas/world.db
-3dandreas.models scriptfiles/3dandreas/models.json
-3dandreas.navmesh scriptfiles/3dandreas/navmesh.db
-3dandreas.threads 2
-3dandreas.rate 60.0
-3dandreas.sync_error 0.1
-3dandreas.sync_horizon 0.3
-3dandreas.collision_speed 1.0
-3dandreas.bounce_speed 0.1
-3dandreas.contact_distance 0.02
-3dandreas.contact_cache false
-3dandreas.draw_distance 0.0
-3dandreas.max_updates 1000
-3dandreas.floor -100.0
-3dandreas.vehicles true
+database scriptfiles/3dandreas/world.db
+models scriptfiles/3dandreas/models.json
+navmesh scriptfiles/3dandreas/navmesh.db
+threads 2
+rate 60.0
+sync_error 0.1
+sync_horizon 0.3
+collision_speed 1.0
+bounce_speed 0.1
+contact_distance 0.02
+contact_cache false
+draw_distance 0.0
+max_updates 1000
+floor -100.0
+vehicles true
 ```
 
 ## O mapa
@@ -120,10 +120,10 @@ Um servidor com muitos veículos que não precisa deles no mundo da física, e m
 }
 ```
 
-No SA-MP, no `server.cfg`:
+No SA-MP, no `scriptfiles/3dandreas/config.cfg`:
 
 ```
-3dandreas.vehicles false
-3dandreas.sync_error 0.05
-3dandreas.bounce_speed 0.05
+vehicles false
+sync_error 0.05
+bounce_speed 0.05
 ```

@@ -16,7 +16,7 @@ Esta wiki describe la versión 0.9.2.
 ## Guías
 
 - [Instalación](Installation-es): los archivos de una versión para open.mp y para SA-MP, el include, el primer arranque y lo que cambia en SA-MP.
-- [Configuración](Configuration-es): los ajustes de `config.json`, o de `server.cfg` en SA-MP, y cuándo cambiarlos.
+- [Configuración](Configuration-es): los ajustes de `config.json`, o de `scriptfiles/3dandreas/config.cfg` en SA-MP, y cuándo cambiarlos.
 - [Objetos con física](Physics-Objects-es): objetos que se mueven, objetos estáticos y zonas, lo que ven los jugadores y cómo funciona la simulación.
 - [Ajustes de modelos](Model-Settings-es): `models.json`, la forma y los valores con los que empieza cada modelo.
 - [Consultas al mundo](World-Queries-es): qué ven los rayos, los barridos y los solapamientos, y qué responden.
