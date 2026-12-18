@@ -102,7 +102,21 @@ Los números varían cerca de una quinta parte de una sesión a otra en el mismo
 
 ## Vehículos
 
-Mil vehículos estacionados cuestan 4,3 ms por segundo, la comprobación de sus posiciones en cada paso. Con `3dandreas.vehicles` en `false`, el mismo servidor cuesta 0,43 ms por segundo. Consulta [Configuración](Configuration-es). En SA-MP el plugin los lee a través de las natives del servidor: con 1.000 vehículos estacionados y 200 actores tardó 8,5 ms por segundo, frente a 5,5 ms en open.mp. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-es) busca en el broadphase: entre 1.000 vehículos, 2.000 búsquedas tardan 23 ms.
+Mil vehículos estacionados cuestan 4,3 ms por segundo, la comprobación de sus posiciones en cada paso. Con `3dandreas.vehicles` en `false`, el mismo servidor cuesta 0,43 ms por segundo. Consulta [Configuración](Configuration-es). En SA-MP cuestan más, como muestra la sección siguiente. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-es) busca en el broadphase: entre 1.000 vehículos, 2.000 búsquedas tardan 23 ms.
+
+## open.mp y SA-MP
+
+El plugin de SA-MP 0.3.7 se compila con el mismo código que el componente, así que una consulta que solo pregunta al núcleo cuesta lo mismo en los dos servidores. Lo que cambia es cómo cada uno lee el mundo: el componente lee los jugadores, vehículos y actores directamente de los pools de open.mp, y el plugin los lee a través de las natives de SA-MP una vez por tick.
+
+![Solo leer el mundo cuesta distinto en SA-MP](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/servers.svg)
+
+- Los rayos, las líneas de visión, la altura del suelo, los puntos dentro del mapa y las rutas cuestan lo mismo, con menos de un 4% de diferencia.
+- Con 1.000 vehículos estacionados y 200 actores, el plugin tarda 8,5 ms por segundo frente a 5,7 ms en open.mp: es lo que cuesta leer cada vehículo y cada actor en cada paso. Sin nada en el mundo, SA-MP cuesta menos, 0,13 frente a 0,20 ms por segundo.
+- Una búsqueda de los actores en una esfera tarda 3,95 µs en SA-MP frente a 7,35 µs en open.mp, porque usa la lectura de ese tick donde open.mp vuelve a leer cada actor de su pool. Una búsqueda de los vehículos cuesta lo mismo, porque las dos miran en el broadphase.
+- 200 pelotas cayendo sobre el aeropuerto cuestan 15 ms por segundo en los dos, con unos 750 movimientos de sus objetos por segundo.
+- El mapa se lee y se construye en 583 ms en SA-MP y en 558 ms en open.mp.
+
+Los dos ejecutaron `tests/servers.pwn`, el mismo script, con `tests/servers.sh`, uno después del otro en un mismo ordenador, con el mismo `world.db`, `navmesh.db` y `models.json`, dos hilos y ningún jugador conectado. Cada número es la mediana de tres ejecuciones. SA-MP hizo 180 ticks por segundo y open.mp 200.
 
 ## Medir un servidor
 

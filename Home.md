@@ -26,7 +26,7 @@ This wiki describes version 0.9.2.
 - [Tables of discs](Disc-Tables): shots of pool, pucks and curling stones worked out at once and played back with moves of objects.
 - [Map database](Map-Database): what `world.db` holds, how to build it and its format.
 - [Coming from ColAndreas](Coming-from-ColAndreas): the differences and the native that replaces each function.
-- [Performance](Performance): what each query and each kind of load costs.
+- [Performance](Performance): what each query and each kind of load costs, on open.mp and on SA-MP.
 
 ## Reference
 

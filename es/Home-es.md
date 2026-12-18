@@ -26,7 +26,7 @@ Esta wiki describe la versión 0.9.2.
 - [Mesas de discos](Disc-Tables-es): tiradas de billar, discos de hockey y piedras de curling calculadas de una vez y reproducidas moviendo objetos.
 - [Base de datos del mapa](Map-Database-es): qué contiene `world.db`, cómo construirlo y su formato.
 - [Viniendo de ColAndreas](Coming-from-ColAndreas-es): las diferencias y la native que reemplaza cada función.
-- [Rendimiento](Performance-es): lo que cuesta cada consulta y cada tipo de carga.
+- [Rendimiento](Performance-es): lo que cuesta cada consulta y cada tipo de carga, en open.mp y en SA-MP.
 
 ## Referencia
 

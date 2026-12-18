@@ -102,7 +102,21 @@ The numbers change by about a fifth from one session to another on the same comp
 
 ## Vehicles
 
-A thousand parked vehicles cost 4.3 ms a second, the check of their positions on every step. With `3dandreas.vehicles` set to `false`, the same server costs 0.43 ms a second. See [Configuration](Configuration). On SA-MP the plugin reads them through the natives of the server: with 1,000 parked vehicles and 200 actors it took 8.5 ms a second, against 5.5 ms on open.mp. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere) looks in the broadphase: among 1,000 vehicles, 2,000 searches take 23 ms.
+A thousand parked vehicles cost 4.3 ms a second, the check of their positions on every step. With `3dandreas.vehicles` set to `false`, the same server costs 0.43 ms a second. See [Configuration](Configuration). On SA-MP they cost more, as the next section shows. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere) looks in the broadphase: among 1,000 vehicles, 2,000 searches take 23 ms.
+
+## open.mp and SA-MP
+
+The plugin of SA-MP 0.3.7 is built from the same code as the component, so a query that asks only the core costs the same on both servers. What differs is how each reads the world: the component reads players, vehicles and actors straight from the pools of open.mp, and the plugin reads them through the natives of SA-MP once a tick.
+
+![Only reading the world costs differently on SA-MP](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/servers.svg)
+
+- Rays, lines of sight, the height of the ground, points inside the map and routes cost the same, within 4%.
+- With 1,000 parked vehicles and 200 actors, the plugin takes 8.5 ms a second against 5.7 ms on open.mp, the cost of reading every vehicle and actor on every step. With nothing in the world, SA-MP costs less, 0.13 against 0.20 ms a second.
+- A search of the actors in a sphere takes 3.95 µs on SA-MP against 7.35 µs on open.mp, since it uses the reading of that tick where open.mp reads every actor from its pool again. A search of the vehicles costs the same, as both look in the broadphase.
+- 200 balls falling onto the airport cost 15 ms a second on both, with about 750 moves of their objects a second.
+- The map is read and built in 583 ms on SA-MP and in 558 ms on open.mp.
+
+Both ran `tests/servers.pwn`, the same script, through `tests/servers.sh`, one at a time on one computer, with the same `world.db`, `navmesh.db` and `models.json`, two threads and no players connected. Each number is the median of three runs. SA-MP ran 180 ticks a second and open.mp 200.
 
 ## Measuring a server
 

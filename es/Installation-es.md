@@ -59,6 +59,8 @@ El plugin tiene todas las natives y callbacks del componente, con el mismo códi
 
 Sus ajustes van en `scriptfiles/3dandreas/config.cfg`, como muestra la página [Configuración](Configuration-es). Los zips no traen ese archivo, así que extraer una versión nueva encima de la anterior lo conserva.
 
+Lo que cuesta 3DAndreas en cada servidor está en la página [Rendimiento](Performance-es).
+
 ## Actualizar
 
 Reemplaza el componente, o el plugin en SA-MP, y el include, y vuelve a compilar los scripts para usar lo nuevo. Un script compilado con un include más antiguo sigue funcionando mientras las natives que llama conserven sus argumentos. Un argumento añadido al final de una native toma su valor por defecto en los scripts compilados antes.
