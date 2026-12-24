@@ -41,11 +41,11 @@ native Physic:A3D_CreateBox(
 ## Retorno
 
 - O objeto com física.
-- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou passa de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 
-Os tamanhos são comprimentos inteiros ao longo dos eixos da caixa, não metades. A caixa fica centralizada na posição, enquanto um modelo é desenhado em volta da própria origem. Para um modelo cuja colisão não fica centralizada na origem (por exemplo, com a origem embaixo), a [A3D_CreateObject](A3D_CreateObject-pt-BR) encaixa melhor.
+Os tamanhos são comprimentos inteiros ao longo dos eixos da caixa, não metades. A caixa fica centralizada na posição, enquanto um modelo é desenhado em volta da própria origem. Para um modelo cuja colisão não fica centralizada na origem (por exemplo, com a origem embaixo), a [A3D_CreateObject](A3D_CreateObject-pt-BR) encaixa melhor. Uma caixa com menos de um centímetro de espessura fica com um centímetro.
 
 Uma caixa custa menos que um objeto em forma de modelo, e desliza e tomba do mesmo jeito. A superfície de uma caixa é `0`. O resto funciona como na [A3D_CreateObject](A3D_CreateObject-pt-BR).
 

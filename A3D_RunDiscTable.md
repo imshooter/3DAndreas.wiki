@@ -24,7 +24,7 @@ native A3D_RunDiscTable(
 | `Float:velocityX` | Its speed on the X axis, in m/s. | |
 | `Float:velocityY` | Its speed on the Y axis, in m/s. | |
 | `Float:limit` | Seconds after which every disc is stopped. | `20.0` |
-| `steps` | Most steps kept. The run stops every disc when it nears them. | `4096` |
+| `steps` | Most steps kept, `65536` at most. The run stops every disc when it nears them. | `4096` |
 
 ## Returns
 

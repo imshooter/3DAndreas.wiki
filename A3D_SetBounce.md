@@ -18,7 +18,7 @@ native bool:A3D_SetBounce(Physic:physicid, Float:bounce);
 ## Returns
 
 - `true` when the bounce was set.
-- `false` when `physicid` is not a physics object.
+- `false` when `physicid` is not a physics object, or `bounce` is negative.
 
 ## Remarks
 

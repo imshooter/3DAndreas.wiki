@@ -49,7 +49,7 @@ native bool:A3D_PredictTrajectory(
 | `&material` | Superfície do jogo onde ele cai. | `0` |
 | `Float:radius` | Raio do que é arremessado, ou `0.0` para um ponto. | `0.0` |
 | `Float:gravity` | Gravidade em metros por segundo ao quadrado. | `9.81` |
-| `Float:duration` | Voo mais longo acompanhado, em segundos. | `10.0` |
+| `Float:duration` | Voo mais longo acompanhado, em segundos, no máximo `600.0`. | `10.0` |
 | `worldid` | Mundo virtual onde procurar, ou `-1` para todos os mundos. | `-1` |
 | `A3D_COLLIDE:flags` | Onde ele pode cair. | `A3D_COLLIDE_ALL` |
 | `interiorid` | Interior a que se aplica, ou `-1` para todos os interiores. | `-1` |

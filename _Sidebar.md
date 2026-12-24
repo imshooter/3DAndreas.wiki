@@ -120,6 +120,8 @@
 
 - [A3D_SweepSphere](A3D_SweepSphere)
 - [A3D_SweepModel](A3D_SweepModel)
+- [A3D_RestModel](A3D_RestModel)
+- [A3D_PutDownModel](A3D_PutDownModel)
 - [A3D_OverlapSphere](A3D_OverlapSphere)
 - [A3D_OverlapBox](A3D_OverlapBox)
 - [A3D_OverlapModel](A3D_OverlapModel)
@@ -212,6 +214,7 @@
 - [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset)
 - [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition)
 - [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight)
+- [A3D_FitVehicle](A3D_FitVehicle)
 
 </details>
 

@@ -17,7 +17,7 @@ native bool:A3D_SetDamping(Physic:physicid, Float:linear, Float:angular);
 ## Returns
 
 - `true` when the damping was set.
-- `false` when `physicid` is not a moving physics object.
+- `false` when `physicid` is not a moving physics object, or a value is negative.
 
 ## Remarks
 

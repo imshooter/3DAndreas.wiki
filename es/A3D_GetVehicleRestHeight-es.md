@@ -21,6 +21,8 @@ native Float:A3D_GetVehicleRestHeight(modelid);
 
 Las alturas de los 160 vehículos terrestres, coches, motos, camiones y demás, salen de los archivos del juego. Un vehículo creado a la altura del suelo más esta queda apoyado en sus ruedas, sin caer.
 
+En una pendiente, o donde puede haber algo en medio, [A3D_FitVehicle](A3D_FitVehicle-es) da la altura y dice si el vehículo cabe.
+
 ## Ejemplo
 
 Crea un vehículo apoyado en el suelo en un punto.
@@ -51,5 +53,6 @@ stock CreateVehicleOnGround(modelid, Float:x, Float:y, Float:angle, colour1, col
 
 ## Relacionado
 
+- [A3D_FitVehicle](A3D_FitVehicle-es): Dice si un vehículo terrestre cabe parado en un lugar, mirando hacia un ángulo, y a qué altura crearlo para que no caiga ni se hunda en el suelo.
 - [A3D_FindGround](A3D_FindGround-es): Encuentra el suelo bajo un punto.
 - [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-es): Encuentra dónde está en el mundo una parte de un vehículo, como el maletero para que un jugador lo abra o la tapa del depósito para repostar.

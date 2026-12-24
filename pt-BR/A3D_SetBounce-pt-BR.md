@@ -18,7 +18,7 @@ native bool:A3D_SetBounce(Physic:physicid, Float:bounce);
 ## Retorno
 
 - `true` quando o quique foi definido.
-- `false` quando `physicid` não é um objeto com física.
+- `false` quando `physicid` não é um objeto com física ou `bounce` é menor que `0.0`.
 
 ## Observações
 

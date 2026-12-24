@@ -31,11 +31,11 @@ native Physic:A3D_CreateSphere(
 ## Returns
 
 - The physics object.
-- `INVALID_PHYSIC_ID` when the radius is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when the radius is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 
-A sphere is the cheapest body and the only one that rolls without wobbling. It suits balls, stones and anything round. The model only decides what players see, so its size should match the radius. [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere) gives the radius of a model.
+A sphere is the cheapest body and the only one that rolls without wobbling. It suits balls, stones and anything round. The model only decides what players see, so its size should match the radius. [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere) gives the radius of a model. A sphere less than a centimetre across is made that wide.
 
 A model of `-1` shows nothing. Such a sphere still moves, collides and calls its callbacks, which makes it a probe or a body for a streamer object given with [A3D_AttachDynamicObject](A3D_AttachDynamicObject).
 

@@ -8,7 +8,8 @@ As consultas fazem uma pergunta ao mundo e respondem na hora, dentro da native. 
 | O caminho está livre? | [A3D_IsLineOfSight](A3D_IsLineOfSight-pt-BR) |
 | Onde fica o chão? | [A3D_FindGround](A3D_FindGround-pt-BR), [A3D_FindRandomPoint](A3D_FindRandomPoint-pt-BR) |
 | Onde algo com tamanho para? | [A3D_SweepSphere](A3D_SweepSphere-pt-BR), [A3D_SweepModel](A3D_SweepModel-pt-BR), [A3D_PredictTrajectory](A3D_PredictTrajectory-pt-BR) |
-| Como um objeto fica apoiado no chão? | [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR), [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR), [A3D_SweepModel](A3D_SweepModel-pt-BR) |
+| Como um objeto fica apoiado no chão? | [A3D_RestModel](A3D_RestModel-pt-BR), [A3D_PutDownModel](A3D_PutDownModel-pt-BR), [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR), [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR) |
+| Um veículo cabe aqui? | [A3D_FitVehicle](A3D_FitVehicle-pt-BR), [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-pt-BR) |
 | O que está dentro de uma forma? | [A3D_OverlapSphere](A3D_OverlapSphere-pt-BR), [A3D_OverlapBox](A3D_OverlapBox-pt-BR), [A3D_OverlapModel](A3D_OverlapModel-pt-BR), [A3D_IsModelColliding](A3D_IsModelColliding-pt-BR) |
 | Quem está por perto? | [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere-pt-BR), [A3D_GetPlayersInCone](A3D_GetPlayersInCone-pt-BR), [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-pt-BR), [A3D_GetActorsInSphere](A3D_GetActorsInSphere-pt-BR), [A3D_GetActorsInCone](A3D_GetActorsInCone-pt-BR) |
 | Para o que um jogador está olhando? | [A3D_GetPlayerTarget](A3D_GetPlayerTarget-pt-BR), [A3D_GetScreenTarget](A3D_GetScreenTarget-pt-BR) |

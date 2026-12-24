@@ -63,77 +63,46 @@ The model is the convex hull of what its .dff file draws, turned by the rotation
 
 A model that starts inside something stops where it starts. Something it only touches without being in its way, such as a wall it slides down or a floor it rises from, does not stop it, so a sweep forward that ends against a wall can be followed by a sweep down along it.
 
-Two sweeps put an item down in front of a player. The first, forward from the hands, stops it short of walls and of tables as high as the hands, and the second, down, rests it on whatever lies under its whole shape. Each takes 0.5 to 5.5 microseconds, the most in downtown Los Santos, where the map is densest.
+To put an item down, [A3D_RestModel](A3D_RestModel) lowers it and leans it with the ground, and [A3D_PutDownModel](A3D_PutDownModel) carries it in front of a player first. A sweep takes 0.8 to 5.7 microseconds, the most in downtown Los Santos, where the map is densest.
 
 ## Example
 
-Puts a gun down in front of a player, forward from the hands and then down.
+Lowers the container a crane holds until it touches what is under it.
 
 ```pawn
-#define GUN_MODEL                       (355)
-#define DROP_DISTANCE                   (0.85)
-#define HAND_HEIGHT                     (0.2)
-#define DROP_DEPTH                      (3.0)
+#define CONTAINER_MODEL                 (2934)
+#define LOWER_SPEED                     (2.0)
 
-stock PutGunDown(playerid) {
+stock LowerContainer(objectid, Float:depth) {
     new
         Float:x,
         Float:y,
         Float:z,
-        Float:angle,
         Float:rx,
         Float:ry,
-        Float:rz
+        Float:rz,
+        Float:stopX,
+        Float:stopY,
+        Float:stopZ
     ;
 
-    GetPlayerPos(playerid, x, y, z);
-    GetPlayerFacingAngle(playerid, angle);
-
-    if (!A3D_GetModelRestRotation(GUN_MODEL, 90.0, 0.0, angle, rx, ry, rz)) {
-        return INVALID_OBJECT_ID;
-    }
-
-    new const
-        Float:handZ = z + HAND_HEIGHT,
-        Float:frontX = x + DROP_DISTANCE * floatsin(-angle, degrees),
-        Float:frontY = y + DROP_DISTANCE * floatcos(-angle, degrees)
-    ;
-
-    new
-        Float:reachX,
-        Float:reachY,
-        Float:reachZ,
-        Float:restX,
-        Float:restY,
-        Float:restZ
-    ;
+    GetObjectPos(objectid, x, y, z);
+    GetObjectRot(objectid, rx, ry, rz);
 
     A3D_SweepModel(
-        GUN_MODEL, x, y, handZ,
-        frontX, frontY, handZ,
+        CONTAINER_MODEL, x, y, z,
+        x, y, z - depth,
         rx, ry, rz,
-        reachX, reachY, reachZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+        stopX, stopY, stopZ
     );
 
-    new const bool:rests = A3D_SweepModel(
-        GUN_MODEL, reachX, reachY, handZ,
-        reachX, reachY, handZ - DROP_DEPTH,
-        rx, ry, rz,
-        restX, restY, restZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
-    );
-
-    if (!rests) {
-        return INVALID_OBJECT_ID;
-    }
-
-    return CreateObject(GUN_MODEL, restX, restY, restZ, rx, ry, rz);
+    return MoveObject(objectid, stopX, stopY, stopZ, LOWER_SPEED);
 }
 ```
 
 ## Related
 
+- [A3D_RestModel](A3D_RestModel): Lower a model from a place until it rests on what lies under it, and give where and how it rests, to put an object down on the ground, a table or a pile.
+- [A3D_PutDownModel](A3D_PutDownModel): Carry a model level from a place towards another and put it down there, to set an object down in front of a player or an NPC.
 - [A3D_SweepSphere](A3D_SweepSphere): Move a sphere along a segment and find where it first touches something.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation): Find how a model, as the game draws it, rests on level ground when it is laid there with a rotation.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox): Find the box that holds a model as the game draws it, around its position.

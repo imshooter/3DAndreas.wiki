@@ -5,8 +5,8 @@ A physics object is a body the component simulates. Scripts create three kinds:
 | Kind | Created with | Moves | Players see |
 | --- | --- | --- | --- |
 | Moving object | [A3D_CreateObject](A3D_CreateObject), [A3D_CreateSphere](A3D_CreateSphere), [A3D_CreateBox](A3D_CreateBox) | Yes | A global object the component moves, or a streamer object |
-| Static object | [A3D_CreateStaticObject](A3D_CreateStaticObject), [A3D_CreateStaticBox](A3D_CreateStaticBox), [A3D_CreateStaticCylinder](A3D_CreateStaticCylinder), [A3D_CreateArea](A3D_CreateArea) | No | Nothing |
-| Zone | [A3D_CreateZone](A3D_CreateZone), [A3D_CreateZoneSphere](A3D_CreateZoneSphere) | No | Nothing |
+| Static object | [A3D_CreateStaticObject](A3D_CreateStaticObject), [A3D_CreateStaticBox](A3D_CreateStaticBox), [A3D_CreateStaticCylinder](A3D_CreateStaticCylinder), [A3D_CreateArea](A3D_CreateArea) | Only with [A3D_MoveObject](A3D_MoveObject) | Nothing |
+| Zone | [A3D_CreateZone](A3D_CreateZone), [A3D_CreateZoneSphere](A3D_CreateZoneSphere) | Only with [A3D_MoveObject](A3D_MoveObject) | Nothing |
 
 Moving objects fall, roll, bounce and push each other. Static objects stand still and stop them. Zones stop nothing and report the moving objects that enter and leave them.
 
@@ -28,6 +28,8 @@ Eight numbers can be kept on each object with [A3D_SetExtra](A3D_SetExtra), such
 | A sphere, a box or a cylinder | That shape | That shape |
 
 A convex hull wraps the model like a sheet of plastic, so a hollow model moves as a solid block. A model with no collision in the [map database](Map-Database) makes a moving object only through a shape in [models.json](Model-Settings), which the file of a release gives to balls, weapons and many items.
+
+A body is at least a centimetre thick and at most 10 kilometres wide, and stands within 1,000 kilometres of the middle of the map. A native given a larger size, a farther place, an infinite value or one that is not a number changes nothing and returns `false`, or `INVALID_PHYSIC_ID` when it creates.
 
 ## What players see
 
@@ -87,7 +89,7 @@ They follow the server on every step. Moving objects bounce off them, and querie
 
 A client sends its position about every 30 milliseconds and the simulation steps every 17, so between two positions a player or a vehicle is carried on by the velocity its client sent, for a tenth of a second at most. Moved straight to each position, it would jump and stand still in turn, and a crate it pushes would be kicked to twice the speed and slide off at every packet.
 
-A player is a body of 80 kilograms driven to that place, never faster than the player walks plus one metre a second, and put there at once when it falls a metre behind. Crates caught between a player and something else push back instead of being thrown, and a player who walks into a pile pushes it like a person would. Vehicles and actors cannot be pushed at all.
+A player is a body of 80 kilograms driven to that place, never faster than the player walks plus one metre a second, and put there at once when it falls a metre behind. Crates caught between a player and something else push back instead of being thrown, and a player who walks into a pile pushes it like a person would. A vehicle or an actor pushes what is in its way at the speed it goes, and cannot be pushed at all. One that is suddenly elsewhere, because its driver lags or a script put it there, throws nothing on the way: what rested on it falls, and what it comes to stand over is pushed out. What a vehicle or a moving gate presses against the map stays there, and never leaves the map through the ground or a wall.
 
 ## Virtual worlds
 
@@ -97,6 +99,7 @@ An object of one world collides with the bodies of that world and with those of 
 
 - [A3D_OnCollided](A3D_OnCollided): a moving object hit something at least as fast as its collision speed.
 - [A3D_OnStopped](A3D_OnStopped): a moving object came to rest.
+- [A3D_OnMoved](A3D_OnMoved): a static object or zone reached the end of its move.
 - [A3D_OnEntered](A3D_OnEntered) and [A3D_OnLeft](A3D_OnLeft): a moving object entered or left a zone.
 
 Events are collected during a step and called after it, in the script that owns the object or the zone. Destroying objects inside them is safe.

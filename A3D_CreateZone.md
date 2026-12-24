@@ -39,11 +39,11 @@ native Physic:A3D_CreateZone(
 ## Returns
 
 - The zone.
-- `INVALID_PHYSIC_ID` when a size is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when a size is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 
-A zone stops nothing and no query finds it. It only reports moving physics objects. Players, vehicles, actors and static objects never enter it.
+A zone stops nothing and no query finds it. It only reports moving physics objects. Players, vehicles, actors and static objects never enter it. A zone thinner than a centimetre is made that thick.
 
 [A3D_OnEntered](A3D_OnEntered) is called when an object starts to overlap the zone and [A3D_OnLeft](A3D_OnLeft) when it stops. An object that comes to rest inside a zone stays inside it, and its next move calls nothing until it leaves. A zone created over an object already inside calls [A3D_OnEntered](A3D_OnEntered) at the next step. The calls come after the step that saw the change, in the script that created the zone. The collision flags of the object do not matter, a zone sees every moving object of its world.
 

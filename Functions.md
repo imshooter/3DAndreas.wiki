@@ -31,7 +31,9 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_SetGravity](A3D_SetGravity) | Set how strongly a moving physics object falls. |
 | [A3D_SetRollingFriction](A3D_SetRollingFriction) | Slow a moving physics object down by a constant amount, as a ball rolling on cloth. |
 | [A3D_SetPlanar](A3D_SetPlanar) | Keep a moving physics object at its height, so it only moves along the ground. |
-| [A3D_IsMoving](A3D_IsMoving) | Whether a moving physics object is awake. |
+| [A3D_IsMoving](A3D_IsMoving) | Whether a moving physics object is awake, or a static object or zone is still moving under `A3D_MoveObject`. |
+| [A3D_MoveObject](A3D_MoveObject) | Move a static object or zone in a straight line at a speed, as `MoveObject` moves an object, turning it on the way so it reaches the rotation as it arrives. |
+| [A3D_StopObject](A3D_StopObject) | End the move `A3D_MoveObject` gave a static object or zone, where it is now. |
 
 ## Placement
 
@@ -67,6 +69,8 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_AttachDynamicObject](A3D_AttachDynamicObject) | Show a moving physics object with a streamer object instead of a global object. |
 | [A3D_SetExtra](A3D_SetExtra) | Keep a number on a physics object, such as the item it stands for. |
 | [A3D_GetExtra](A3D_GetExtra) | Read a number kept on a physics object with `A3D_SetExtra`. |
+| [A3D_HasExtra](A3D_HasExtra) | Whether a physics object keeps a number in a slot: always for the slots `0` to `7`, and for a key once it was set. |
+| [A3D_RemoveExtra](A3D_RemoveExtra) | Forget a number kept on a physics object: a key goes, and a slot from `0` to `7` goes back to `0`. |
 | [A3D_GetStats](A3D_GetStats) | What the component has done since the server started. |
 
 ## Rays
@@ -85,6 +89,8 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | --- | --- |
 | [A3D_SweepSphere](A3D_SweepSphere) | Move a sphere along a segment and find where it first touches something. |
 | [A3D_SweepModel](A3D_SweepModel) | Move a model, as the game draws it, along a segment and find where it first touches something. |
+| [A3D_RestModel](A3D_RestModel) | Lower a model from a place until it rests on what lies under it, and give where and how it rests, to put an object down on the ground, a table or a pile. |
+| [A3D_PutDownModel](A3D_PutDownModel) | Carry a model level from a place towards another and put it down there, to set an object down in front of a player or an NPC. |
 | [A3D_OverlapSphere](A3D_OverlapSphere) | Find everything a sphere overlaps. |
 | [A3D_OverlapBox](A3D_OverlapBox) | Find everything a box overlaps, such as the room a vehicle or an object needs. |
 | [A3D_OverlapModel](A3D_OverlapModel) | Find everything a model would overlap at a position, such as before placing an object. |
@@ -169,6 +175,7 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset) | Find where a point of the world lies relative to a vehicle, such as whether a player stands behind it. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition) | Find where a part of a vehicle lies in the world, such as the boot for a player to open it or the petrol cap to refuel. |
 | [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight) | Find how far the position of a land vehicle is over level ground when it stands still, to place one on the ground without a drop. |
+| [A3D_FitVehicle](A3D_FitVehicle) | Whether a land vehicle fits standing at a place and facing an angle, and the height to create it at so it neither drops nor sinks. |
 
 ## Routes
 
@@ -233,6 +240,7 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | --- | --- |
 | [A3D_OnCollided](A3D_OnCollided) | A moving physics object hit something faster than its collision speed. |
 | [A3D_OnStopped](A3D_OnStopped) | A moving physics object came to rest, or fell below `3dandreas.floor` and was stopped there. |
+| [A3D_OnMoved](A3D_OnMoved) | A static object or zone reached the end of the move `A3D_MoveObject` gave it. |
 | [A3D_OnEntered](A3D_OnEntered) | A moving physics object entered a zone. |
 | [A3D_OnLeft](A3D_OnLeft) | A moving physics object left a zone. |
 | [A3D_OnRouteArrived](A3D_OnRouteArrived) | A player reached the end of the route shown to them. The route stays on the map until it is hidden or destroyed. |

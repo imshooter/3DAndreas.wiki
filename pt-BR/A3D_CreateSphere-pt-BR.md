@@ -31,11 +31,11 @@ native Physic:A3D_CreateSphere(
 ## Retorno
 
 - O objeto com física.
-- `INVALID_PHYSIC_ID` quando o raio não é positivo ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando o raio não é positivo ou passa de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 
-Uma esfera é o corpo mais barato e o único que rola sem balançar. Ela serve para bolas, pedras e qualquer coisa redonda. O modelo só decide o que os jogadores veem, então o tamanho dele deve bater com o raio. A [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-pt-BR) dá o raio de um modelo.
+Uma esfera é o corpo mais barato e o único que rola sem balançar. Ela serve para bolas, pedras e qualquer coisa redonda. O modelo só decide o que os jogadores veem, então o tamanho dele deve bater com o raio. A [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-pt-BR) dá o raio de um modelo. Uma esfera com menos de um centímetro de largura fica com um centímetro.
 
 Com o modelo `-1`, nada é mostrado. Essa esfera ainda se move, colide e chama as callbacks, o que faz dela uma sonda ou o corpo de um objeto do streamer passado com a [A3D_AttachDynamicObject](A3D_AttachDynamicObject-pt-BR).
 

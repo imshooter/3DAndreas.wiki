@@ -20,7 +20,7 @@ native bool:A3D_SetGravity(Physic:physicid, Float:gravity);
 
 ## Observações
 
-Todo objeto móvel começa com a gravidade do jogo, `9.81`. Uma gravidade `0.0` faz um objeto flutuar como no espaço, e uma negativa faz ele subir como um balão. O amortecimento continua freando ele.
+Todo objeto móvel começa com a gravidade do jogo, `9.81`. Uma gravidade `0.0` faz um objeto flutuar como no espaço, e uma negativa faz ele subir como um balão. O amortecimento continua freando ele. A chamada acorda o objeto, então um que está parado reage na hora.
 
 ## Exemplo
 

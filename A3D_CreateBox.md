@@ -41,11 +41,11 @@ native Physic:A3D_CreateBox(
 ## Returns
 
 - The physics object.
-- `INVALID_PHYSIC_ID` when a size is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when a size is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 
-The sizes are full lengths along the axes of the box, not half lengths. The box is centred on the position, while a model is drawn around its own origin. A model whose collision is not centred on its origin, such as one with its origin at the bottom, fits better with [A3D_CreateObject](A3D_CreateObject).
+The sizes are full lengths along the axes of the box, not half lengths. The box is centred on the position, while a model is drawn around its own origin. A model whose collision is not centred on its origin, such as one with its origin at the bottom, fits better with [A3D_CreateObject](A3D_CreateObject). A box thinner than a centimetre is made that thick.
 
 A box is cheaper than a model shaped object and slides and tips over like one. The surface of a box is `0`. Everything else follows [A3D_CreateObject](A3D_CreateObject).
 

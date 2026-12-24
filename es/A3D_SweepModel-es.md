@@ -63,77 +63,46 @@ El modelo es la envolvente convexa de lo que dibuja su archivo .dff, girada con 
 
 Un modelo que empieza dentro de algo se detiene donde empieza. Lo que solo toca sin estar en su camino, como una pared por la que baja o un suelo desde el que sube, no lo detiene. Así, a un barrido hacia adelante que termina contra una pared le puede seguir un barrido hacia abajo pegado a ella.
 
-Dos barridos dejan un objeto delante de un jugador. El primero, hacia adelante desde las manos, lo detiene antes de las paredes y de las mesas tan altas como las manos. El segundo, hacia abajo, lo apoya sobre lo que haya bajo toda su forma. Cada uno tarda de 0,5 a 5,5 microsegundos; lo máximo, en el centro de Los Santos, donde el mapa es más denso.
+Para dejar un objeto, [A3D_RestModel](A3D_RestModel-es) lo baja y lo inclina con el suelo, y [A3D_PutDownModel](A3D_PutDownModel-es) antes lo lleva delante del jugador. Un barrido tarda de 0,8 a 5,7 microsegundos; lo máximo, en el centro de Los Santos, donde el mapa es más denso.
 
 ## Ejemplo
 
-Deja un arma delante de un jugador, primero hacia adelante desde las manos y luego hacia abajo.
+Baja el contenedor que sostiene una grúa hasta que toca lo que hay debajo.
 
 ```pawn
-#define GUN_MODEL                       (355)
-#define DROP_DISTANCE                   (0.85)
-#define HAND_HEIGHT                     (0.2)
-#define DROP_DEPTH                      (3.0)
+#define CONTAINER_MODEL                 (2934)
+#define LOWER_SPEED                     (2.0)
 
-stock PutGunDown(playerid) {
+stock LowerContainer(objectid, Float:depth) {
     new
         Float:x,
         Float:y,
         Float:z,
-        Float:angle,
         Float:rx,
         Float:ry,
-        Float:rz
+        Float:rz,
+        Float:stopX,
+        Float:stopY,
+        Float:stopZ
     ;
 
-    GetPlayerPos(playerid, x, y, z);
-    GetPlayerFacingAngle(playerid, angle);
-
-    if (!A3D_GetModelRestRotation(GUN_MODEL, 90.0, 0.0, angle, rx, ry, rz)) {
-        return INVALID_OBJECT_ID;
-    }
-
-    new const
-        Float:handZ = z + HAND_HEIGHT,
-        Float:frontX = x + DROP_DISTANCE * floatsin(-angle, degrees),
-        Float:frontY = y + DROP_DISTANCE * floatcos(-angle, degrees)
-    ;
-
-    new
-        Float:reachX,
-        Float:reachY,
-        Float:reachZ,
-        Float:restX,
-        Float:restY,
-        Float:restZ
-    ;
+    GetObjectPos(objectid, x, y, z);
+    GetObjectRot(objectid, rx, ry, rz);
 
     A3D_SweepModel(
-        GUN_MODEL, x, y, handZ,
-        frontX, frontY, handZ,
+        CONTAINER_MODEL, x, y, z,
+        x, y, z - depth,
         rx, ry, rz,
-        reachX, reachY, reachZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+        stopX, stopY, stopZ
     );
 
-    new const bool:rests = A3D_SweepModel(
-        GUN_MODEL, reachX, reachY, handZ,
-        reachX, reachY, handZ - DROP_DEPTH,
-        rx, ry, rz,
-        restX, restY, restZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
-    );
-
-    if (!rests) {
-        return INVALID_OBJECT_ID;
-    }
-
-    return CreateObject(GUN_MODEL, restX, restY, restZ, rx, ry, rz);
+    return MoveObject(objectid, stopX, stopY, stopZ, LOWER_SPEED);
 }
 ```
 
 ## Relacionado
 
+- [A3D_RestModel](A3D_RestModel-es): Baja un modelo desde un punto hasta que queda apoyado en lo que tiene debajo y dice dónde y cómo queda, para dejar un objeto en el suelo, en una mesa o en una pila.
+- [A3D_PutDownModel](A3D_PutDownModel-es): Lleva un modelo en horizontal desde un punto hacia otro y lo deja allí, para poner un objeto delante de un jugador o de un NPC.
 - [A3D_SweepSphere](A3D_SweepSphere-es): Mueve una esfera a lo largo de un segmento y encuentra dónde toca algo por primera vez.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-es): Encuentra la rotación en la que queda apoyado un modelo, tal como lo dibuja el juego, sobre un suelo plano después de dejarlo con una rotación cualquiera; por ejemplo, un arma acostada de lado termina tendida a lo largo.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-es): Encuentra la caja que contiene un modelo tal como lo dibuja el juego, alrededor de su posición.

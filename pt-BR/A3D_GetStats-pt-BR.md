@@ -10,7 +10,7 @@ native bool:A3D_GetStats(&active, &updates, &Float:milliseconds);
 
 | Parâmetro | Descrição |
 | --- | --- |
-| `&active` | Corpos acordados agora: objetos com física móveis, zonas, e os jogadores, veículos e atores em movimento. |
+| `&active` | Corpos acordados agora: objetos com física móveis, zonas, e os veículos e atores em movimento. Os jogadores não contam. |
 | `&updates` | Atualizações de objetos enviadas aos jogadores. |
 | `&Float:milliseconds` | Tempo gasto simulando e enviando atualizações. |
 

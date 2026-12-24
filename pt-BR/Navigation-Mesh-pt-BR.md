@@ -12,7 +12,7 @@ A malha é feita para uma pessoa de 1,8 metro de altura que fica a 35 centímetr
 
 ## Memória e carregamento
 
-A versão publicada tem 20.695 blocos de 38,4 metros e 288.276 polígonos, num arquivo de 60 MB. O componente lê o arquivo numa thread própria quando o servidor inicia, em cerca de meio segundo, e o servidor passa a usar uns 65 MB a mais de memória. Uma pergunta feita antes de o arquivo ser lido espera por ele.
+A versão publicada tem 20.695 blocos de 38,4 metros e 288.854 polígonos, num arquivo de 60 MB. O componente lê o arquivo numa thread própria quando o servidor inicia, em cerca de meio segundo, e o servidor passa a usar uns 65 MB a mais de memória. Uma pergunta feita antes de o arquivo ser lido espera por ele. Um arquivo cortado ou corrompido, como um enviado por FTP em modo texto, é recusado, e o log avisa.
 
 ## Montando a malha
 
@@ -30,13 +30,13 @@ Ele monta os blocos em quantas threads o `--threads` disser, todos os núcleos s
 | `--area minX minY maxX maxY` | Monta só os blocos dentro do retângulo, para um teste rápido. |
 | `--cell size` | Tamanho das células em que a colisão é cortada, `0.2` metro por padrão. Células maiores dão um arquivo menor, com menos detalhe perto de paredes e portas. |
 | `--detail distance error` | De quanto em quanto a altura é medida num polígono e quanto ela pode se afastar do chão, `4` e `0.5` metros por padrão. |
-| `--simplify error length` | Quanto o contorno de um polígono pode se afastar das paredes, e a maior aresta, `2` e `24` metros por padrão. |
+| `--simplify error length` | Quanto o contorno de um polígono pode se afastar das paredes, em células, e a maior aresta, em metros, `2` e `24` por padrão. |
 | `--region cells` | O lado da menor área mantida, em células, `16` por padrão. Áreas menores, como o topo dos muros, ficam de fora. |
 | `--dump file` | Grava os polígonos como texto, para ferramentas que desenham eles. |
 
 ## Como é feita
 
-O [Recast](https://github.com/recastnavigation/recastnavigation) corta a colisão do mapa em células de 20 centímetros, mantém as células onde uma pessoa pode ficar em pé e caber, tira as células embaixo de água funda e as muito perto de uma parede, e transforma o resto em polígonos, um bloco de cada vez. Depois, o [Detour](https://github.com/recastnavigation/recastnavigation) acha caminhos pelos polígonos, de bloco em bloco.
+O [Recast](https://github.com/recastnavigation/recastnavigation) corta a colisão do mapa em células de 20 centímetros, mantém as células onde uma pessoa pode ficar em pé e caber, tira as células embaixo de água funda e as muito perto de uma parede, e transforma o resto em polígonos, um bloco de cada vez. Um bloco que sai com um polígono torto ou com uma parede onde não existe nenhuma é montado de novo de outras formas, e fica a melhor. Depois, o [Detour](https://github.com/recastnavigation/recastnavigation) acha caminhos pelos polígonos, de bloco em bloco.
 
 ## Limites
 

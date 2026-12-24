@@ -16,13 +16,13 @@ native bool:A3D_SetFriction(Physic:physicid, Float:friction);
 ## Devuelve
 
 - `true` si se fijó la fricción.
-- `false` si `physicid` no es un objeto con física.
+- `false` si `physicid` no es un objeto con física o si `friction` es menor que `0.0`.
 
 ## Observaciones
 
 La fricción de un contacto es la raíz cuadrada del producto de las fricciones de los dos cuerpos. El mapa, los jugadores, los vehículos y los actores tienen `0.2`, así que un objeto de `0.5` se desliza sobre el mapa con cerca de `0.32`. Un objeto de `0.0` se desliza sobre todo como sobre hielo.
 
-Funciona en todos los objetos con física, también los estáticos, lo que permite hacer suelos y rampas resbaladizos.
+Funciona en todos los objetos con física, también los estáticos, lo que permite hacer suelos y rampas resbaladizos. Despierta al objeto y a lo que lo toca, así que lo que reposa en una rampa que se vuelve resbaladiza se desliza.
 
 ## Ejemplo
 

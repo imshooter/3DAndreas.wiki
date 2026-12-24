@@ -27,7 +27,7 @@ native Physic:A3D_CreateZoneSphere(
 ## Devuelve
 
 - La zona.
-- `INVALID_PHYSIC_ID` si el radio no es positivo o si el mundo está lleno.
+- `INVALID_PHYSIC_ID` si el radio no es positivo o pasa de 10 kilómetros, o si el mundo está lleno.
 
 ## Observaciones
 

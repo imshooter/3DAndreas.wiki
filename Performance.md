@@ -1,6 +1,6 @@
 <img src="https://img.shields.io/badge/English-0969DA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3QgeT0iMC4wMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEuNTM4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIzLjA3NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iNC42MTUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjYuMTU0IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSI3LjY5MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iOS4yMzEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEwLjc2OSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iMTIuMzA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSIxMy44NDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjE1LjM4NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iMTYuOTIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIxOC40NjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHdpZHRoPSIxMyIgaGVpZ2h0PSIxMC43NyIgZmlsbD0iIzNDM0I2RSIvPjwvc3ZnPg%3D%3D" alt="English"> <a href="Performance-es"><img src="https://img.shields.io/badge/Espa%C3%B1ol-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjQUExNTFCIi8%2BPHJlY3QgeT0iNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjRjFCRjAwIi8%2BPC9zdmc%2B" alt="Español"></a> <a href="Performance-pt-BR"><img src="https://img.shields.io/badge/Portugu%C3%AAs-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDA5QzNCIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNSwyIDI4LDEwIDE1LDE4IDIsMTAiIGZpbGw9IiNGRkRGMDAiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjEwIiByPSI0LjYiIGZpbGw9IiMwMDI3NzYiLz48L3N2Zz4%3D" alt="Português"></a> <a href="Performance-ru"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiMwMDM5QTYiLz48cmVjdCB5PSIxMy4zMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiNENTJCMUUiLz48L3N2Zz4%3D" alt="Русский"></a>
 
-Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the comparison and the first queries with 3DAndreas 0.8.6, the physics with 0.8.5, the other queries with 0.5.1 and the routes with 0.7.0. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
+Every number on this page was measured on one computer, with the scripts in the [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) folder of the repository: the comparison and the first queries with 3DAndreas 0.8.6, the physics with 0.8.5, the items and the vehicles with 0.9.3, the other queries with 0.5.1 and the routes with 0.7.0. The time of the component is what [A3D_GetStats](A3D_GetStats) reports: the time spent on the thread of the server simulating and working out updates.
 
 ## Against ColAndreas and MapAndreas
 
@@ -35,14 +35,18 @@ MapAndreas answers the ground height 6 times sooner, from a table in memory, but
 | [A3D_FindGround](A3D_FindGround) | 1.07 µs |
 | [A3D_RayCastAll](A3D_RayCastAll), 100 metres | 4.3 µs |
 | [A3D_IsModelColliding](A3D_IsModelColliding) | 3.3 µs |
-| [A3D_OverlapSphere](A3D_OverlapSphere), 5 metres | 3 µs |
+| [A3D_OverlapSphere](A3D_OverlapSphere), 5 metres | 2 µs |
 | [A3D_GetPlayersInCone](A3D_GetPlayersInCone) with sight | 2.4 µs |
 | [A3D_GetWaterLevel](A3D_GetWaterLevel) | 0.2 µs |
 | [A3D_IsPointInWater](A3D_IsPointInWater) | 0.6 µs |
 | [A3D_PredictTrajectory](A3D_PredictTrajectory), landing 60 metres away | 60 µs |
-| [A3D_RemoveBuilding](A3D_RemoveBuilding) | 0.2 ms |
+| [A3D_SweepModel](A3D_SweepModel) | 0.8 to 5.7 µs |
+| [A3D_RestModel](A3D_RestModel) | 3 to 4 µs |
+| [A3D_PutDownModel](A3D_PutDownModel) | 4 to 10 µs, 10 to 50 when it comes back from an edge |
+| [A3D_FitVehicle](A3D_FitVehicle) | 2 to 10 µs |
+| [A3D_RemoveBuilding](A3D_RemoveBuilding), many at once | 0.2 µs |
 
-The first five rows come from the comparison above, with shots in any direction across the whole map. The others come from `tests/queries.pwn` on 0.5.1.
+The first five rows come from the comparison above, with shots in any direction across the whole map. The sweeps and the items come from `tests/sweeps.pwn`, the vehicle from `tests/benchplace.pwn` and the removals from `tests/buildings.pwn` on 0.9.3, as the overlap does, and the others from `tests/queries.pwn` on 0.5.1.
 
 ## Routes
 

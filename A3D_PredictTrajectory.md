@@ -49,7 +49,7 @@ native bool:A3D_PredictTrajectory(
 | `&material` | Surface of the game it lands on. | `0` |
 | `Float:radius` | Radius of what is thrown, or `0.0` for a point. | `0.0` |
 | `Float:gravity` | Gravity in metres per second squared. | `9.81` |
-| `Float:duration` | Longest flight followed, in seconds. | `10.0` |
+| `Float:duration` | Longest flight followed, in seconds, `600.0` at most. | `10.0` |
 | `worldid` | Virtual world to look in, or `-1` for every world. | `-1` |
 | `A3D_COLLIDE:flags` | What it may land on. | `A3D_COLLIDE_ALL` |
 | `interiorid` | Interior it applies to, or `-1` for every interior. | `-1` |

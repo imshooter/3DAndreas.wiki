@@ -37,7 +37,7 @@ native bool:A3D_GetModelRestRotation(
 
 Una rotación elige sobre qué lado queda un modelo, pero ningún modelo del juego está dibujado del todo recto. Un arma acostada de lado con un cuarto de vuelta en el eje X queda apoyada en la punta del cañón, con la culata en el aire. Esta native lleva la rotación al reposo. Para eso mira la envolvente convexa del modelo dibujado y se queda con las caras sobre las que puede apoyarse, es decir, las que tienen su centro de masa encima. De ellas, toma la cara más cercana a la parte de abajo del modelo girado y la pone horizontal con la menor rotación posible. La AK-47 dejada así gira 7 grados y pasa de 13 a 5 centímetros de altura.
 
-El lado sobre el que queda el modelo y la dirección a la que mira se mantienen, y un modelo con base plana, como una caja, conserva su rotación. Un modelo sin volumen, como un cartel plano, conserva la rotación que recibe. El reposo es para suelo plano. En una pendiente, combínalo con la inclinación del suelo de [A3D_GetSurfaceRotation](A3D_GetSurfaceRotation-es) mediante [A3D_GetOffsetRotation](A3D_GetOffsetRotation-es). Tarda de 0,5 a 1 microsegundo.
+El lado sobre el que queda el modelo y la dirección a la que mira se mantienen, y un modelo con base plana, como una caja, conserva su rotación. Un modelo sin volumen, como un cartel plano, conserva la rotación que recibe. El reposo es para suelo plano. En una pendiente, [A3D_RestModel](A3D_RestModel-es) toma esta rotación e inclina el modelo con el suelo. Tarda de 0,5 a 1 microsegundo.
 
 ## Ejemplo
 
@@ -69,6 +69,6 @@ stock LayGun(modelid, Float:x, Float:y, Float:groundZ, Float:angle) {
 
 ## Relacionado
 
+- [A3D_RestModel](A3D_RestModel-es): Baja un modelo desde un punto hasta que queda apoyado en lo que tiene debajo y dice dónde y cómo queda, para dejar un objeto en el suelo, en una mesa o en una pila.
+- [A3D_PutDownModel](A3D_PutDownModel-es): Lleva un modelo en horizontal desde un punto hacia otro y lo deja allí, para poner un objeto delante de un jugador o de un NPC.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-es): Encuentra la caja que contiene un modelo tal como lo dibuja el juego, alrededor de su posición.
-- [A3D_SweepModel](A3D_SweepModel-es): Mueve un modelo, tal como lo dibuja el juego, a lo largo de un segmento y encuentra dónde toca algo por primera vez, como un objeto que se baja hasta que queda apoyado en una mesa o en el suelo.
-- [A3D_GetSurfaceRotation](A3D_GetSurfaceRotation-es): Encuentra la rotación que apoya un objeto sobre una superficie, como una caja en una pendiente.

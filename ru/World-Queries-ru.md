@@ -8,7 +8,8 @@
 | Свободен ли путь? | [A3D_IsLineOfSight](A3D_IsLineOfSight-ru) |
 | Где земля? | [A3D_FindGround](A3D_FindGround-ru), [A3D_FindRandomPoint](A3D_FindRandomPoint-ru) |
 | Где остановится что-то, у чего есть размер? | [A3D_SweepSphere](A3D_SweepSphere-ru), [A3D_SweepModel](A3D_SweepModel-ru), [A3D_PredictTrajectory](A3D_PredictTrajectory-ru) |
-| Как предмет ляжет на землю? | [A3D_GetModelRestRotation](A3D_GetModelRestRotation-ru), [A3D_GetModelVisualBox](A3D_GetModelVisualBox-ru), [A3D_SweepModel](A3D_SweepModel-ru) |
+| Как предмет ляжет на землю? | [A3D_RestModel](A3D_RestModel-ru), [A3D_PutDownModel](A3D_PutDownModel-ru), [A3D_GetModelRestRotation](A3D_GetModelRestRotation-ru), [A3D_GetModelVisualBox](A3D_GetModelVisualBox-ru) |
+| Поместится ли здесь транспорт? | [A3D_FitVehicle](A3D_FitVehicle-ru), [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-ru) |
 | Что находится внутри фигуры? | [A3D_OverlapSphere](A3D_OverlapSphere-ru), [A3D_OverlapBox](A3D_OverlapBox-ru), [A3D_OverlapModel](A3D_OverlapModel-ru), [A3D_IsModelColliding](A3D_IsModelColliding-ru) |
 | Кто рядом? | [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere-ru), [A3D_GetPlayersInCone](A3D_GetPlayersInCone-ru), [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-ru), [A3D_GetActorsInSphere](A3D_GetActorsInSphere-ru), [A3D_GetActorsInCone](A3D_GetActorsInCone-ru) |
 | На что смотрит игрок? | [A3D_GetPlayerTarget](A3D_GetPlayerTarget-ru), [A3D_GetScreenTarget](A3D_GetScreenTarget-ru) |

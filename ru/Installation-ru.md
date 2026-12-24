@@ -46,6 +46,7 @@
 Вместо этого могут появиться два предупреждения:
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` Базы данных нет или она повреждена, и базы ColAndreas тоже не нашлось. Физические объекты работают, но карта пуста.
+- `scriptfiles/3dandreas/navmesh.db is cut short or damaged, so there is no navigation mesh. Copy it to the server again, as a binary file.` [Навигационная сетка](Navigation-Mesh-ru) скопирована не целиком или передана по FTP в текстовом режиме. Всё остальное работает, а пешие маршруты держатся троп.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` Компонент перешёл на `scriptfiles/colandreas/ColAndreas.cadb`. См. [База данных карты](Map-Database-ru).
 
 ## В SA-MP

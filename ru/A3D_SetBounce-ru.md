@@ -18,7 +18,7 @@ native bool:A3D_SetBounce(Physic:physicid, Float:bounce);
 ## Возвращает
 
 - `true`, если упругость задана.
-- `false`, если `physicid` — не физический объект.
+- `false`, если `physicid` — не физический объект или `bounce` меньше `0.0`.
 
 ## Примечания
 

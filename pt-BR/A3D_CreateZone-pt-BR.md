@@ -39,11 +39,11 @@ native Physic:A3D_CreateZone(
 ## Retorno
 
 - A zona.
-- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou passa de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 
-Uma zona não barra nada e nenhuma consulta acha ela. Ela só avisa sobre objetos com física móveis. Jogadores, veículos, atores e objetos estáticos nunca entram nela.
+Uma zona não barra nada e nenhuma consulta acha ela. Ela só avisa sobre objetos com física móveis. Jogadores, veículos, atores e objetos estáticos nunca entram nela. Uma zona com menos de um centímetro de espessura fica com um centímetro.
 
 A [A3D_OnEntered](A3D_OnEntered-pt-BR) é chamada quando um objeto começa a se sobrepor à zona, e a [A3D_OnLeft](A3D_OnLeft-pt-BR), quando deixa de se sobrepor. Um objeto que para dentro de uma zona continua dentro, e o próximo movimento dele não chama nada até ele sair. Uma zona criada em cima de um objeto que já está dentro chama a [A3D_OnEntered](A3D_OnEntered-pt-BR) no próximo passo. As chamadas vêm depois do passo que viu a mudança, no script que criou a zona. Os filtros de colisão do objeto não importam: uma zona enxerga todos os objetos móveis do mundo dela.
 

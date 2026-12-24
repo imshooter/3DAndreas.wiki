@@ -41,7 +41,9 @@ Todo objeto do mapa cuja posição fica a menos de `radius` do centro é removid
 
 As remoções funcionam a qualquer momento, inclusive com jogadores no jogo. Objetos com física apoiados num objeto do mapa removido acordam e caem.
 
-O jogo continua mostrando o prédio e fazendo os jogadores colidirem com ele até o `RemoveBuildingForPlayer` removê-lo para eles, então chame os dois. Uma chamada percorre os 39.000 objetos do mapa do jogo e custa cerca de 0,2 milissegundo.
+O jogo continua mostrando o prédio e fazendo os jogadores colidirem com ele até o `RemoveBuildingForPlayer` removê-lo para eles, então chame os dois.
+
+Faça as remoções juntas, como no `OnGameModeInit`. A primeira chamada separa por modelo os 39.000 objetos do mapa do jogo, o que leva cerca de 0,1 milissegundo, e as seguintes na mesma callback levam 1 microssegundo ou menos cada. Com `-1` como modelo, cada chamada percorre todos eles, em 0,1 a 0,3 milissegundo.
 
 ## Exemplo
 

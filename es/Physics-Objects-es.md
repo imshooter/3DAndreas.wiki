@@ -5,8 +5,8 @@ Un objeto con física es un cuerpo que simula el componente. Los scripts crean t
 | Tipo | Se crea con | Se mueve | Lo que ven los jugadores |
 | --- | --- | --- | --- |
 | Objeto móvil | [A3D_CreateObject](A3D_CreateObject-es), [A3D_CreateSphere](A3D_CreateSphere-es), [A3D_CreateBox](A3D_CreateBox-es) | Sí | Un objeto global que mueve el componente, o un objeto del streamer |
-| Objeto estático | [A3D_CreateStaticObject](A3D_CreateStaticObject-es), [A3D_CreateStaticBox](A3D_CreateStaticBox-es), [A3D_CreateStaticCylinder](A3D_CreateStaticCylinder-es), [A3D_CreateArea](A3D_CreateArea-es) | No | Nada |
-| Zona | [A3D_CreateZone](A3D_CreateZone-es), [A3D_CreateZoneSphere](A3D_CreateZoneSphere-es) | No | Nada |
+| Objeto estático | [A3D_CreateStaticObject](A3D_CreateStaticObject-es), [A3D_CreateStaticBox](A3D_CreateStaticBox-es), [A3D_CreateStaticCylinder](A3D_CreateStaticCylinder-es), [A3D_CreateArea](A3D_CreateArea-es) | Solo con [A3D_MoveObject](A3D_MoveObject-es) | Nada |
+| Zona | [A3D_CreateZone](A3D_CreateZone-es), [A3D_CreateZoneSphere](A3D_CreateZoneSphere-es) | Solo con [A3D_MoveObject](A3D_MoveObject-es) | Nada |
 
 Los objetos móviles caen, ruedan, rebotan y se empujan entre sí. Los objetos estáticos se quedan quietos y los detienen. Las zonas no detienen nada y avisan qué objetos móviles entran y salen de ellas.
 
@@ -28,6 +28,8 @@ Cada objeto puede guardar ocho números con [A3D_SetExtra](A3D_SetExtra-es), com
 | Una esfera, una caja o un cilindro | Esa forma | Esa forma |
 
 Una envolvente convexa envuelve el modelo como una lámina de plástico, así que un modelo hueco se mueve como un bloque macizo. Un modelo sin colisión en la [base de datos del mapa](Map-Database-es) solo puede ser un objeto móvil si [models.json](Model-Settings-es) le da una forma. El archivo de la versión publicada se la da a pelotas, armas y muchos objetos.
+
+Un cuerpo tiene al menos un centímetro de grosor y como máximo 10 kilómetros de ancho, y está a menos de 1.000 kilómetros del centro del mapa. Una función que recibe un tamaño mayor, un lugar más lejano, un valor infinito o uno que no es un número no cambia nada y devuelve `false`, o `INVALID_PHYSIC_ID` si crea un cuerpo.
 
 ## Lo que ven los jugadores
 
@@ -87,7 +89,7 @@ Siguen al servidor en cada paso. Los objetos móviles rebotan en ellos, y las co
 
 Un cliente envía su posición cada 30 milisegundos más o menos, y la simulación avanza cada 17. Entre dos posiciones, un jugador o un vehículo sigue moviéndose con la velocidad que envió su cliente, durante una décima de segundo como máximo. Si se moviera directamente a cada posición, saltaría y se quedaría quieto alternadamente, y una caja que empuja saldría disparada al doble de la velocidad y se alejaría con cada paquete.
 
-En la simulación, el jugador es un cuerpo de 80 kilogramos que se lleva hasta su posición, nunca más rápido de lo que camina más un metro por segundo. Si se queda más de un metro atrás, se coloca allí de golpe. Las cajas atrapadas entre un jugador y otra cosa empujan de vuelta en lugar de salir despedidas, y un jugador que se mete en una pila la empuja como lo haría una persona. Los vehículos y los actores no se pueden empujar.
+En la simulación, el jugador es un cuerpo de 80 kilogramos que se lleva hasta su posición, nunca más rápido de lo que camina más un metro por segundo. Si se queda más de un metro atrás, se coloca allí de golpe. Las cajas atrapadas entre un jugador y otra cosa empujan de vuelta en lugar de salir despedidas, y un jugador que se mete en una pila la empuja como lo haría una persona. Un vehículo o un actor empuja lo que hay en su camino a la velocidad a la que va, y no se puede empujar. Si de pronto está en otro lugar, porque su conductor tiene lag o porque un script lo puso allí, no lanza nada por el camino: lo que tenía encima cae, y lo que queda bajo él sale empujado. Lo que un vehículo o una puerta en movimiento aprieta contra el mapa se queda allí, y nunca sale del mapa por el suelo ni por una pared.
 
 ## Mundos virtuales
 
@@ -97,6 +99,7 @@ Un objeto de un mundo choca con los cuerpos de ese mundo y con los de todos los 
 
 - [A3D_OnCollided](A3D_OnCollided-es): un objeto móvil golpeó algo al menos tan rápido como su velocidad de colisión.
 - [A3D_OnStopped](A3D_OnStopped-es): un objeto móvil quedó en reposo.
+- [A3D_OnMoved](A3D_OnMoved-es): un objeto estático o una zona llegó al final de su movimiento.
 - [A3D_OnEntered](A3D_OnEntered-es) y [A3D_OnLeft](A3D_OnLeft-es): un objeto móvil entró en una zona o salió de ella.
 
 Los eventos se acumulan durante un paso y se llaman cuando termina, en el script dueño del objeto o de la zona. Destruir objetos dentro de ellos es seguro.

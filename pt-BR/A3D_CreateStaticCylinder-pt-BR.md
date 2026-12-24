@@ -35,11 +35,11 @@ native Physic:A3D_CreateStaticCylinder(
 ## Retorno
 
 - O objeto com física.
-- `INVALID_PHYSIC_ID` quando o raio ou a altura não são positivos, ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando o raio ou a altura não são positivos ou passam de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 
-Antes da rotação, o cilindro fica em pé ao longo do eixo Z, com a posição no meio da altura. Uma rotação de `90.0` no eixo X ou Y deita ele.
+Antes da rotação, o cilindro fica em pé ao longo do eixo Z, com a posição no meio da altura. Uma rotação de `90.0` no eixo X ou Y deita ele. Um cilindro com menos de um centímetro de espessura fica com um centímetro.
 
 Uma coluna redonda desvia as bolas pelo ângulo em que elas batem, enquanto uma caixa devolveria elas em linha reta.
 

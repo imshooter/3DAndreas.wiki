@@ -10,7 +10,7 @@ native bool:A3D_GetStats(&active, &updates, &Float:milliseconds);
 
 | Parameter | Description |
 | --- | --- |
-| `&active` | Bodies awake now: moving physics objects, zones, and the players, vehicles and actors in motion. |
+| `&active` | Bodies awake now: moving physics objects, zones, and the vehicles and actors in motion. Players are not counted. |
 | `&updates` | Object updates sent to players. |
 | `&Float:milliseconds` | Time spent simulating and sending updates. |
 

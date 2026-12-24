@@ -41,7 +41,9 @@ Every map object whose position lies within `radius` of the centre is removed, o
 
 Removals work at any time, also while players are in game. Physics objects resting on a removed map object wake up and fall.
 
-The game still shows the building and collides players with it until `RemoveBuildingForPlayer` removes it for them, so call both. A call scans the 39,000 map objects of the game and costs about 0.2 milliseconds.
+The game still shows the building and collides players with it until `RemoveBuildingForPlayer` removes it for them, so call both.
+
+Remove the buildings one after another, as in `OnGameModeInit`. The first call lists the 39,000 map objects of the game by model, which takes about 0.1 milliseconds, and the calls that follow it in the same callback take 1 microsecond or less each. With `-1` as the model, each call goes through all of them, in 0.1 to 0.3 milliseconds.
 
 ## Example
 

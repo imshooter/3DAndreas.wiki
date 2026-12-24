@@ -37,7 +37,7 @@ native bool:A3D_GetModelRestRotation(
 
 A rotation picks the side a model lies on, but no model of the game is drawn quite straight. A gun laid on its side with a quarter turn on the X axis rests on the tip of its barrel, with its stock in the air. This native brings the rotation to rest. It looks at the convex hull of the drawn model and keeps the faces the model could rest on, those its centre of mass stands over. Of these, it takes the face nearest to the bottom of the turned model and makes it level with the smallest rotation. The AK-47 laid that way turns 7 degrees and goes from 13 to 5 centimetres high.
 
-The side the model lies on and the way it faces stay as given, and a model with a flat bottom, such as a box, keeps its rotation. A model that holds no volume, such as a flat sign, keeps the rotation it is given. The rest is for level ground. On a slope, compose it with the tilt of the ground from [A3D_GetSurfaceRotation](A3D_GetSurfaceRotation) through [A3D_GetOffsetRotation](A3D_GetOffsetRotation). It takes 0.5 to 1 microsecond.
+The side the model lies on and the way it faces stay as given, and a model with a flat bottom, such as a box, keeps its rotation. A model that holds no volume, such as a flat sign, keeps the rotation it is given. The rest is for level ground. On a slope, [A3D_RestModel](A3D_RestModel) takes this rotation and leans the model with the ground. It takes 0.5 to 1 microsecond.
 
 ## Example
 
@@ -69,6 +69,6 @@ stock LayGun(modelid, Float:x, Float:y, Float:groundZ, Float:angle) {
 
 ## Related
 
+- [A3D_RestModel](A3D_RestModel): Lower a model from a place until it rests on what lies under it, and give where and how it rests, to put an object down on the ground, a table or a pile.
+- [A3D_PutDownModel](A3D_PutDownModel): Carry a model level from a place towards another and put it down there, to set an object down in front of a player or an NPC.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox): Find the box that holds a model as the game draws it, around its position.
-- [A3D_SweepModel](A3D_SweepModel): Move a model, as the game draws it, along a segment and find where it first touches something.
-- [A3D_GetSurfaceRotation](A3D_GetSurfaceRotation): Find the rotation that stands an object on a surface.

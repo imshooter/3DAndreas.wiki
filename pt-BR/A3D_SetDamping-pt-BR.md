@@ -17,7 +17,7 @@ native bool:A3D_SetDamping(Physic:physicid, Float:linear, Float:angular);
 ## Retorno
 
 - `true` quando o amortecimento foi definido.
-- `false` quando `physicid` não é um objeto com física móvel.
+- `false` quando `physicid` não é um objeto com física móvel ou um valor é menor que `0.0`.
 
 ## Observações
 

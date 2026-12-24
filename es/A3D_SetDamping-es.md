@@ -17,7 +17,7 @@ native bool:A3D_SetDamping(Physic:physicid, Float:linear, Float:angular);
 ## Devuelve
 
 - `true` si se fijó la amortiguación.
-- `false` si `physicid` no es un objeto con física móvil.
+- `false` si `physicid` no es un objeto con física móvil o si un valor es menor que `0.0`.
 
 ## Observaciones
 

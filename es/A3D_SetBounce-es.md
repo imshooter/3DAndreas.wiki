@@ -18,7 +18,7 @@ native bool:A3D_SetBounce(Physic:physicid, Float:bounce);
 ## Devuelve
 
 - `true` si se fijó el rebote.
-- `false` si `physicid` no es un objeto con física.
+- `false` si `physicid` no es un objeto con física o si `bounce` es menor que `0.0`.
 
 ## Observaciones
 

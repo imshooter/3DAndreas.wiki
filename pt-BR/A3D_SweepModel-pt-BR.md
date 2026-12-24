@@ -63,77 +63,46 @@ O modelo é a envoltória convexa do que o arquivo .dff dele desenha, girada pel
 
 Um modelo que começa dentro de algo para onde começa. Ele também não para em algo que só encosta nele sem estar no caminho, como uma parede pela qual ele desce ou um piso do qual ele sobe. Assim, uma varredura para a frente que termina encostada numa parede pode ser seguida de uma varredura para baixo rente a ela.
 
-Duas varreduras colocam um item na frente de um jogador. A primeira, para a frente a partir das mãos, para o item antes das paredes e das mesas da altura das mãos. A segunda, para baixo, apoia ele no que estiver embaixo da forma inteira dele. Cada uma leva de 0,5 a 5,5 microssegundos; o máximo é no centro de Los Santos, onde o mapa é mais denso.
+Para colocar um item, a [A3D_RestModel](A3D_RestModel-pt-BR) baixa ele e o inclina junto com o chão, e a [A3D_PutDownModel](A3D_PutDownModel-pt-BR) antes leva ele para a frente do jogador. Cada varredura custa de 0,8 a 5,7 microssegundos; o máximo é no centro de Los Santos, onde o mapa é mais denso.
 
 ## Exemplo
 
-Coloca uma arma na frente de um jogador, primeiro para a frente a partir das mãos e depois para baixo.
+Baixa o contêiner que um guindaste segura até ele encostar no que tem embaixo.
 
 ```pawn
-#define GUN_MODEL                       (355)
-#define DROP_DISTANCE                   (0.85)
-#define HAND_HEIGHT                     (0.2)
-#define DROP_DEPTH                      (3.0)
+#define CONTAINER_MODEL                 (2934)
+#define LOWER_SPEED                     (2.0)
 
-stock PutGunDown(playerid) {
+stock LowerContainer(objectid, Float:depth) {
     new
         Float:x,
         Float:y,
         Float:z,
-        Float:angle,
         Float:rx,
         Float:ry,
-        Float:rz
+        Float:rz,
+        Float:stopX,
+        Float:stopY,
+        Float:stopZ
     ;
 
-    GetPlayerPos(playerid, x, y, z);
-    GetPlayerFacingAngle(playerid, angle);
-
-    if (!A3D_GetModelRestRotation(GUN_MODEL, 90.0, 0.0, angle, rx, ry, rz)) {
-        return INVALID_OBJECT_ID;
-    }
-
-    new const
-        Float:handZ = z + HAND_HEIGHT,
-        Float:frontX = x + DROP_DISTANCE * floatsin(-angle, degrees),
-        Float:frontY = y + DROP_DISTANCE * floatcos(-angle, degrees)
-    ;
-
-    new
-        Float:reachX,
-        Float:reachY,
-        Float:reachZ,
-        Float:restX,
-        Float:restY,
-        Float:restZ
-    ;
+    GetObjectPos(objectid, x, y, z);
+    GetObjectRot(objectid, rx, ry, rz);
 
     A3D_SweepModel(
-        GUN_MODEL, x, y, handZ,
-        frontX, frontY, handZ,
+        CONTAINER_MODEL, x, y, z,
+        x, y, z - depth,
         rx, ry, rz,
-        reachX, reachY, reachZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+        stopX, stopY, stopZ
     );
 
-    new const bool:rests = A3D_SweepModel(
-        GUN_MODEL, reachX, reachY, handZ,
-        reachX, reachY, handZ - DROP_DEPTH,
-        rx, ry, rz,
-        restX, restY, restZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
-    );
-
-    if (!rests) {
-        return INVALID_OBJECT_ID;
-    }
-
-    return CreateObject(GUN_MODEL, restX, restY, restZ, rx, ry, rz);
+    return MoveObject(objectid, stopX, stopY, stopZ, LOWER_SPEED);
 }
 ```
 
 ## Relacionadas
 
+- [A3D_RestModel](A3D_RestModel-pt-BR): Baixa um modelo a partir de um ponto até ele ficar apoiado no que tem embaixo e diz onde e como ele fica, para colocar um objeto no chão, numa mesa ou numa pilha.
+- [A3D_PutDownModel](A3D_PutDownModel-pt-BR): Leva um modelo na horizontal de um ponto em direção a outro e o coloca ali, para deixar um objeto na frente de um jogador ou de um NPC.
 - [A3D_SweepSphere](A3D_SweepSphere-pt-BR): Move uma esfera ao longo de um segmento e acha onde ela encosta em algo primeiro.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-pt-BR): Acha a rotação em que um modelo, do jeito que o jogo desenha, fica apoiado num chão plano depois de colocado com uma rotação qualquer; por exemplo, uma arma deitada de lado acaba deitada ao comprido.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-pt-BR): Acha a caixa que contém um modelo do jeito que o jogo desenha, em volta da posição dele.

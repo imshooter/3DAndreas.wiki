@@ -24,7 +24,7 @@ native A3D_RunDiscTable(
 | `Float:velocityX` | A velocidade dele no eixo X, em m/s. | |
 | `Float:velocityY` | A velocidade dele no eixo Y, em m/s. | |
 | `Float:limit` | Segundos depois dos quais todos os discos param. | `20.0` |
-| `steps` | Máximo de passos guardados. A execução para todos os discos quando chega perto disso. | `4096` |
+| `steps` | Máximo de passos guardados, até `65536`. A execução para todos os discos quando chega perto do máximo. | `4096` |
 
 ## Retorno
 

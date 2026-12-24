@@ -27,7 +27,7 @@ native Physic:A3D_CreateZoneSphere(
 ## Returns
 
 - The zone.
-- `INVALID_PHYSIC_ID` when the radius is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when the radius is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 

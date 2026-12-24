@@ -31,11 +31,11 @@ native Physic:A3D_CreateSphere(
 ## Devuelve
 
 - El objeto con física.
-- `INVALID_PHYSIC_ID` si el radio no es positivo o si el mundo está lleno.
+- `INVALID_PHYSIC_ID` si el radio no es positivo o pasa de 10 kilómetros, o si el mundo está lleno.
 
 ## Observaciones
 
-Una esfera es el cuerpo más barato y el único que rueda sin tambalearse. Sirve para pelotas, piedras y cualquier cosa redonda. El modelo solo decide lo que ven los jugadores, así que su tamaño debería coincidir con el radio. [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-es) da el radio de un modelo.
+Una esfera es el cuerpo más barato y el único que rueda sin tambalearse. Sirve para pelotas, piedras y cualquier cosa redonda. El modelo solo decide lo que ven los jugadores, así que su tamaño debería coincidir con el radio. [A3D_GetModelBoundingSphere](A3D_GetModelBoundingSphere-es) da el radio de un modelo. Una esfera de menos de un centímetro de ancho pasa a tener un centímetro.
 
 Con el modelo `-1` no se muestra nada. Esa esfera igual se mueve, choca y llama a sus callbacks, lo que la convierte en una sonda o en el cuerpo de un objeto del streamer dado con [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es).
 

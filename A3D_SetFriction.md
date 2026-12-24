@@ -16,13 +16,13 @@ native bool:A3D_SetFriction(Physic:physicid, Float:friction);
 ## Returns
 
 - `true` when the friction was set.
-- `false` when `physicid` is not a physics object.
+- `false` when `physicid` is not a physics object, or `friction` is negative.
 
 ## Remarks
 
 The friction of a contact is the square root of the product of the frictions of both bodies. The map, players, vehicles and actors have `0.2`, so an object of `0.5` slides on the map with about `0.32`. An object of `0.0` slides on everything as on ice.
 
-It works on every physics object, static ones included, which makes slippery floors and ramps.
+It works on every physics object, static ones included, which makes slippery floors and ramps. It wakes up the object and what touches it, so what rests on a ramp made slippery slides off.
 
 ## Example
 

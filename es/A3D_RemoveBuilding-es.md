@@ -41,7 +41,9 @@ Se quita cada objeto del mapa cuya posición está a menos de `radius` del centr
 
 Se puede quitar en cualquier momento, también con jugadores en el juego. Los objetos con física que descansan sobre un objeto del mapa quitado se despiertan y caen.
 
-El juego sigue mostrando el edificio y haciendo chocar a los jugadores con él hasta que `RemoveBuildingForPlayer` lo quita para ellos, así que llama a las dos. Una llamada recorre los 39.000 objetos del mapa del juego y cuesta cerca de 0,2 milisegundos.
+El juego sigue mostrando el edificio y haciendo chocar a los jugadores con él hasta que `RemoveBuildingForPlayer` lo quita para ellos, así que llama a las dos.
+
+Quita los edificios uno tras otro, como en `OnGameModeInit`. La primera llamada separa por modelo los 39.000 objetos del mapa del juego, lo que tarda cerca de 0,1 milisegundos, y las siguientes en el mismo callback tardan 1 microsegundo o menos cada una. Con `-1` como modelo, cada llamada los recorre todos, en 0,1 a 0,3 milisegundos.
 
 ## Ejemplo
 

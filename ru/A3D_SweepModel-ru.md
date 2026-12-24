@@ -63,77 +63,46 @@ native bool:A3D_SweepModel(
 
 Модель, которая начинает внутри чего-то, останавливается там, где начала. То, чего она только касается, не находясь у неё на пути, — например, стена, вдоль которой она опускается, или пол, от которого поднимается, — её не останавливает. Поэтому за протяжкой вперёд, закончившейся у стены, может следовать протяжка вниз вдоль неё.
 
-Две протяжки кладут предмет перед игроком. Первая, вперёд из рук, останавливает его перед стенами и столами высотой с руки. Вторая, вниз, кладёт его на то, что лежит под всей его формой. Каждая занимает от 0,5 до 5,5 микросекунды; больше всего — в центре Лос-Сантоса, где карта плотнее всего.
+Чтобы положить предмет, есть [A3D_RestModel](A3D_RestModel-ru): он опускает его и наклоняет вместе с землёй. [A3D_PutDownModel](A3D_PutDownModel-ru) сначала выносит его перед игроком. Протяжка занимает от 0,8 до 5,7 микросекунды; больше всего — в центре Лос-Сантоса, где карта плотнее всего.
 
 ## Пример
 
-Кладёт оружие перед игроком: сначала вперёд из рук, потом вниз.
+Опускает контейнер, который держит кран, пока тот не коснётся того, что под ним.
 
 ```pawn
-#define GUN_MODEL                       (355)
-#define DROP_DISTANCE                   (0.85)
-#define HAND_HEIGHT                     (0.2)
-#define DROP_DEPTH                      (3.0)
+#define CONTAINER_MODEL                 (2934)
+#define LOWER_SPEED                     (2.0)
 
-stock PutGunDown(playerid) {
+stock LowerContainer(objectid, Float:depth) {
     new
         Float:x,
         Float:y,
         Float:z,
-        Float:angle,
         Float:rx,
         Float:ry,
-        Float:rz
+        Float:rz,
+        Float:stopX,
+        Float:stopY,
+        Float:stopZ
     ;
 
-    GetPlayerPos(playerid, x, y, z);
-    GetPlayerFacingAngle(playerid, angle);
-
-    if (!A3D_GetModelRestRotation(GUN_MODEL, 90.0, 0.0, angle, rx, ry, rz)) {
-        return INVALID_OBJECT_ID;
-    }
-
-    new const
-        Float:handZ = z + HAND_HEIGHT,
-        Float:frontX = x + DROP_DISTANCE * floatsin(-angle, degrees),
-        Float:frontY = y + DROP_DISTANCE * floatcos(-angle, degrees)
-    ;
-
-    new
-        Float:reachX,
-        Float:reachY,
-        Float:reachZ,
-        Float:restX,
-        Float:restY,
-        Float:restZ
-    ;
+    GetObjectPos(objectid, x, y, z);
+    GetObjectRot(objectid, rx, ry, rz);
 
     A3D_SweepModel(
-        GUN_MODEL, x, y, handZ,
-        frontX, frontY, handZ,
+        CONTAINER_MODEL, x, y, z,
+        x, y, z - depth,
         rx, ry, rz,
-        reachX, reachY, reachZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
+        stopX, stopY, stopZ
     );
 
-    new const bool:rests = A3D_SweepModel(
-        GUN_MODEL, reachX, reachY, handZ,
-        reachX, reachY, handZ - DROP_DEPTH,
-        rx, ry, rz,
-        restX, restY, restZ,
-        .flags = A3D_COLLIDE_MAP | A3D_COLLIDE_STATIC
-    );
-
-    if (!rests) {
-        return INVALID_OBJECT_ID;
-    }
-
-    return CreateObject(GUN_MODEL, restX, restY, restZ, rx, ry, rz);
+    return MoveObject(objectid, stopX, stopY, stopZ, LOWER_SPEED);
 }
 ```
 
 ## См. также
 
+- [A3D_RestModel](A3D_RestModel-ru): Опускает модель из точки, пока она не ляжет на то, что под ней, и сообщает, где и как она лежит, — чтобы положить предмет на землю, на стол или в кучу.
+- [A3D_PutDownModel](A3D_PutDownModel-ru): Несёт модель горизонтально от одной точки к другой и кладёт её там — чтобы положить предмет перед игроком или NPC.
 - [A3D_SweepSphere](A3D_SweepSphere-ru): Протягивает сферу вдоль отрезка и находит, где она впервые чего-то коснётся.
-- [A3D_GetModelRestRotation](A3D_GetModelRestRotation-ru): Находит поворот, с которым модель — такая, какой её рисует игра, — ляжет на ровную землю, если положить её туда с любым поворотом: например, оружие, положенное на бок, ляжет плашмя вдоль.
 - [A3D_GetModelVisualBox](A3D_GetModelVisualBox-ru): Находит коробку, в которую помещается модель такой, какой её рисует игра, вокруг её позиции.

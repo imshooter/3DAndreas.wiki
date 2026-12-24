@@ -46,6 +46,7 @@ Sem o `navmesh.db`, a terceira linha termina com `without scriptfiles/3dandreas/
 Dois avisos podem aparecer no lugar:
 
 - `scriptfiles/3dandreas/world.db could not be read, so bodies collide only with each other and with static bodies.` O banco de dados não existe ou está corrompido, e nenhum banco do ColAndreas foi encontrado. Os objetos com física continuam funcionando, mas o mapa fica vazio.
+- `scriptfiles/3dandreas/navmesh.db is cut short or damaged, so there is no navigation mesh. Copy it to the server again, as a binary file.` A [malha de navegação](Navigation-Mesh-pt-BR) não foi copiada inteira, ou foi enviada por FTP em modo texto. O resto funciona, e as caminhadas ficam nos caminhos.
 - `... is a ColAndreas database, so hits carry no surface and there is no water.` O componente usou o `scriptfiles/colandreas/ColAndreas.cadb` no lugar. Veja [Banco de dados do mapa](Map-Database-pt-BR).
 
 ## No SA-MP

@@ -32,6 +32,8 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_SetRollingFriction](A3D_SetRollingFriction-es) | Frena un objeto con física móvil una cantidad constante, como una bola que rueda sobre un paño. |
 | [A3D_SetPlanar](A3D_SetPlanar-es) | Mantiene un objeto con física móvil a su altura, para que solo se mueva sobre el suelo. |
 | [A3D_IsMoving](A3D_IsMoving-es) | Si un objeto con física móvil está despierto, o si un objeto estático o una zona va de camino con `A3D_MoveObject`. |
+| [A3D_MoveObject](A3D_MoveObject-es) | Mueve un objeto estático o una zona en línea recta a una velocidad, como `MoveObject` mueve un objeto, y lo gira por el camino para que llegue con la rotación indicada. |
+| [A3D_StopObject](A3D_StopObject-es) | Termina, donde está ahora, el movimiento que `A3D_MoveObject` dio a un objeto estático o a una zona. |
 
 ## Posición
 
@@ -67,6 +69,8 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_AttachDynamicObject](A3D_AttachDynamicObject-es) | Muestra un objeto con física móvil con un objeto del streamer en lugar de un objeto global. |
 | [A3D_SetExtra](A3D_SetExtra-es) | Guarda un número en un objeto con física, como el ítem que representa. |
 | [A3D_GetExtra](A3D_GetExtra-es) | Lee un número guardado en un objeto con física con `A3D_SetExtra`. |
+| [A3D_HasExtra](A3D_HasExtra-es) | Si un objeto con física guarda un número en una posición: siempre para las posiciones de `0` a `7`, y para una clave en cuanto se asigna. |
+| [A3D_RemoveExtra](A3D_RemoveExtra-es) | Olvida un número guardado en un objeto con física: una clave desaparece, y una posición de `0` a `7` vuelve a `0`. |
 | [A3D_GetStats](A3D_GetStats-es) | Lo que ha hecho el componente desde que arrancó el servidor. |
 
 ## Rayos
@@ -85,6 +89,8 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | --- | --- |
 | [A3D_SweepSphere](A3D_SweepSphere-es) | Mueve una esfera a lo largo de un segmento y encuentra dónde toca algo por primera vez. |
 | [A3D_SweepModel](A3D_SweepModel-es) | Mueve un modelo, tal como lo dibuja el juego, a lo largo de un segmento y encuentra dónde toca algo por primera vez, como un objeto que se baja hasta que queda apoyado en una mesa o en el suelo. |
+| [A3D_RestModel](A3D_RestModel-es) | Baja un modelo desde un punto hasta que queda apoyado en lo que tiene debajo y dice dónde y cómo queda, para dejar un objeto en el suelo, en una mesa o en una pila. |
+| [A3D_PutDownModel](A3D_PutDownModel-es) | Lleva un modelo en horizontal desde un punto hacia otro y lo deja allí, para poner un objeto delante de un jugador o de un NPC. |
 | [A3D_OverlapSphere](A3D_OverlapSphere-es) | Encuentra todo lo que solapa una esfera. |
 | [A3D_OverlapBox](A3D_OverlapBox-es) | Encuentra todo lo que solapa una caja, como el espacio que necesita un vehículo o un objeto. |
 | [A3D_OverlapModel](A3D_OverlapModel-es) | Encuentra todo lo que solaparía un modelo en una posición, como antes de colocar un objeto. |
@@ -169,6 +175,7 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_GetVehiclePositionOffset](A3D_GetVehiclePositionOffset-es) | Encuentra dónde queda un punto del mundo respecto a un vehículo, como si un jugador está detrás de él. |
 | [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition-es) | Encuentra dónde está en el mundo una parte de un vehículo, como el maletero para que un jugador lo abra o la tapa del depósito para repostar. |
 | [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight-es) | Encuentra a qué altura sobre el suelo plano queda la posición de un vehículo terrestre cuando está quieto, para colocarlo en el suelo sin que caiga. |
+| [A3D_FitVehicle](A3D_FitVehicle-es) | Dice si un vehículo terrestre cabe parado en un lugar, mirando hacia un ángulo, y a qué altura crearlo para que no caiga ni se hunda en el suelo. |
 
 ## Rutas
 
@@ -233,6 +240,7 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | --- | --- |
 | [A3D_OnCollided](A3D_OnCollided-es) | Un objeto con física móvil golpeó algo más rápido que su velocidad de colisión. |
 | [A3D_OnStopped](A3D_OnStopped-es) | Un objeto con física móvil quedó en reposo, o cayó por debajo de `3dandreas.floor` y se detuvo allí. |
+| [A3D_OnMoved](A3D_OnMoved-es) | Un objeto estático o una zona llegó al final del movimiento que le dio `A3D_MoveObject`. |
 | [A3D_OnEntered](A3D_OnEntered-es) | Un objeto con física móvil entró en una zona. |
 | [A3D_OnLeft](A3D_OnLeft-es) | Un objeto con física móvil salió de una zona. |
 | [A3D_OnRouteArrived](A3D_OnRouteArrived-es) | Un jugador llegó al final de la ruta que se le muestra. La ruta sigue en el mapa hasta que se oculta o se destruye. |

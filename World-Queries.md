@@ -8,7 +8,8 @@ Queries ask the world a question and answer at once, inside the native. They see
 | Is the way clear? | [A3D_IsLineOfSight](A3D_IsLineOfSight) |
 | Where is the ground? | [A3D_FindGround](A3D_FindGround), [A3D_FindRandomPoint](A3D_FindRandomPoint) |
 | Where does something with a size stop? | [A3D_SweepSphere](A3D_SweepSphere), [A3D_SweepModel](A3D_SweepModel), [A3D_PredictTrajectory](A3D_PredictTrajectory) |
-| How does an object rest on the ground? | [A3D_GetModelRestRotation](A3D_GetModelRestRotation), [A3D_GetModelVisualBox](A3D_GetModelVisualBox), [A3D_SweepModel](A3D_SweepModel) |
+| How does an object rest on the ground? | [A3D_RestModel](A3D_RestModel), [A3D_PutDownModel](A3D_PutDownModel), [A3D_GetModelRestRotation](A3D_GetModelRestRotation), [A3D_GetModelVisualBox](A3D_GetModelVisualBox) |
+| Does a vehicle fit here? | [A3D_FitVehicle](A3D_FitVehicle), [A3D_GetVehicleRestHeight](A3D_GetVehicleRestHeight) |
 | What is inside a shape? | [A3D_OverlapSphere](A3D_OverlapSphere), [A3D_OverlapBox](A3D_OverlapBox), [A3D_OverlapModel](A3D_OverlapModel), [A3D_IsModelColliding](A3D_IsModelColliding) |
 | Who is around? | [A3D_GetPlayersInSphere](A3D_GetPlayersInSphere), [A3D_GetPlayersInCone](A3D_GetPlayersInCone), [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere), [A3D_GetActorsInSphere](A3D_GetActorsInSphere), [A3D_GetActorsInCone](A3D_GetActorsInCone) |
 | What does a player look at? | [A3D_GetPlayerTarget](A3D_GetPlayerTarget), [A3D_GetScreenTarget](A3D_GetScreenTarget) |

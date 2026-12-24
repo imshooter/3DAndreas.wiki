@@ -27,7 +27,7 @@ native Physic:A3D_CreateZoneSphere(
 ## Retorno
 
 - A zona.
-- `INVALID_PHYSIC_ID` quando o raio não é positivo ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando o raio não é positivo ou passa de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 

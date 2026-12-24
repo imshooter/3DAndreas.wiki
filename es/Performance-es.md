@@ -1,6 +1,6 @@
 <a href="Performance"><img src="https://img.shields.io/badge/English-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3QgeT0iMC4wMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEuNTM4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIzLjA3NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iNC42MTUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjYuMTU0IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSI3LjY5MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iOS4yMzEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEwLjc2OSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iMTIuMzA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSIxMy44NDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjE1LjM4NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iMTYuOTIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIxOC40NjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHdpZHRoPSIxMyIgaGVpZ2h0PSIxMC43NyIgZmlsbD0iIzNDM0I2RSIvPjwvc3ZnPg%3D%3D" alt="English"></a> <img src="https://img.shields.io/badge/Espa%C3%B1ol-0969DA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjQUExNTFCIi8%2BPHJlY3QgeT0iNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjRjFCRjAwIi8%2BPC9zdmc%2B" alt="Español"> <a href="Performance-pt-BR"><img src="https://img.shields.io/badge/Portugu%C3%AAs-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDA5QzNCIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNSwyIDI4LDEwIDE1LDE4IDIsMTAiIGZpbGw9IiNGRkRGMDAiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjEwIiByPSI0LjYiIGZpbGw9IiMwMDI3NzYiLz48L3N2Zz4%3D" alt="Português"></a> <a href="Performance-ru"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiMwMDM5QTYiLz48cmVjdCB5PSIxMy4zMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiNENTJCMUUiLz48L3N2Zz4%3D" alt="Русский"></a>
 
-Todos los números de esta página se midieron en un mismo ordenador, con los scripts de la carpeta [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) del repositorio: la comparación y las primeras consultas con 3DAndreas 0.8.6, la física con la 0.8.5, las demás consultas con la 0.5.1 y las rutas con la 0.7.0. El tiempo del componente es el que informa [A3D_GetStats](A3D_GetStats-es): el tiempo que pasa en el hilo del servidor simulando y calculando actualizaciones.
+Todos los números de esta página se midieron en un mismo ordenador, con los scripts de la carpeta [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) del repositorio: la comparación y las primeras consultas con 3DAndreas 0.8.6, la física con la 0.8.5, los objetos en el suelo y los vehículos con la 0.9.3, las demás consultas con la 0.5.1 y las rutas con la 0.7.0. El tiempo del componente es el que informa [A3D_GetStats](A3D_GetStats-es): el tiempo que pasa en el hilo del servidor simulando y calculando actualizaciones.
 
 ## Frente a ColAndreas y MapAndreas
 
@@ -35,14 +35,18 @@ MapAndreas da la altura del suelo 6 veces más rápido, desde una tabla en memor
 | [A3D_FindGround](A3D_FindGround-es) | 1,07 µs |
 | [A3D_RayCastAll](A3D_RayCastAll-es), 100 metros | 4,3 µs |
 | [A3D_IsModelColliding](A3D_IsModelColliding-es) | 3,3 µs |
-| [A3D_OverlapSphere](A3D_OverlapSphere-es), 5 metros | 3 µs |
+| [A3D_OverlapSphere](A3D_OverlapSphere-es), 5 metros | 2 µs |
 | [A3D_GetPlayersInCone](A3D_GetPlayersInCone-es) con línea de visión | 2,4 µs |
 | [A3D_GetWaterLevel](A3D_GetWaterLevel-es) | 0,2 µs |
 | [A3D_IsPointInWater](A3D_IsPointInWater-es) | 0,6 µs |
 | [A3D_PredictTrajectory](A3D_PredictTrajectory-es), cayendo a 60 metros | 60 µs |
-| [A3D_RemoveBuilding](A3D_RemoveBuilding-es) | 0,2 ms |
+| [A3D_SweepModel](A3D_SweepModel-es) | 0,8 a 5,7 µs |
+| [A3D_RestModel](A3D_RestModel-es) | 3 a 4 µs |
+| [A3D_PutDownModel](A3D_PutDownModel-es) | 4 a 10 µs, 10 a 50 cuando retrocede desde un borde |
+| [A3D_FitVehicle](A3D_FitVehicle-es) | 2 a 10 µs |
+| [A3D_RemoveBuilding](A3D_RemoveBuilding-es), muchas seguidas | 0,2 µs |
 
-Las cinco primeras filas salen de la comparación de arriba, con disparos en cualquier dirección por todo el mapa. Las demás salen de `tests/queries.pwn` en la 0.5.1.
+Las cinco primeras filas salen de la comparación de arriba, con disparos en cualquier dirección por todo el mapa. Los barridos y los objetos en el suelo salen de `tests/sweeps.pwn`; el vehículo, de `tests/benchplace.pwn`, y los edificios quitados, de `tests/buildings.pwn`, en la 0.9.3, como el solapamiento. Las demás salen de `tests/queries.pwn` en la 0.5.1.
 
 ## Rutas
 

@@ -35,11 +35,11 @@ native Physic:A3D_CreateStaticCylinder(
 ## Devuelve
 
 - El objeto con física.
-- `INVALID_PHYSIC_ID` si el radio o la altura no son positivos, o si el mundo está lleno.
+- `INVALID_PHYSIC_ID` si el radio o la altura no son positivos o pasan de 10 kilómetros, o si el mundo está lleno.
 
 ## Observaciones
 
-Antes de la rotación, el cilindro está de pie a lo largo de su eje Z, con la posición en la mitad de su altura. Una rotación de `90.0` en el eje X o en el Y lo acuesta.
+Antes de la rotación, el cilindro está de pie a lo largo de su eje Z, con la posición en la mitad de su altura. Una rotación de `90.0` en el eje X o en el Y lo acuesta. Un cilindro de menos de un centímetro de grosor pasa a tener un centímetro.
 
 Una columna redonda desvía las pelotas según el ángulo con que la golpean, mientras que una caja las devolvería en línea recta.
 

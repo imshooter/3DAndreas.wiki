@@ -17,7 +17,7 @@ native bool:A3D_SetDamping(Physic:physicid, Float:linear, Float:angular);
 ## Возвращает
 
 - `true`, если затухание задано.
-- `false`, если `physicid` — не подвижный физический объект.
+- `false`, если `physicid` — не подвижный физический объект или какое-то значение меньше `0.0`.
 
 ## Примечания
 

@@ -37,11 +37,11 @@ native Physic:A3D_CreateStaticBox(
 ## Retorno
 
 - O objeto com física.
-- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou o mundo está cheio.
+- `INVALID_PHYSIC_ID` quando um tamanho não é positivo ou passa de 10 quilômetros, ou o mundo está cheio.
 
 ## Observações
 
-Uma caixa invisível para paredes, pisos e tampos de mesa. Ela barra objetos com física e as consultas acham ela como `A3D_HIT_STATIC`. Jogadores e veículos passam através dela, porque o jogo não sabe que ela existe.
+Uma caixa invisível para paredes, pisos e tampos de mesa. Ela barra objetos com física e as consultas acham ela como `A3D_HIT_STATIC`. Jogadores e veículos passam através dela, porque o jogo não sabe que ela existe. Uma caixa com menos de um centímetro de espessura fica com um centímetro.
 
 O quique dela começa em `1.0`, então ele não muda o quique do que bate nela. Um quique `0.0` anula qualquer quique nela, o que serve para o pano de uma mesa.
 

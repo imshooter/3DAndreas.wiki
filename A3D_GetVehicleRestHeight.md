@@ -21,6 +21,8 @@ native Float:A3D_GetVehicleRestHeight(modelid);
 
 The heights of the 160 land vehicles, cars, bikes, trucks and the like, come from the files of the game. A vehicle created at the height of the ground plus this one stands on its wheels, with no drop.
 
+On a slope, or where something may stand in the way, [A3D_FitVehicle](A3D_FitVehicle) gives the height and tells whether the vehicle fits.
+
 ## Example
 
 Creates a vehicle standing on the ground at a point.
@@ -51,5 +53,6 @@ stock CreateVehicleOnGround(modelid, Float:x, Float:y, Float:angle, colour1, col
 
 ## Related
 
+- [A3D_FitVehicle](A3D_FitVehicle): Whether a land vehicle fits standing at a place and facing an angle, and the height to create it at so it neither drops nor sinks.
 - [A3D_FindGround](A3D_FindGround): Find the ground under a point.
 - [A3D_GetVehiclePartPosition](A3D_GetVehiclePartPosition): Find where a part of a vehicle lies in the world, such as the boot for a player to open it or the petrol cap to refuel.

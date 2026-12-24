@@ -16,13 +16,13 @@ native bool:A3D_SetFriction(Physic:physicid, Float:friction);
 ## Retorno
 
 - `true` quando o atrito foi definido.
-- `false` quando `physicid` não é um objeto com física.
+- `false` quando `physicid` não é um objeto com física ou `friction` é menor que `0.0`.
 
 ## Observações
 
 O atrito de um contato é a raiz quadrada do produto dos atritos dos dois corpos. O mapa, os jogadores, os veículos e os atores têm `0.2`, então um objeto de `0.5` fica com atrito de cerca de `0.32` contra o mapa. Um objeto de `0.0` desliza em tudo como no gelo.
 
-Funciona em todo objeto com física, inclusive os estáticos, o que permite fazer pisos e rampas escorregadios.
+Funciona em todo objeto com física, inclusive os estáticos, o que permite fazer pisos e rampas escorregadios. Ela acorda o objeto e o que encosta nele, então o que está parado numa rampa que fica escorregadia desliza.
 
 ## Exemplo
 

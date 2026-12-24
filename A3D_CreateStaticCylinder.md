@@ -35,11 +35,11 @@ native Physic:A3D_CreateStaticCylinder(
 ## Returns
 
 - The physics object.
-- `INVALID_PHYSIC_ID` when the radius or the height is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when the radius or the height is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 
-The cylinder stands along its Z axis before the rotation, with the position at the middle of its height. A rotation of `90.0` on the X or the Y axis lays it down.
+The cylinder stands along its Z axis before the rotation, with the position at the middle of its height. A rotation of `90.0` on the X or the Y axis lays it down. A cylinder thinner than a centimetre is made that thick.
 
 A round pillar makes balls glance off at the angle they hit, where a box would send them back square.
 

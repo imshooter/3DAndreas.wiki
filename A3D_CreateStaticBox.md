@@ -37,11 +37,11 @@ native Physic:A3D_CreateStaticBox(
 ## Returns
 
 - The physics object.
-- `INVALID_PHYSIC_ID` when a size is not positive, or the world is full.
+- `INVALID_PHYSIC_ID` when a size is not positive or is over 10 kilometres, or the world is full.
 
 ## Remarks
 
-An invisible box for walls, floors and the tops of tables. It stops physics objects and queries find it as `A3D_HIT_STATIC`. Players and vehicles walk and drive through it, since the game does not know it.
+An invisible box for walls, floors and the tops of tables. It stops physics objects and queries find it as `A3D_HIT_STATIC`. Players and vehicles walk and drive through it, since the game does not know it. A box thinner than a centimetre is made that thick.
 
 Its bounce starts at `1.0`, so it leaves the bounce of what hits it unchanged. A bounce of `0.0` stops every bounce on it, which suits the cloth of a table.
 

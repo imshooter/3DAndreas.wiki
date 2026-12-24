@@ -12,7 +12,7 @@ La malla se construye para una persona de 1,8 metros de alto que se mantiene a 3
 
 ## Memoria y carga
 
-La versión publicada tiene 20.695 baldosas de 38,4 metros y 288.276 polígonos, en un archivo de 60 MB. El componente la lee en un hilo propio al arrancar el servidor, en cerca de medio segundo, y con ella el servidor ocupa unos 65 MB más de memoria. Una pregunta hecha antes de que se lea el archivo espera a que termine.
+La versión publicada tiene 20.695 baldosas de 38,4 metros y 288.854 polígonos, en un archivo de 60 MB. El componente la lee en un hilo propio al arrancar el servidor, en cerca de medio segundo, y con ella el servidor ocupa unos 65 MB más de memoria. Una pregunta hecha antes de que se lea el archivo espera a que termine. Un archivo cortado o dañado, como uno enviado por FTP en modo texto, se rechaza, y el registro lo dice.
 
 ## Construirla
 
@@ -30,13 +30,13 @@ Construye las baldosas en tantos hilos como indique `--threads`, todos los núcl
 | `--area minX minY maxX maxY` | Construye solo las baldosas dentro del rectángulo, para una prueba rápida. |
 | `--cell size` | Tamaño de las celdas en las que se corta la colisión, `0.2` metros por defecto. Celdas más grandes dan un archivo más pequeño, con menos detalle junto a paredes y puertas. |
 | `--detail distance error` | Cada cuánto se toma la altura sobre un polígono y cuánto puede alejarse del suelo, `4` y `0.5` metros por defecto. |
-| `--simplify error length` | Cuánto puede alejarse de las paredes el contorno de un polígono, y la arista más larga, `2` y `24` metros por defecto. |
+| `--simplify error length` | Cuánto puede alejarse de las paredes el contorno de un polígono, en celdas, y la arista más larga, en metros, `2` y `24` por defecto. |
 | `--region cells` | El lado del área más pequeña que se conserva, en celdas, `16` por defecto. Las áreas más pequeñas, como la parte de arriba de los muros, quedan fuera. |
 | `--dump file` | Escribe los polígonos como texto, para herramientas que los dibujan. |
 
 ## Cómo se hace
 
-[Recast](https://github.com/recastnavigation/recastnavigation) corta la colisión del mapa en celdas de 20 centímetros, conserva las celdas donde una persona puede estar de pie y caber, quita las celdas bajo agua profunda y las demasiado cercanas a una pared, y convierte el resto en polígonos, baldosa por baldosa. Después, [Detour](https://github.com/recastnavigation/recastnavigation) encuentra caminos a través de los polígonos, de baldosa en baldosa.
+[Recast](https://github.com/recastnavigation/recastnavigation) corta la colisión del mapa en celdas de 20 centímetros, conserva las celdas donde una persona puede estar de pie y caber, quita las celdas bajo agua profunda y las demasiado cercanas a una pared, y convierte el resto en polígonos, baldosa por baldosa. Una baldosa que sale con un polígono torcido o con una pared donde no hay ninguna se construye de nuevo de otras formas, y queda la mejor. Después, [Detour](https://github.com/recastnavigation/recastnavigation) encuentra caminos a través de los polígonos, de baldosa en baldosa.
 
 ## Límites
 

@@ -36,7 +36,7 @@ native A3D_GetVehiclesInSphere(
 
 ## Remarks
 
-A vehicle is measured from its position, the centre of its model. With `sight`, the line from the centre to that position must be free of the map and of static objects. The vehicles are written nearest first. The search looks only at the vehicles whose bodies stand near the point, and at those made since the last step of the simulation, a sixtieth of a second. A vehicle a script moved from afar since that step is found from the next one. The search looks only at the vehicles whose bodies stand near the point, and at those made since the last step of the simulation, a sixtieth of a second. A vehicle a script moved from afar since that step is found from the next one.
+A vehicle is measured from its position, the centre of its model. With `sight`, the line from the centre to that position must be free of the map and of static objects. The vehicles are written nearest first. The search looks only at the vehicles whose bodies stand near the point, and at those made since the last step of the simulation, a sixtieth of a second. A vehicle a script moved from afar since that step is found from the next one.
 
 ## Example
 

@@ -20,7 +20,7 @@ native bool:A3D_SetPlanar(Physic:physicid, bool:planar = true);
 
 ## Remarks
 
-A planar object never moves up or down. Gravity and every push along the Z axis are ignored while it is planar, so it slides and rolls on the plane where it was. It still turns freely.
+A planar object never moves up or down. Gravity and every push along the Z axis are ignored while it is planar, so it slides and rolls on the plane where it was. It still turns freely. The call wakes the object up, so one at rest reacts at once.
 
 It keeps on a table the balls that must never jump, or objects of a game played on a flat floor.
 

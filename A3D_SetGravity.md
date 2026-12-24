@@ -20,7 +20,7 @@ native bool:A3D_SetGravity(Physic:physicid, Float:gravity);
 
 ## Remarks
 
-Every moving object starts at the gravity of the game, `9.81`. A gravity of `0.0` makes an object drift as if in space, and a negative one makes it rise like a balloon. The damping still slows it down.
+Every moving object starts at the gravity of the game, `9.81`. A gravity of `0.0` makes an object drift as if in space, and a negative one makes it rise like a balloon. The damping still slows it down. The call wakes the object up, so one at rest reacts at once.
 
 ## Example
 

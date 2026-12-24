@@ -37,11 +37,11 @@ native Physic:A3D_CreateStaticBox(
 ## Devuelve
 
 - El objeto con física.
-- `INVALID_PHYSIC_ID` si un tamaño no es positivo o si el mundo está lleno.
+- `INVALID_PHYSIC_ID` si un tamaño no es positivo o pasa de 10 kilómetros, o si el mundo está lleno.
 
 ## Observaciones
 
-Una caja invisible para paredes, suelos y superficies de mesas. Detiene los objetos con física y las consultas la encuentran como `A3D_HIT_STATIC`. Los jugadores y los vehículos la atraviesan, porque el juego no la conoce.
+Una caja invisible para paredes, suelos y superficies de mesas. Detiene los objetos con física y las consultas la encuentran como `A3D_HIT_STATIC`. Los jugadores y los vehículos la atraviesan, porque el juego no la conoce. Una caja de menos de un centímetro de grosor pasa a tener un centímetro.
 
 Su rebote empieza en `1.0`, así que no cambia el rebote de lo que la golpea. Un rebote de `0.0` anula todo rebote sobre ella, lo que sirve para el paño de una mesa.
 
