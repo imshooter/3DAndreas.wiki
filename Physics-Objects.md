@@ -39,6 +39,8 @@ Static objects and zones show nothing. Create the object players see yourself, a
 
 The game knows nothing of the bodies. Players walk through static boxes and zones, and a ball that hits a player bounces off without pushing them.
 
+The models it does know. A bullet throws a loose one, such as a cardboard box or a shopping trolley, on the screens of the players, and the server hears only of the shot. On open.mp the component puts such an object back on its body a quarter of a second later, unless the script pushed the body, as the example of [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt) does. Enough bullets break some models, a cardboard box with the eighth or with one close blast of a shotgun, and hide the object from the players who saw it. The body stays, so a script that wants it gone counts the shots in `OnPlayerWeaponShot`.
+
 ## How the object follows its body
 
 The component never sends a position on every step. It sends a move, the way `MoveObject` does, aimed at where the body will be `3dandreas.sync_horizon` seconds later, or where it stops when it slides to a halt, and turned the way its spin takes it. From that move it works out where players see the object. When the shape of the body would meet something on the way, the move ends where it touches, at the time the body gets there, so the object players see never goes into the ground or a wall while the next move is on its way. When the body falls asleep, the object is put exactly where it rests.
@@ -47,10 +49,10 @@ A new move goes out when:
 
 - the object players see strays from the body by more than the sync error, plus what the move it is on still has to close,
 - the body brakes and will stop short of where the move takes the object,
-- the rotation the move gives the object stops matching the spin of the body, and the difference moves the far end of the object by more than the sync error, as when a crate lands and stops turning or a ball bounces,
+- the body turns some other way than its spin was taking it, by enough to move the far end of the object by more than the sync error, as when a crate lands and stops turning or a ball bounces,
 - or the move has run its course while the body still moves.
 
-A steady spin, such as a ball rolling, sends nothing more. A body in free fall is aimed along its fall, so a falling crate costs three or four updates a second. A body that stands still gets its move within a tenth of a second, so a crate that stops turning stops on the screen too, and a body that falls asleep glides to where it rests in a tenth of a second.
+The game turns an object along the shortest way to the rotation a move ends with. So that it never turns backwards, a fast spin goes out in moves of less than half a turn, at most ten a second, and a spin past about 1,200 degrees a second shows at that rate. A body in free fall is aimed along its fall, so a falling crate costs three or four updates a second. A body that stands still gets its move within a tenth of a second, so a crate that stops turning stops on the screen too, and a body that falls asleep glides to where it rests in a tenth of a second.
 
 At most `3dandreas.max_updates` updates go out a second, 1000 by default, the objects furthest from their bodies first. A client acknowledges every update, and past `network.acks_limit`, 3000 a second, open.mp warns and the game of that player falls behind and may crash, so a rain of hundreds of objects stays within it at the cost of looking less exact while it lasts.
 

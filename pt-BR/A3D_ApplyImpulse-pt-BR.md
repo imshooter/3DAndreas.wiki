@@ -24,7 +24,7 @@ native bool:A3D_ApplyImpulse(Physic:physicid, Float:x, Float:y, Float:z);
 
 Um impulso muda a velocidade pelo impulso dividido pela massa, então o mesmo empurrão joga longe uma bola leve e quase não mexe um caixote pesado. Um impulso de `10.0` dá 20 metros por segundo a uma bola de meio quilo e meio metro por segundo a um caixote de 20 quilos.
 
-O empurrão passa pelo centro de massa, então não adiciona giro. Ele acorda o objeto.
+O empurrão passa pelo centro de massa, então não adiciona giro. Ele acorda o objeto. A [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt-pt-BR) empurra em qualquer outro ponto.
 
 ## Exemplo
 
@@ -48,6 +48,8 @@ stock Punch(playerid, Physic:physicid) {
 
 ## Relacionadas
 
+- [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt-pt-BR): Empurra um objeto com física móvel num ponto, o que também faz ele girar.
+- [A3D_GetMass](A3D_GetMass-pt-BR): A massa de um objeto com física móvel.
 - [A3D_SetVelocity](A3D_SetVelocity-pt-BR): Define a velocidade de um objeto com física móvel e acorda ele.
 - [A3D_SetAcceleration](A3D_SetAcceleration-pt-BR): Empurra um objeto com física móvel com uma aceleração constante até ela ser zerada.
 - [A3D_CreateExplosion](A3D_CreateExplosion-pt-BR): Empurra para longe de um ponto os objetos com física móveis em volta dele.

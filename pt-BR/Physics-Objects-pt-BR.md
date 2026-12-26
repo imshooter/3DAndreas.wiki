@@ -39,6 +39,8 @@ Objetos estáticos e zonas não mostram nada. Crie você mesmo o objeto que os j
 
 O jogo não sabe nada dos corpos. Os jogadores atravessam caixas estáticas e zonas, e uma bola que acerta um jogador quica nele sem empurrá-lo.
 
+Já os modelos ele conhece. Uma bala joga longe um modelo solto, como uma caixa de papelão ou um carrinho de supermercado, na tela dos jogadores, e o servidor só fica sabendo do tiro. No open.mp, o componente devolve esse objeto ao corpo dele um quarto de segundo depois, a não ser que o script tenha empurrado o corpo, como faz o exemplo da [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt-pt-BR). Com balas suficientes alguns modelos quebram, uma caixa de papelão na oitava ou com um só tiro de escopeta de perto, e o objeto some para os jogadores que viram. O corpo continua lá, então um script que queira tirar ele conta os tiros na `OnPlayerWeaponShot`.
+
 ## Como o objeto segue o corpo
 
 O componente não envia a posição a cada passo. Ele envia um movimento, como faz o `MoveObject`, até o ponto onde o corpo vai estar daqui a `3dandreas.sync_horizon` segundos (ou até onde ele vai parar, se estiver freando), já com a rotação que o giro do corpo vai dar. Com esse movimento, o componente sabe a todo momento onde os jogadores estão vendo o objeto. Se o corpo for bater em algo no caminho, o movimento termina no ponto de contato, no instante em que o corpo chega lá. Assim, o objeto que os jogadores veem nunca entra no chão ou numa parede enquanto o próximo movimento está a caminho. Quando o corpo dorme, o objeto é colocado exatamente onde ele parou.
@@ -47,10 +49,10 @@ Um novo movimento é enviado quando:
 
 - o objeto que os jogadores veem se afasta do corpo mais que o erro de sincronização, somado ao que o movimento atual ainda precisa percorrer;
 - o corpo freia e vai parar antes do ponto para onde o movimento leva o objeto;
-- a rotação que o movimento vai dar ao objeto deixa de bater com o giro do corpo, e a diferença já desloca a ponta do objeto mais que o erro de sincronização (por exemplo, quando um caixote cai e para de girar, ou quando uma bola quica);
+- o corpo passa a girar de um jeito diferente do que vinha girando, e a diferença já desloca a ponta do objeto mais que o erro de sincronização (por exemplo, quando um caixote cai e para de girar, ou quando uma bola quica);
 - ou o movimento terminou e o corpo ainda se move.
 
-Um giro constante, como o de uma bola rolando, não gera atualizações extras. Num corpo em queda livre, cada movimento acompanha a queda, então um caixote caindo custa três ou quatro atualizações por segundo. Quando um corpo para, o movimento de parada sai em até um décimo de segundo: um caixote que para de girar também para na tela, e um corpo que dorme desliza até onde parou em um décimo de segundo.
+O jogo gira um objeto pelo caminho mais curto até a rotação em que o movimento termina. Para ele nunca girar ao contrário, um giro rápido é enviado em movimentos de menos de meia volta, no máximo dez por segundo, e um giro acima de uns 1200 graus por segundo aparece nesse ritmo. Num corpo em queda livre, cada movimento acompanha a queda, então um caixote caindo custa três ou quatro atualizações por segundo. Quando um corpo para, o movimento de parada sai em até um décimo de segundo: um caixote que para de girar também para na tela, e um corpo que dorme desliza até onde parou em um décimo de segundo.
 
 No máximo `3dandreas.max_updates` atualizações saem por segundo, 1000 por padrão, e as dos objetos mais afastados dos seus corpos saem primeiro. Um cliente confirma cada atualização. Passando de `network.acks_limit`, 3000 por segundo, o open.mp avisa, e o jogo desse jogador fica para trás e pode crashar. Por isso, uma chuva de centenas de objetos fica dentro do limite, ao custo de parecer menos exata enquanto dura.
 

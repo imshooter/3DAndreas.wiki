@@ -44,5 +44,6 @@ stock Physic:DropFeather(Float:x, Float:y, Float:z) {
 ## Relacionado
 
 - [A3D_SetRollingFriction](A3D_SetRollingFriction-es): Frena un objeto con física móvil una cantidad constante, como una bola que rueda sobre un paño.
+- [A3D_SetSpin](A3D_SetSpin-es): Fija la velocidad de giro de un objeto con física móvil y lo despierta.
 - [A3D_SetBuoyancy](A3D_SetBuoyancy-es): Hace que un objeto con física móvil flote en el agua del mapa.
 - [A3D_GetModelPhysics](A3D_GetModelPhysics-es): Lee la física que el juego da a un modelo que se puede derribar, como un cubo de basura o una caja, ya convertida a los valores que reciben las natives de este include.

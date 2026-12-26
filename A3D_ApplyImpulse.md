@@ -24,7 +24,7 @@ native bool:A3D_ApplyImpulse(Physic:physicid, Float:x, Float:y, Float:z);
 
 An impulse changes the velocity by the impulse divided by the mass, so the same push throws a light ball far and barely moves a heavy crate. An impulse of `10.0` gives a ball of half a kilogram 20 metres per second and a crate of 20 kilograms half a metre per second.
 
-The push goes through the centre of mass, so it adds no spin. It wakes the object.
+The push goes through the centre of mass, so it adds no spin. It wakes the object. [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt) pushes at any other point.
 
 ## Example
 
@@ -48,6 +48,8 @@ stock Punch(playerid, Physic:physicid) {
 
 ## Related
 
+- [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt): Push a moving physics object at a point, which also turns it.
+- [A3D_GetMass](A3D_GetMass): The mass of a moving physics object.
 - [A3D_SetVelocity](A3D_SetVelocity): Set the velocity of a moving physics object and wake it up.
 - [A3D_SetAcceleration](A3D_SetAcceleration): Push a moving physics object with a constant acceleration until it is set to zero.
 - [A3D_CreateExplosion](A3D_CreateExplosion): Push the moving physics objects around a point away from it.

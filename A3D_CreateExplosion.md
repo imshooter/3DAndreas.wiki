@@ -34,7 +34,7 @@ native A3D_CreateExplosion(
 
 ## Remarks
 
-Only moving physics objects are pushed, along the line from the centre to their centre of mass. The push is `force` at the centre and shrinks evenly to nothing at `radius`. Like any impulse, it moves a light object more than a heavy one. Walls do not shield anything.
+Only moving physics objects are pushed, along the line from the centre to their centre of mass. The push is `force` at the centre and shrinks evenly to nothing at `radius`. Like any impulse, it moves a light object more than a heavy one. It also turns them, their top away from the centre, as an explosion of the game does. Walls do not shield anything.
 
 It shows nothing and hurts no one. Call `CreateExplosion` for the blast players see and feel.
 
@@ -52,4 +52,5 @@ stock Blast(Float:x, Float:y, Float:z, worldid) {
 ## Related
 
 - [A3D_ApplyImpulse](A3D_ApplyImpulse): Push a moving physics object through its centre of mass.
+- [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt): Push a moving physics object at a point, which also turns it.
 - [A3D_OverlapSphere](A3D_OverlapSphere): Find everything a sphere overlaps.

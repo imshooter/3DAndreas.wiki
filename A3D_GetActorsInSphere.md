@@ -34,7 +34,7 @@ native A3D_GetActorsInSphere(
 
 ## Remarks
 
-Actors have no interior, so only the virtual world filters them. With `sight`, the line from the centre to the chest of each actor must be free of the map and of static objects. The actors are written nearest first.
+Actors have no interior, so only the virtual world filters them. With `sight`, the line from the centre to the chest of each actor must be free of the map and of static objects. The actors are written nearest first. An actor a script moves, as with `SetActorPos`, is found at its new place from the next step of the simulation, a sixtieth of a second later at most.
 
 ## Example
 

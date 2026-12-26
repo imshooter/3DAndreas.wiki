@@ -34,7 +34,7 @@ native A3D_GetActorsInSphere(
 
 ## Observações
 
-Atores não têm interior, então só o mundo virtual filtra eles. Com `sight`, a linha do centro até o peito de cada ator precisa estar livre do mapa e dos objetos estáticos. Os atores são escritos do mais perto para o mais longe.
+Atores não têm interior, então só o mundo virtual filtra eles. Com `sight`, a linha do centro até o peito de cada ator precisa estar livre do mapa e dos objetos estáticos. Os atores são escritos do mais perto para o mais longe. Um ator que um script move, como com a `SetActorPos`, é achado no lugar novo a partir do próximo passo da simulação, no máximo um sexagésimo de segundo depois.
 
 ## Exemplo
 

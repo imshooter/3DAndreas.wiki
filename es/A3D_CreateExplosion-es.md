@@ -34,7 +34,7 @@ native A3D_CreateExplosion(
 
 ## Observaciones
 
-Solo se empujan los objetos con física móviles, a lo largo de la línea que va del centro a su centro de masa. El empujón vale `force` en el centro y se reduce de forma pareja hasta cero en `radius`. Como cualquier impulso, mueve más un objeto ligero que uno pesado. Las paredes no protegen nada.
+Solo se empujan los objetos con física móviles, a lo largo de la línea que va del centro a su centro de masa. El empujón vale `force` en el centro y se reduce de forma pareja hasta cero en `radius`. Como cualquier impulso, mueve más un objeto ligero que uno pesado. También los hace girar, con la parte de arriba alejándose del centro, como una explosión del juego. Las paredes no protegen nada.
 
 No muestra nada ni hiere a nadie. Llama a `CreateExplosion` para la explosión que los jugadores ven y sienten.
 
@@ -52,4 +52,5 @@ stock Blast(Float:x, Float:y, Float:z, worldid) {
 ## Relacionado
 
 - [A3D_ApplyImpulse](A3D_ApplyImpulse-es): Empuja un objeto con física móvil a través de su centro de masa.
+- [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt-es): Empuja un objeto con física móvil en un punto, lo que también lo hace girar.
 - [A3D_OverlapSphere](A3D_OverlapSphere-es): Encuentra todo lo que solapa una esfera.

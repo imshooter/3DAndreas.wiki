@@ -64,6 +64,7 @@ stock KickBall(playerid, Physic:ball, Float:speed) {
 ## Relacionadas
 
 - [A3D_GetVelocity](A3D_GetVelocity-pt-BR): A velocidade de um objeto com física móvel.
+- [A3D_SetSpin](A3D_SetSpin-pt-BR): Define a velocidade de giro de um objeto com física móvel e acorda ele.
 - [A3D_ApplyImpulse](A3D_ApplyImpulse-pt-BR): Empurra um objeto com física móvel pelo centro de massa.
 - [A3D_SetAcceleration](A3D_SetAcceleration-pt-BR): Empurra um objeto com física móvel com uma aceleração constante até ela ser zerada.
 - [A3D_GetSpeed](A3D_GetSpeed-pt-BR): A velocidade de um objeto com física móvel.

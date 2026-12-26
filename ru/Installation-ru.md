@@ -7,7 +7,7 @@
 
 ## Файлы
 
-Скачайте последний релиз из [Releases](https://github.com/imshooter/3DAndreas/releases) и распакуйте в папку сервера архив для своего сервера и системы: `omp-windows-x86` или `omp-linux-x86` для open.mp, `samp-windows-x86` или `samp-linux-x86` для SA-MP:
+Скачайте последний релиз из [Releases](https://github.com/imshooter/3DAndreas/releases) и распакуйте в папку сервера архив для своего сервера и системы: `omp-windows-x86` или `omp-linux-x86` для open.mp, `omp-windows-x64` для его 64-битного сервера, `samp-windows-x86` или `samp-linux-x86` для SA-MP:
 
 | Файл | Назначение |
 | --- | --- |

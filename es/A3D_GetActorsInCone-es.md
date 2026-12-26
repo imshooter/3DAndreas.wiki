@@ -44,7 +44,7 @@ native A3D_GetActorsInCone(
 
 ## Observaciones
 
-El cono funciona como en [A3D_GetPlayersInCone](A3D_GetPlayersInCone-es), medido en el pecho de cada actor.
+El cono funciona como en [A3D_GetPlayersInCone](A3D_GetPlayersInCone-es), medido en el pecho de cada actor. Un actor que un script mueve, como con `SetActorPos`, se encuentra en su nuevo lugar a partir del siguiente paso de la simulación, una sesentava parte de segundo después como mucho.
 
 ## Ejemplo
 

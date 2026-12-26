@@ -28,7 +28,7 @@ native A3D_GetActorsOnScreen(
 
 ## Observaciones
 
-Un actor aparece cuando su pecho está en la pantalla, a menos de `range` de la cámara, en el mismo mundo virtual. Los actores no tienen interior. Con `sight`, también quedan fuera los actores tapados por el mapa o por un objeto estático.
+Un actor aparece cuando su pecho está en la pantalla, a menos de `range` de la cámara, en el mismo mundo virtual. Los actores no tienen interior. Con `sight`, también quedan fuera los actores tapados por el mapa o por un objeto estático. Un actor que un script mueve, como con `SetActorPos`, se encuentra en su nuevo lugar a partir del siguiente paso de la simulación, una sesentava parte de segundo después como mucho.
 
 ## Ejemplo
 

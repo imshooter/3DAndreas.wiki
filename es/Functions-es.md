@@ -27,6 +27,10 @@ Cada native, stock y callback de `3DAndreas.inc`, por tema.
 | [A3D_GetSpeed](A3D_GetSpeed-es) | La velocidad de un objeto con física móvil. |
 | [A3D_GetMoveAngle](A3D_GetMoveAngle-es) | La dirección en la que avanza sobre el suelo un objeto con física móvil, como ángulo de orientación. |
 | [A3D_ApplyImpulse](A3D_ApplyImpulse-es) | Empuja un objeto con física móvil a través de su centro de masa. |
+| [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt-es) | Empuja un objeto con física móvil en un punto, lo que también lo hace girar. |
+| [A3D_SetSpin](A3D_SetSpin-es) | Fija la velocidad de giro de un objeto con física móvil y lo despierta. |
+| [A3D_GetSpin](A3D_GetSpin-es) | La velocidad de giro de un objeto con física móvil. |
+| [A3D_GetMass](A3D_GetMass-es) | La masa de un objeto con física móvil. |
 | [A3D_SetAcceleration](A3D_SetAcceleration-es) | Empuja un objeto con física móvil con una aceleración constante hasta que se pone en cero. |
 | [A3D_SetGravity](A3D_SetGravity-es) | Fija con cuánta fuerza cae un objeto con física móvil. |
 | [A3D_SetRollingFriction](A3D_SetRollingFriction-es) | Frena un objeto con física móvil una cantidad constante, como una bola que rueda sobre un paño. |

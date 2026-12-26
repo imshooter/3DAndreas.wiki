@@ -1,6 +1,6 @@
 <a href="Performance"><img src="https://img.shields.io/badge/English-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3QgeT0iMC4wMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEuNTM4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIzLjA3NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iNC42MTUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjYuMTU0IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSI3LjY5MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iOS4yMzEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEwLjc2OSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iMTIuMzA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSIxMy44NDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjE1LjM4NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iMTYuOTIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIxOC40NjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHdpZHRoPSIxMyIgaGVpZ2h0PSIxMC43NyIgZmlsbD0iIzNDM0I2RSIvPjwvc3ZnPg%3D%3D" alt="English"></a> <a href="Performance-es"><img src="https://img.shields.io/badge/Espa%C3%B1ol-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjQUExNTFCIi8%2BPHJlY3QgeT0iNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjRjFCRjAwIi8%2BPC9zdmc%2B" alt="Español"></a> <a href="Performance-pt-BR"><img src="https://img.shields.io/badge/Portugu%C3%AAs-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDA5QzNCIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNSwyIDI4LDEwIDE1LDE4IDIsMTAiIGZpbGw9IiNGRkRGMDAiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjEwIiByPSI0LjYiIGZpbGw9IiMwMDI3NzYiLz48L3N2Zz4%3D" alt="Português"></a> <img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0969DA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiMwMDM5QTYiLz48cmVjdCB5PSIxMy4zMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiNENTJCMUUiLz48L3N2Zz4%3D" alt="Русский">
 
-Все цифры на этой странице замерены на одном компьютере скриптами из папки [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) репозитория: сравнение и первые запросы — на 3DAndreas 0.8.6, физика — на 0.8.5, предметы на земле и транспорт — на 0.9.3, остальные запросы — на 0.5.1, маршруты — на 0.7.0. Время компонента — это то, что сообщает [A3D_GetStats](A3D_GetStats-ru): время, потраченное в потоке сервера на симуляцию и расчёт обновлений.
+Все цифры на этой странице замерены на одном компьютере скриптами из папки [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) репозитория: сравнение и первые запросы — на 3DAndreas 0.8.6, физика, предметы на земле и транспорт — на 0.9.3, остальные запросы — на 0.5.1, маршруты — на 0.7.0. Время компонента — это то, что сообщает [A3D_GetStats](A3D_GetStats-ru): время, потраченное в потоке сервера на симуляцию и расчёт обновлений.
 
 ## Против ColAndreas и MapAndreas
 
@@ -81,32 +81,32 @@ MapAndreas отвечает на запрос высоты земли в 6 ра�
 
 ## Физика
 
-`tests/stress.pwn` запускает четыре сценария, по минуте каждый, на 3DAndreas 0.8.5 с настройками по умолчанию. Время компонента показано как доля одного ядра, где 10 миллисекунд в секунду — это 1%. Боты ходят среди объектов:
+`tests/stress.pwn` запускает четыре сценария, по минуте каждый, на 3DAndreas 0.9.3 с настройками по умолчанию. Время компонента показано как доля одного ядра, где 10 миллисекунд в секунду — это 1%. Боты ходят среди объектов:
 
 | Сценарий | Доля одного ядра | Отправлено обновлений |
 | --- | --- | --- |
-| Один бильярдный стол, удар каждые шесть секунд | 0,56% | 19 в секунду |
-| Восемь бильярдных столов, удар на каждом каждые шесть секунд | 1,15% | 165 в секунду |
-| Волны по 100 объектов, брошенных каждые десять секунд, 50 ботов | 0,94% | 161 в секунду |
-| 500 коробок на арене, 50 пинков каждые две секунды | 1,75% | 517 в секунду |
-| То же, плюс 50 ботов ходят среди коробок | 2,66% | 786 в секунду |
-| 500 коробок в покое | 0,05% | нет |
+| Один бильярдный стол, удар каждые шесть секунд | 0,55% | 26 в секунду |
+| Восемь бильярдных столов, удар на каждом каждые шесть секунд | 1,47% | 222 в секунду |
+| Волны по 100 объектов, брошенных каждые десять секунд, 50 ботов | 0,66% | 171 в секунду |
+| 500 коробок на арене, 50 пинков каждые две секунды | 1,86% | 616 в секунду |
+| То же, плюс 50 ботов ходят среди коробок | 3,24% | 978 в секунду |
+| 500 коробок в покое | 0,03% | нет |
 
 Сколько бы объектов ни двигалось одновременно, в секунду уходит не больше `3dandreas.max_updates` обновлений, поэтому ни один клиент не отстаёт. См. [Настройка](Configuration-ru).
 
 ![Нагрузка зависит от того, что движется](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/motion.svg)
 
-Коробки в покое стоят 0,05% одного ядра, будь их 100 или 2000. Нагрузку даёт то, что движется: 50 ботов среди 2000 коробок держат в движении больше коробок, чем 50 пинков каждые две секунды.
+Коробки в покое стоят не больше 0,04% одного ядра, будь их 100 или 2000. Нагрузку даёт то, что движется: 50 ботов среди 2000 коробок держат в движении больше коробок, чем 50 пинков каждые две секунды.
 
 ![Игроки никогда не получают больше max_updates](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/updates.svg)
 
-Сервер выполняет тик каждые 5 мс. Во всех запусках один тик из тысячи занимал 6–8 мс, а самый длинный промежуток держался между 7 и 23 мс и не рос с числом объектов. Память зависит от карты, а не от объектов: 2000 коробок добавляют около 10 МБ к серверу в 172 МБ.
+Сервер выполняет тик каждые 5 мс. Во всех запусках один тик из тысячи занимал 6–7 мс, а самый длинный промежуток держался между 7 и 13 мс и не рос с числом объектов. Память зависит от карты, а не от объектов: 2000 коробок добавляют около 10 МБ.
 
 От сеанса к сеансу на одном компьютере цифры меняются примерно на пятую часть, поэтому сравнивайте запуски, сделанные один за другим.
 
 ## Транспорт
 
-Тысяча припаркованных машин стоит 4,3 мс в секунду — это проверка их позиций на каждом шаге. С `3dandreas.vehicles`, равным `false`, тот же сервер стоит 0,43 мс в секунду. См. [Настройка](Configuration-ru). В SA-MP он обходится дороже — это показывает следующий раздел. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-ru) ищет в broadphase: среди 1000 машин 2000 поисков занимают 23 мс.
+Тысяча припаркованных машин стоит 5,3 мс в секунду — это проверка их позиций на каждом шаге. С `3dandreas.vehicles`, равным `false`, тот же сервер стоит 0,33 мс в секунду. См. [Настройка](Configuration-ru). В SA-MP он обходится дороже — это показывает следующий раздел. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-ru) ищет в broadphase: среди 1000 машин 2000 поисков занимают 14 мс.
 
 ## open.mp и SA-MP
 
@@ -115,10 +115,10 @@ MapAndreas отвечает на запрос высоты земли в 6 ра�
 ![Иначе на SA-MP стоит только чтение мира](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/servers.svg)
 
 - Лучи, линии видимости, высота земли, точки внутри карты и маршруты стоят одинаково, разница меньше 4%.
-- С 1000 припаркованных машин и 200 актёрами плагин тратит 8,5 мс в секунду против 5,7 мс на open.mp — столько стоит читать каждую машину и каждого актёра на каждом шаге. Когда в мире ничего нет, SA-MP обходится дешевле: 0,13 против 0,20 мс в секунду.
-- Поиск актёров в сфере занимает 3,95 мкс на SA-MP против 7,35 мкс на open.mp: он использует чтение этого тика, а open.mp заново читает каждого актёра из своего пула. Поиск транспорта стоит одинаково, потому что оба ищут в broadphase.
-- 200 мячей, падающих на аэропорт, стоят 15 мс в секунду на обоих серверах, примерно 750 перемещений их объектов в секунду.
-- Карта читается и строится за 583 мс на SA-MP и за 558 мс на open.mp.
+- С 1000 припаркованных машин и 200 актёрами плагин тратит 8,8 мс в секунду против 6,3 мс на open.mp — столько стоит читать каждую машину и каждого актёра на каждом шаге. Когда в мире ничего нет, SA-MP обходится дешевле: 0,14 против 0,31 мс в секунду.
+- Поиск актёров в сфере занимает 5,7 мкс на SA-MP против 5,0 мкс на open.mp, а поиск транспорта — 7,0 мкс против 6,4 мкс. Оба сначала смотрят на места последнего шага и спрашивают сервер только о тех, кто рядом с точкой.
+- 200 мячей, падающих на аэропорт, стоят 17 мс в секунду на обоих серверах, примерно 800 перемещений их объектов в секунду.
+- Карта читается и строится за 454 мс на SA-MP и за 447 мс на open.mp.
 
 Оба сервера запускали `tests/servers.pwn`, один и тот же скрипт, через `tests/servers.sh`, по очереди на одном компьютере, с одними и теми же `world.db`, `navmesh.db` и `models.json`, двумя потоками и без подключённых игроков. Каждое число — медиана трёх запусков. SA-MP делал 180 тиков в секунду, open.mp — 200.
 

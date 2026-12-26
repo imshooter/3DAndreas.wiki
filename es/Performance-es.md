@@ -1,6 +1,6 @@
 <a href="Performance"><img src="https://img.shields.io/badge/English-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3QgeT0iMC4wMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEuNTM4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIzLjA3NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iNC42MTUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjYuMTU0IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSI3LjY5MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iOS4yMzEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHk9IjEwLjc2OSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iMTIuMzA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNCMjIyMzQiLz48cmVjdCB5PSIxMy44NDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjE1LjM4NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEuNTM4IiBmaWxsPSIjQjIyMjM0Ii8%2BPHJlY3QgeT0iMTYuOTIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMS41MzgiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIxOC40NjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxLjUzOCIgZmlsbD0iI0IyMjIzNCIvPjxyZWN0IHdpZHRoPSIxMyIgaGVpZ2h0PSIxMC43NyIgZmlsbD0iIzNDM0I2RSIvPjwvc3ZnPg%3D%3D" alt="English"></a> <img src="https://img.shields.io/badge/Espa%C3%B1ol-0969DA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjQUExNTFCIi8%2BPHJlY3QgeT0iNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjRjFCRjAwIi8%2BPC9zdmc%2B" alt="Español"> <a href="Performance-pt-BR"><img src="https://img.shields.io/badge/Portugu%C3%AAs-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDA5QzNCIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNSwyIDI4LDEwIDE1LDE4IDIsMTAiIGZpbGw9IiNGRkRGMDAiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjEwIiByPSI0LjYiIGZpbGw9IiMwMDI3NzYiLz48L3N2Zz4%3D" alt="Português"></a> <a href="Performance-ru"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6E7781?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42NyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiMwMDM5QTYiLz48cmVjdCB5PSIxMy4zMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNjciIGZpbGw9IiNENTJCMUUiLz48L3N2Zz4%3D" alt="Русский"></a>
 
-Todos los números de esta página se midieron en un mismo ordenador, con los scripts de la carpeta [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) del repositorio: la comparación y las primeras consultas con 3DAndreas 0.8.6, la física con la 0.8.5, los objetos en el suelo y los vehículos con la 0.9.3, las demás consultas con la 0.5.1 y las rutas con la 0.7.0. El tiempo del componente es el que informa [A3D_GetStats](A3D_GetStats-es): el tiempo que pasa en el hilo del servidor simulando y calculando actualizaciones.
+Todos los números de esta página se midieron en un mismo ordenador, con los scripts de la carpeta [`tests`](https://github.com/imshooter/3DAndreas/tree/main/tests) del repositorio: la comparación y las primeras consultas con 3DAndreas 0.8.6, la física, los objetos en el suelo y los vehículos con la 0.9.3, las demás consultas con la 0.5.1 y las rutas con la 0.7.0. El tiempo del componente es el que informa [A3D_GetStats](A3D_GetStats-es): el tiempo que pasa en el hilo del servidor simulando y calculando actualizaciones.
 
 ## Frente a ColAndreas y MapAndreas
 
@@ -81,32 +81,32 @@ Una ruta con el plugin también necesita los nodos más cercanos a los dos extre
 
 ## Física
 
-`tests/stress.pwn` ejecuta cuatro escenarios durante un minuto cada uno, con 3DAndreas 0.8.5 y su configuración por defecto. El tiempo del componente se muestra como porcentaje de un núcleo, donde 10 milisegundos por segundo son el 1%, y los bots caminan entre los objetos:
+`tests/stress.pwn` ejecuta cuatro escenarios durante un minuto cada uno, con 3DAndreas 0.9.3 y su configuración por defecto. El tiempo del componente se muestra como porcentaje de un núcleo, donde 10 milisegundos por segundo son el 1%, y los bots caminan entre los objetos:
 
 | Escenario | Porcentaje de un núcleo | Actualizaciones enviadas |
 | --- | --- | --- |
-| Una mesa de billar, una tirada cada seis segundos | 0,56% | 19 por segundo |
-| Ocho mesas de billar, una tirada en cada una cada seis segundos | 1,15% | 165 por segundo |
-| Oleadas de 100 objetos lanzados cada diez segundos, 50 bots | 0,94% | 161 por segundo |
-| 500 cajas en una arena, 50 pateadas cada dos segundos | 1,75% | 517 por segundo |
-| Lo mismo con 50 bots caminando entre ellas | 2,66% | 786 por segundo |
-| Las 500 cajas en reposo | 0,05% | ninguna |
+| Una mesa de billar, una tirada cada seis segundos | 0,55% | 26 por segundo |
+| Ocho mesas de billar, una tirada en cada una cada seis segundos | 1,47% | 222 por segundo |
+| Oleadas de 100 objetos lanzados cada diez segundos, 50 bots | 0,66% | 171 por segundo |
+| 500 cajas en una arena, 50 pateadas cada dos segundos | 1,86% | 616 por segundo |
+| Lo mismo con 50 bots caminando entre ellas | 3,24% | 978 por segundo |
+| Las 500 cajas en reposo | 0,03% | ninguna |
 
 Por muchos objetos que se muevan a la vez, no salen más de `3dandreas.max_updates` actualizaciones por segundo, así que ningún cliente se atrasa. Consulta [Configuración](Configuration-es).
 
 ![El costo sigue a lo que se mueve](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/motion.svg)
 
-Las cajas en reposo cuestan el 0,05% de un núcleo, sean 100 o 2.000. Lo que cuesta es lo que se mueve: 50 bots caminando entre 2.000 cajas mantienen más cajas en movimiento que 50 patadas cada dos segundos.
+Las cajas en reposo cuestan el 0,04% de un núcleo o menos, sean 100 o 2.000. Lo que cuesta es lo que se mueve: 50 bots caminando entre 2.000 cajas mantienen más cajas en movimiento que 50 patadas cada dos segundos.
 
 ![Los jugadores nunca reciben más de max_updates](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/updates.svg)
 
-El servidor ejecuta un tick cada 5 ms. En todas las ejecuciones, uno de cada mil ticks tardó de 6 a 8 ms, y el mayor intervalo quedó entre 7 y 23 ms, sin crecer con el número de objetos. La memoria depende del mapa, no de los objetos: 2.000 cajas añaden unos 10 MB a un servidor de 172 MB.
+El servidor ejecuta un tick cada 5 ms. En todas las ejecuciones, uno de cada mil ticks tardó 6 o 7 ms, y el mayor intervalo quedó entre 7 y 13 ms, sin crecer con el número de objetos. La memoria depende del mapa, no de los objetos: 2.000 cajas añaden unos 10 MB.
 
 Los números varían cerca de una quinta parte de una sesión a otra en el mismo ordenador, así que compara ejecuciones hechas una tras otra.
 
 ## Vehículos
 
-Mil vehículos estacionados cuestan 4,3 ms por segundo, la comprobación de sus posiciones en cada paso. Con `3dandreas.vehicles` en `false`, el mismo servidor cuesta 0,43 ms por segundo. Consulta [Configuración](Configuration-es). En SA-MP cuestan más, como muestra la sección siguiente. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-es) busca en el broadphase: entre 1.000 vehículos, 2.000 búsquedas tardan 23 ms.
+Mil vehículos estacionados cuestan 5,3 ms por segundo, la comprobación de sus posiciones en cada paso. Con `3dandreas.vehicles` en `false`, el mismo servidor cuesta 0,33 ms por segundo. Consulta [Configuración](Configuration-es). En SA-MP cuestan más, como muestra la sección siguiente. [A3D_GetVehiclesInSphere](A3D_GetVehiclesInSphere-es) busca en el broadphase: entre 1.000 vehículos, 2.000 búsquedas tardan 14 ms.
 
 ## open.mp y SA-MP
 
@@ -115,10 +115,10 @@ El plugin de SA-MP 0.3.7 se compila con el mismo código que el componente, así
 ![Solo leer el mundo cuesta distinto en SA-MP](https://raw.githubusercontent.com/imshooter/3DAndreas/main/docs/bench/servers.svg)
 
 - Los rayos, las líneas de visión, la altura del suelo, los puntos dentro del mapa y las rutas cuestan lo mismo, con menos de un 4% de diferencia.
-- Con 1.000 vehículos estacionados y 200 actores, el plugin tarda 8,5 ms por segundo frente a 5,7 ms en open.mp: es lo que cuesta leer cada vehículo y cada actor en cada paso. Sin nada en el mundo, SA-MP cuesta menos, 0,13 frente a 0,20 ms por segundo.
-- Una búsqueda de los actores en una esfera tarda 3,95 µs en SA-MP frente a 7,35 µs en open.mp, porque usa la lectura de ese tick donde open.mp vuelve a leer cada actor de su pool. Una búsqueda de los vehículos cuesta lo mismo, porque las dos miran en el broadphase.
-- 200 pelotas cayendo sobre el aeropuerto cuestan 15 ms por segundo en los dos, con unos 750 movimientos de sus objetos por segundo.
-- El mapa se lee y se construye en 583 ms en SA-MP y en 558 ms en open.mp.
+- Con 1.000 vehículos estacionados y 200 actores, el plugin tarda 8,8 ms por segundo frente a 6,3 ms en open.mp: es lo que cuesta leer cada vehículo y cada actor en cada paso. Sin nada en el mundo, SA-MP cuesta menos, 0,14 frente a 0,31 ms por segundo.
+- Una búsqueda de los actores en una esfera tarda 5,7 µs en SA-MP frente a 5,0 µs en open.mp, y una de los vehículos 7,0 µs frente a 6,4 µs. Los dos miran primero los lugares del último paso y solo preguntan al servidor por los que están cerca del punto.
+- 200 pelotas cayendo sobre el aeropuerto cuestan 17 ms por segundo en los dos, con unos 800 movimientos de sus objetos por segundo.
+- El mapa se lee y se construye en 454 ms en SA-MP y en 447 ms en open.mp.
 
 Los dos ejecutaron `tests/servers.pwn`, el mismo script, con `tests/servers.sh`, uno después del otro en un mismo ordenador, con el mismo `world.db`, `navmesh.db` y `models.json`, dos hilos y ningún jugador conectado. Cada número es la mediana de tres ejecuciones. SA-MP hizo 180 ticks por segundo y open.mp 200.
 

@@ -44,5 +44,6 @@ stock Physic:DropFeather(Float:x, Float:y, Float:z) {
 ## Related
 
 - [A3D_SetRollingFriction](A3D_SetRollingFriction): Slow a moving physics object down by a constant amount, as a ball rolling on cloth.
+- [A3D_SetSpin](A3D_SetSpin): Set how fast a moving physics object turns, and wake it up.
 - [A3D_SetBuoyancy](A3D_SetBuoyancy): Make a moving physics object float in the water of the map.
 - [A3D_GetModelPhysics](A3D_GetModelPhysics): Find how the game moves a model that can be knocked over, such as a bin or a crate, in the values the natives of this include take.

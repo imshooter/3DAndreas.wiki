@@ -64,6 +64,7 @@ stock KickBall(playerid, Physic:ball, Float:speed) {
 ## См. также
 
 - [A3D_GetVelocity](A3D_GetVelocity-ru): Скорость подвижного физического объекта.
+- [A3D_SetSpin](A3D_SetSpin-ru): Задаёт скорость вращения подвижного физического объекта и будит его.
 - [A3D_ApplyImpulse](A3D_ApplyImpulse-ru): Толкает подвижный физический объект через его центр масс.
 - [A3D_SetAcceleration](A3D_SetAcceleration-ru): Толкает подвижный физический объект с постоянным ускорением, пока его не обнулят.
 - [A3D_GetSpeed](A3D_GetSpeed-ru): Скорость подвижного физического объекта.

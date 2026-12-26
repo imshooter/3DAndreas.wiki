@@ -28,7 +28,7 @@ native A3D_GetActorsOnScreen(
 
 ## Remarks
 
-An actor shows when their chest lies on the screen, within `range` of the camera, in the same virtual world. Actors have no interior. With `sight`, actors behind the map or a static object are left out too.
+An actor shows when their chest lies on the screen, within `range` of the camera, in the same virtual world. Actors have no interior. With `sight`, actors behind the map or a static object are left out too. An actor a script moves, as with `SetActorPos`, is found at its new place from the next step of the simulation, a sixtieth of a second later at most.
 
 ## Example
 

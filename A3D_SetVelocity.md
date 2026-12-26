@@ -64,6 +64,7 @@ stock KickBall(playerid, Physic:ball, Float:speed) {
 ## Related
 
 - [A3D_GetVelocity](A3D_GetVelocity): The velocity of a moving physics object.
+- [A3D_SetSpin](A3D_SetSpin): Set how fast a moving physics object turns, and wake it up.
 - [A3D_ApplyImpulse](A3D_ApplyImpulse): Push a moving physics object through its centre of mass.
 - [A3D_SetAcceleration](A3D_SetAcceleration): Push a moving physics object with a constant acceleration until it is set to zero.
 - [A3D_GetSpeed](A3D_GetSpeed): The speed of a moving physics object.

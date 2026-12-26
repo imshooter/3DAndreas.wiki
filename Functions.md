@@ -27,6 +27,10 @@ Every native, stock and callback of `3DAndreas.inc`, by subject.
 | [A3D_GetSpeed](A3D_GetSpeed) | The speed of a moving physics object. |
 | [A3D_GetMoveAngle](A3D_GetMoveAngle) | The direction a moving physics object travels on the ground, as a facing angle. |
 | [A3D_ApplyImpulse](A3D_ApplyImpulse) | Push a moving physics object through its centre of mass. |
+| [A3D_ApplyImpulseAt](A3D_ApplyImpulseAt) | Push a moving physics object at a point, which also turns it. |
+| [A3D_SetSpin](A3D_SetSpin) | Set how fast a moving physics object turns, and wake it up. |
+| [A3D_GetSpin](A3D_GetSpin) | How fast a moving physics object turns. |
+| [A3D_GetMass](A3D_GetMass) | The mass of a moving physics object. |
 | [A3D_SetAcceleration](A3D_SetAcceleration) | Push a moving physics object with a constant acceleration until it is set to zero. |
 | [A3D_SetGravity](A3D_SetGravity) | Set how strongly a moving physics object falls. |
 | [A3D_SetRollingFriction](A3D_SetRollingFriction) | Slow a moving physics object down by a constant amount, as a ball rolling on cloth. |
